@@ -8,7 +8,7 @@ I want to put a physicist in the universe.
 
 I’m aware that there are several in it already. That’s where I got the idea.
 
-We can generally manage it in a sentence. Let there be an observer at the origin. I object to this procedure on grounds of economy. It’s too damned cheap.
+We can generally manage it in a sentence. Let there be an observer at the origin. I object to this procedure on grounds of economy. I’m too damn cheap.
 
 In Darmstadt in 2014 they were watching some promethium ions go round a ring. Each had one electron left. Occasionally one of the ions would take in its electron and go on round the ring as neodymium. You could tell by the frequency with which it came round.
 

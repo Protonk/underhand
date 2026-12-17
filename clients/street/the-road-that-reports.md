@@ -20,8 +20,9 @@ Send one letter from the office. Let $R_n$ be the number there after $2n$ moves.
 At six moves we have time to reach the third house and come back, provided we go straight out and straight home. One itinerary in the first line of the table has acquired four ways of being carried out in the second.
 
 Let $w_i$ be the number of roads between houses $i-1$ and $i$. Supposing the first $n-1$ widths known, reckon the returns $K_n$ in $2n$ moves with the street stopped at house $n-1$. Then
+
 $$
-R_n-K_n=(w_1w_2\cdots w_n)^2. \tag{1}
+R_n-K_n=(w_1w_2\cdots w_n)^2.\quad (1)
 $$
 
 For the letters we have omitted there is no time for a second change of direction. On the way home the choice of roads is quite independent of that on the way out. This proves (1) and gives us $w_n$.
@@ -43,13 +44,17 @@ Has the number of returns more than quadrupled? At the third comparison in the s
 Once the answer is yes, it will always be yes.
 
 Write $B$ for the symmetric matrix with $w_i$ in the two places joining $i-1$ and $i$, and zeros elsewhere. Write $o$ for the unit vector at the office. Counting the two halves of a walk gives
+
 $$
-R_n=\langle o,B^{2n}o\rangle=\|B^n o\|^2.
+R_n=\langle o,B^{2n}o\rangle=\lVert B^n o\rVert^2.
 $$
+
 In particular, if $D_n=R_{n+1}-4R_n$, then
+
 $$
-D_{n+1}-4D_n=\|B^{n+2}o-4B^n o\|^2. \tag{2}
+D_{n+1}-4D_n=\lVert B^{n+2}o-4B^n o\rVert^2.\quad (2)
 $$
+
 Expand the square. Its middle term is $-8R_{n+1}$. This is the whole argument.[^defect]
 
 A clerk charged solely with this comparison may replace the two counts by a single affirmative answer as soon as the excess is positive. The clerk of §1 would lose the street by doing so.
@@ -57,16 +62,20 @@ A clerk charged solely with this comparison may replace the two counts by a sing
 ### A common unit
 
 Four roads can leave a house. Put $A=B/4$ on the square-summable sequences, counting a move as a half-step. We use $T=A^2$ for a full step on every street. The new reading is
+
 $$
-c_n=\|A^n o\|^2=R_n/16^n.
+c_n=\lVert A^n o\rVert^2=R_n/16^n.
 $$
+
 In these units the comparison asks whether $c_{n+1}>c_n/4$. A failure of the proposed factor $1/4$ leaves other factors below one to be tried.
 
 In fact **the reading tends to zero on every street**. There are at most $\binom{2n}{n}$ ways to choose the outward moves and at most $2^{2n}$ ways to perform the moves once chosen. Thus
+
 $$
 c_n\le 4^{-n}\binom{2n}{n}
 =\prod_{j=1}^{n}\left(1-\frac1{2j}\right)\longrightarrow0
 $$
+
 by the divergence of the harmonic series.
 
 How much may we infer from the disappearance of the letter?
@@ -77,34 +86,39 @@ How much may we infer from the disappearance of the letter?
 
 ## 3. The length of an uninterrupted run
 
-Call $1-\|T\|$ the gap. We ask for a positive margin below one, on this street, common to all preparations. The origin and the unit are fixed. No vacuum vector is removed.
+Call $1-\lVert T\rVert$ the gap. We ask for a positive margin below one, on this street, common to all preparations. The origin and the unit are fixed. No vacuum vector is removed.
 
-**Theorem.** *There is a gap if and only if the runs of double roads have bounded length. In the absence of a gap, even at the office $\lim c_n^{1/n}=1$.*
+**Theorem.** *There is a gap if and only if the runs of double roads have bounded length. In the absence of a gap, even at the office* $\lim c_n^{1/n}=1$.
 
-The two weighted shifts making up $B$ each have norm at most two. Thus $B$ is bounded and self-adjoint, $\|B\|\le4$ and $\|T\|=\|B\|^2/16$.
+The two weighted shifts making up $B$ each have norm at most two. Thus $B$ is bounded and self-adjoint, $\lVert B\rVert\le4$ and $\lVert T\rVert=\lVert B\rVert^2/16$.
 
 Suppose first that no more than $L$ consecutive widths are two. Put $w_0=0$. For any finitely supported $u$ we have
+
 $$
-4\|u\|^2-\langle u,Bu\rangle=
-\sum_{i\ge1}w_i|u_i-u_{i-1}|^2+
-\sum_{i\ge0}(4-w_i-w_{i+1})|u_i|^2. \tag{3}
+\begin{array}{r}
+\displaystyle 4\lVert u\rVert^2-\langle u,Bu\rangle=\sum_{i\ge1}w_i|u_i-u_{i-1}|^2\cr
+\displaystyle {}+\sum_{i\ge0}(4-w_i-w_{i+1})|u_i|^2.\quad (3)
+\end{array}
 $$
 
 Cut the single roads. Each remaining piece has at most $L+1$ houses, counting a solitary house as a piece. At its left end $j$ the last sum pays at least $|u_j|^2$. Write each entry in the piece as this first entry plus the intervening differences. Cauchy’s inequality bounds its squared modulus by $L+1$ times the sum of the squares so used. Sum over at most $L+1$ entries. No two pieces charge the same square.
 
-Thus (3) is at least $\|u\|^2/(L+1)^2$. Alternating the signs of $u$ reverses the sign of its pairing with $Bu$. By density and self-adjointness,
+Thus (3) is at least $\lVert u\rVert^2/(L+1)^2$. Alternating the signs of $u$ reverses the sign of its pairing with $Bu$. By density and self-adjointness,
+
 $$
-\|B\|\le4-(L+1)^{-2}.
+\lVert B\rVert\le4-(L+1)^{-2}.
 $$
 
 Conversely take $l$ consecutive double roads beginning at house $j$. Restrict the walk to these $l+1$ houses. Their matrix has the eigenvector
+
 $$
 \sin\frac{(k+1)\pi}{l+2},\quad 0\le k\le l,\qquad
 \lambda_l=4\cos\frac{\pi}{l+2},
 $$
+
 by addition of sines. Write $\alpha_l>0$ for the first coordinate after normalization. The number of restricted returns at the left end in $2n$ moves is at least $\alpha_l^2\lambda_l^{2n}$, by projecting the half-walk onto this vector.
 
-Go straight there and back by one chosen road at each crossing. Hence $R_{n+j}\ge\alpha_l^2\lambda_l^{2n}$. With the piece held fixed let $n$ tend to infinity. The lower limit of $c_n^{1/n}$ is at least $\lambda_l^2/16$. Now take arbitrarily long pieces. Since $c_n\le\|T\|^n\le1$, both assertions follow.
+Go straight there and back by one chosen road at each crossing. Hence $R_{n+j}\ge\alpha_l^2\lambda_l^{2n}$. With the piece held fixed let $n$ tend to infinity. The lower limit of $c_n^{1/n}$ is at least $\lambda_l^2/16$. Now take arbitrarily long pieces. Since $c_n\le\lVert T\rVert^n\le1$, both assertions follow.
 
 <!-- page break -->
 
@@ -113,15 +127,19 @@ Go straight there and back by one chosen road at each crossing. Hence $R_{n+j}\g
 Write 0 for a single road and 1 for a double road. Give Dido a group of widths, already laid. She must say whether the number of double roads from the office is odd. Write her answer as a further width. Count it too.
 
 If the earlier parity is $p$ and the answer $b$, we require
+
 $$
 b=p+b\pmod2.
 $$
+
 There are two answers if $p=0$ and none if $p=1$.
 
 Give her two consecutive places for the answer. Both must give the parity through the *end* of the pair. Now
+
 $$
 b=p+b+b\pmod2,\qquad b=p.
 $$
+
 There is exactly one way to finish the group. Every letter can use the two widths just laid. We may supply another group and ask again, counting from the office as before.
 
 ### The receipt
@@ -187,9 +205,11 @@ Whenever every input has a gap, there is one positive lower bound for all their 
 Suppose the bounds are $K,H$, respectively. Mark the pairs of answers entirely contained in a run of double roads. Any two consecutive marks have between them an even group, since the parity has remained odd. There are therefore at most $H+1$ marks.
 
 A run which meets a double pair can be extended to include both places. At either end allow for a group of at most $K$ supplied widths. Thus
+
 $$
 L=2K+2+H(K+2)
 $$
+
 bounds every run, including one meeting no pair at all. Apply (3). The resulting common bound need not be the best one.
 
 For the converse, if group sizes are unbounded give Dido nothing but doubles. If stretches of even groups are unbounded, arrange that **every answer is one**. In the first group supply one double and fill the remaining places with singles. From then on fill each even group with doubles and each odd group with one single and the remainder doubles. Each new group adds an even number of doubles. The answers remain one. An arbitrarily long stretch of even groups, omitting the first group if necessary, now gives an arbitrarily long piece without a single road. One input suffices.

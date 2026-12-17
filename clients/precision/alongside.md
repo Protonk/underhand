@@ -2,7 +2,7 @@
 
 A proposed steering experiment for Swirl, 16 December 2026 · [Exact checks](alongside.py)
 
-[The two travellers](https://github.com/Protonk/swirl/blob/0d086397563be13e75ff00ffa82da8578e8f1f69/growth/lens/README.md) 359 and 277 travel eight cells in 52 knocks at a constant separation of twelve cells. In the post the switches determine their motions. Here we borrow only their mean pace and their separation. The following commands are new. Each ship advances on its own parallel track. Alongside means a fixed offset of twelve cells along the track.
+[The two travellers](https://github.com/Protonk/swirl/blob/6e709f1a1bf715386f468a138d2bdff6be6e6102/growth/lens/README.md) 359 and 277 travel eight cells in 52 knocks at a constant separation of twelve cells. In the post the switches determine their motions. Here we borrow only their mean pace and their separation. The following commands are new. Each ship advances on its own parallel track. Alongside means a fixed offset of twelve cells along the track.
 
 Use sixteenths of a cell throughout. B leads A. We want each to travel $32/13$ units per knock on average. Both get the same fresh uniform mark from 1 through 13. Each rounds the target to a neighboring grid point with probabilities chosen to give the right mean. The first marks select the higher point.
 
@@ -23,7 +23,7 @@ Each knock is active with probability $6/13$, independently. On an inactive knoc
 
 Start the penny fair. It stays fair. The ordered pair of commands has exactly the same one-knock distribution as the two fine columns above. Both command processes, fresh and alternating, are stationary. If each order is spent as issued, the change in B's lead is exactly the change in the penny. The lead stays within one unit of its launch value forever. If the initial lead is 192 plus the initial penny, the lead itself is stationary too. The fresh experiment has stationary **increments** and growing positional variance.
 
-Use $d$ independent fair pennies in rotation and consult each again after $d$ knocks. The first $d$ pairs in any window involve distinct pennies. Even their entire ordered law agrees with fresh draws. The total change in lead is the change in the number of heads and never exceeds $d$ units in magnitude. The rotating store is borrowed from [Swirl's echo clock](https://github.com/Protonk/swirl/blob/0d086397563be13e75ff00ffa82da8578e8f1f69/NOTEBOOK.md#let-the-clock-keep-a-penny). Here the new rule changes the temporal law of A's orders. B still hears an independent sequence.
+Use $d$ independent fair pennies in rotation and consult each again after $d$ knocks. The first $d$ pairs in any window involve distinct pennies. Even their entire ordered law agrees with fresh draws. The total change in lead is the change in the number of heads and never exceeds $d$ units in magnitude. The rotating store is borrowed from [Swirl's echo clock](https://github.com/Protonk/swirl/blob/6e709f1a1bf715386f468a138d2bdff6be6e6102/NOTEBOOK.md#let-the-clock-keep-a-penny). Here the new rule changes the temporal law of A's orders. B still hears an independent sequence.
 
 ## Come alongside
 

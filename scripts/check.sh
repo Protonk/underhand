@@ -28,14 +28,7 @@ lake env leanchecker -v Handoff
 lake env leanchecker -v Marker
 lake env leanchecker -v Sheets
 if command -v python3 >/dev/null 2>&1; then
-    python3 controls.py
-    python3 windows.py
-    python3 covers.py
-    python3 precision/windows.py
-    python3 precision/alongside.py
-    python3 precision/returns.py
-    python3 ../visits/03/clock.py
-    python3 ../visits/03/rulers.py
+    ../scripts/experiments.sh
 else
     echo "Skipping exact controls because Python 3 was not found."
 fi

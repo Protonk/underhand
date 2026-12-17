@@ -1,6 +1,6 @@
 # Underhand
 
-Underhand is a local research project and an importable Lean library. Its aim is to meet the [Clay Mathematics Institute problem description](https://www.claymath.org/millennium/yang-mills-the-maths-gap/) for four-dimensional quantum Yang–Mills theory with a positive mass gap, for every compact simple gauge group.
+Underhand is a research project and an importable Lean library. Its aim is to meet the [Clay Mathematics Institute problem description](https://www.claymath.org/millennium/yang-mills-the-maths-gap/) for four-dimensional quantum Yang–Mills theory with a positive mass gap, for every compact simple gauge group.
 
 **Lean checks what the proposed measurements would imply, including across cutoffs. The construction of the theory and the bound for that theory are open here.** The [claim ledger](CLAIMS.md) gives the hypotheses, the proof and the distance to Clay's question.
 
@@ -22,12 +22,26 @@ On a periodic clock the two readings at the middle can even agree exactly. [A th
 
 In [When may we subtract?](clients/precision/README.md), both bills round to 42. One calculation owes a yes and the other a no. The geometry of the same comparison allows an exact decision at the original width.
 
-## Use it
+## What the clock kept
+
+[Open the interactive viewer](https://protonk.github.io/underhand/) · [Read the experiment and proofs](clients/tabanrng/README.md) · [Try three knocks](https://protonk.github.io/underhand/#ear)
+
+A listener arrives late. She hears three consecutive questions and gets none of the answers. If the two waits differ and she can measure their ratio exactly, she can recover every answer through the middle knock up to a single swap of zero and one. Let her miss one knock and she can recover a perfectly consistent history of a different walk.
+
+[![One tape shown by date, a run of 8,228 answers and the same run by waiting time.](clients/tabanrng/dates.png)](https://protonk.github.io/underhand/#grooves)
+
+## Reproduce the experiments
 
 ~~~sh
-lake build
-./scripts/check.sh
+git clone https://github.com/Protonk/underhand.git
+cd underhand
+python3 -m clients.tabanrng
+./scripts/experiments.sh
 ~~~
+
+The summary and the experiments use Python 3.8 or later and its standard library. Open `docs/index.html` directly for the offline viewer. No sibling repository is required. The replay checks the data behind the plots and runs the numerical controls. A longer [clock menu search](visits/03/stamps.md) runs separately.
+
+For the Lean library and its downstream proofs, install Elan and run `./scripts/check.sh`. On first use Lake needs network access to the pinned dependencies. See the [library guide](LIBRARY.md#replay).
 
 [Import the library](LIBRARY.md) · [Check the source edition](sources/README.md) · [Prepare a reading or visit](visits/README.md)
 

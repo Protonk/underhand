@@ -11,7 +11,7 @@ lake build
 ./scripts/check.sh
 ~~~
 
-The founding checkout has a local dependency cache. A fresh clone needs access to the pinned toolchain and dependencies on first use. The client depends on the root by relative path and shares its package cache. To build the example alone, run `lake build` from `clients/`.
+The [Python experiments](scripts/experiments.sh) can run independently of Lean. A fresh clone needs access to the pinned toolchain and dependencies on first use. The client depends on the root by relative path and shares its package cache. To build the example alone, run `lake build` from `clients/`.
 
 The [check](scripts/check.sh) verifies the guide digest if present, builds both packages, replays the compiled proof modules with `leanchecker` and runs [the audit](clients/Audit.lean). The audit prints the types of the main results and inspects the transitive axioms of its listed declarations. It rejects anything outside `propext`, `Classical.choice` and `Quot.sound`. Replay uses the Lean kernel. The check makes no claim about the truth of assumptions supplied as theorem arguments. With Python 3.8 or later available it also runs [small exact controls](clients/controls.py) using the standard library, including [the window checks](clients/windows.py) and [cover examples](clients/covers.py).
 

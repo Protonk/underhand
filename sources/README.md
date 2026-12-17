@@ -1,6 +1,6 @@
 # The question we owe Clay
 
-Arthur Jaffe and Edward Witten, [*Quantum Yang–Mills Theory*](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf), [official problem page](https://www.claymath.org/millennium/yang-mills-the-maths-gap/). Use the page numbers printed in the 14-page guide. A [local copy](yang-mills.pdf#page=6) is available in the founding checkout. The digest is tracked, the PDF is ignored. From the repository root, if the copy is absent, fetch it and check the edition.
+Arthur Jaffe and Edward Witten, [*Quantum Yang–Mills Theory*](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf), [official problem page](https://www.claymath.org/millennium/yang-mills-the-maths-gap/). Use the page numbers printed in the 14-page guide. [Page 6](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6) states the problem. The repository tracks the digest. To keep a local copy, run these commands from the repository root.
 
 ~~~sh
 curl -fL https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf -o sources/yang-mills.pdf

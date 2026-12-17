@@ -73,12 +73,12 @@ That returns me to Figure 4. The identity check and the compressed job have to c
 
 ### A clock to return to
 
-Peter D. Pešić, [The smallest clock](https://doi.org/10.1088/0143-0807/14/2/010), *European Journal of Physics* 14 (1993), 90–92. Adam’s copy is in `~/Desktop/Papers/Misc physics and tech/the smallest clock.pdf`.
+Peter D. Pešić, [The smallest clock](https://doi.org/10.1088/0143-0807/14/2/010), *European Journal of Physics* 14 (1993), 90–92.
 
 On p. 90 Pešić asks what must be added to an oscillator to register elapsed time. On p. 91 compare the accuracy estimated for the clock with the interval one can read from its biological record. What keeps count of the turns, and who can read that count? Revisit [Brualla’s comment](https://doi.org/10.1088/0143-0807/34/3/L65) and [Pešić’s reply](https://doi.org/10.1088/0143-0807/34/3/L69) before using the numerical bound.
 
 ### Did we give away a clock with the penny?
 
-Adam asked whether the inhabitants have a random number generator at all. Swirl’s [record of the conversation](../../../swirl/reports/tabanrng/conversation.md) starts with the sign above. [TABANRNG](../../../swirl/reports/tabanrng/README.md) gives a different game in which the dates of the questions carry the answers up to complementation. See *A difference you can buy twice* for the one-sector dial. Our first version accidentally let the listener count crossings of a second seam.
+Adam asked whether the inhabitants have a random number generator at all. That question led to two clocks on one walk. [TABANRNG](../tabanrng/README.md) gives a different game in which the dates of the questions carry the answers up to complementation. See *A difference you can buy twice* for the one-sector dial. Our first version accidentally let the listener count crossings of a second seam.
 
 The keep-or-redraw calculation here assumes a probability law. What part of an instrument would have to retain a history to supply it?

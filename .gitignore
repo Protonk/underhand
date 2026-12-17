@@ -1,3 +1,4 @@
 .lake/
 .DS_Store
 /sources/*.pdf
+__pycache__/

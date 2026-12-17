@@ -25,7 +25,7 @@ Stop the series at any term. The resulting motion can have been going on for eve
 
 If the coefficient of $\sin x$ at the present instant is $A$, then $T=-\log(2|A|)$. The first coefficient tells us exactly where the limit is, if there is one. We may require the whole series to discover whether there is one.
 
-Take the velocities at the abscissae $2\pi j/2^d$, $0\leq j<2^d$, where $d\geq1$.[^landfall] Every term from $n=2^{d-1}$ onwards vanishes at every one of these points, since $nx$ is a multiple of $\pi$. Moreover $\dot x=0$. No amount of following the motion will improve our selection.
+Take the velocities at the abscissae $2\pi j/2^d$, $0\leq j<2^d$, where $d\geq1$.[^landfall] For $n=2^{d-1}$ we have $nx=\pi j$. Each succeeding frequency doubles this multiple of $\pi$. All these terms vanish. Moreover $\dot x=0$. No amount of following the motion will improve our selection.
 
 With $d=20$ we have rather more than our million. The first nineteen terms give the entire subsequent record at all of them, without an error in a single figure.
 
@@ -185,11 +185,11 @@ At any proposed last term we have a positive allowance of error for deciding whe
 
 Two marks on one circle keep their distance apart. Put one mark on each circle and the change in the difference of their ordinates gives us twice the arc.
 
-To make the second measurement we want the instrument to read zero at speed $a/2$. How shall we set the marks at speed $a$?
+To measure $D_{a/2}$, the arc from $a/2$ to $a/4$, we want the instrument to read zero at $a/2$. How shall we set the marks at $a$?
 
 The mark on the advancing circle must be behind the other by $2D_a$. There is no difficulty about complete turns. By (3) each arc is less than $17c/128$.
 
-Thus the directions for setting the instrument to zero, if given in full, would enable us to dispense with the experiment. They would tell us every sign that we could discover by making it, and for the later terms would require considerably fewer figures.
+The directions for setting the zero, if given in full, would enable us to dispense with the experiment. They tell us every relative sign. The number of places required in $2D_a$ differs by at most one from that required in $D_a$. To read the same sign from $D_{a/2}$ costs us the extra $N^2\log_2(s/r)+O(1)$ places of §5.
 
 We can of course wait until the speed is $a/2$ and then put the marks abreast. Indeed we can dispense with the marks. At this instant associate each point of one circle with the point of equal ordinate on the other. The motion carries this correspondence both ways. The two circles, regarded merely as sets of points, present precisely the same appearance throughout.
 
@@ -207,13 +207,13 @@ At the three prescribed speeds $a,a/2,a/4$ take the total lengths $L_0,L_1,L_2$ 
 
 **Theorem 2.** *These three lengths determine everything determined by $D_a$. The first two do not.*
 
-Write $d=D_a$, $e=D_{a/2}$. If the beginnings of the black semicircles differ by $\theta$, the length of disagreement is
+Write $d=D_a$, $e=D_{a/2}$. For the calculation let $\theta$ be the difference at speed $a$ of the ordinates at which the black begins, taking the advancing circle first. The length of disagreement is
 
 $$
 B(\theta)=2\min_{j\in\mathbb Z}|\theta-2\pi j|.
 $$
 
-For a displacement of less than half a turn we get two strips of disagreement, one at either end. Taking the advancing circle first, our three readings are therefore
+For a displacement of less than half a turn we get two strips of disagreement, one at either end. The advancing circle gains $2d$ on the other, then $2e$. Our readings are
 
 $$
 B(\theta),\qquad B(\theta+2d),\qquad B(\theta+2d+2e).           \tag{7}
@@ -268,7 +268,7 @@ $$
 
 Thus an error of $k$ in each length will admit a common report. Take the means. Any smaller allowance separates the two motions.
 
-For a given initial polynomial and a proposed next term $N$, write $M'=c\,2^{-N}r^{N^2}$. An error less than $M'/4$ in each length alters the maximum above by less than $M'/8$. Compare the altered maximum with $\pm M'/8$. Between these limits we stop. Outside them we have the sign of the discrepancy, by (4). An error of $2M'$ always admits a common report for the polynomial and any single extension. The number of binary places required is therefore
+For a given initial polynomial and proposed term $N$ put $M'=c\,2^{-N}r^{N^2}$. By (4) on the later journey, $k>M'/4$ if the answers at $N$ differ. An error less than $M'/4$ in each length alters the maximum above by less than $M'/8$. Compare the altered maximum with $\pm M'/8$. Between these limits we stop. Outside them we have the sign of the discrepancy, by (4). An error of $2M'$ always admits a common report for the polynomial and any single extension. The number of binary places required is therefore
 $$
 N^2\log_2(1/r)+N+O(1).
 $$
@@ -323,25 +323,38 @@ We have changed all the signs a good many times in the course of the argument. T
 
 We can do without a first circle if we can keep two circles together.
 
-Put beside (1) a second motion with all the signs reversed. For the moment we are given that the reversal was made at the same abscissae. Between the speeds $a$ and $a/2$ we have four displacements in the common sense of $y$,
-$$
-+d,\quad -d\qquad\hbox{and}\qquad +d,\quad -d.
-$$
-Their sum is zero. Add them in pairs, one from each motion. There are just two ways of doing this.
+Put beside (1) a second motion with all the signs reversed. For the moment we are given that the reversal was made at the same abscissae. Enter the displacements from speed $a$ to speed $a/2$ in two columns, one for each abscissa. We may put the advance of the first motion on the left.
 
-| Circles put together | Sums, in either order |
-| --- | --- |
-| Those at equal abscissae | $0,\quad 0$ |
-| Those at unequal abscissae | $2d,\quad -2d$ |
+| Motion | At one abscissa | At the other |
+| --- | ---: | ---: |
+| First | $+d$ | $-d$ |
+| Second | $-d$ | $+d$ |
 
-It will do to examine either sum, provided we do so before adding it to the other.
+Add by columns. We have two zeros. Add diagonally. We have $2d$ and $-2d$. Either sum will tell us which addition was made, provided we examine it before adding it to the other.
 
 We can make the trial with the colours of §7. Keep the partners together for the three readings. Compare the colour at $y$ on one circle with that at $b-y$ on its partner, keeping $b$ fixed. If the black begins at $y_0$ on the second circle, it begins at $b-y_0-\pi$ when read backwards. A displacement of $v$ therefore counts as $-v$, and the difference of the two beginnings changes by the *sum* of the displacements.
 
-If the sum vanishes, the three lengths of disagreement are equal. They need not be zero. Otherwise we have precisely (7), possibly with both increments reversed. The three lengths cannot be equal, by (8). Indeed, if our addition fails to give zero we obtain the whole series of relative signs. Compare $y$ with $b+y$ instead, and it is the cancelling pair which gives us this information.
+If the sum vanishes, the three lengths of disagreement are equal. They need not be zero.
+
+Suppose that both circles advance. We have (7) again. The two steps $2d,2e$ together cover less than $\pi$, the distance between consecutive corners of the graph of $B$. On at least one step the graph is straight, of slope $2$ or $-2$. One of the changes of length is therefore $4d$ or $4e$ in absolute value. The same argument applies if both circles recede.
+
+Choose any two of the three dates. Let $f$ be the arc described between them. Put the beginnings as far apart at the earlier date as either circle will travel. Give two advancing circles the difference $-f$. At the later date it will be $f$. Both lengths are $2f$, just as if the difference had remained $-f$ throughout.
+
+Choose, for instance, the first and last dates. The three differences and the corresponding lengths are
+$$
+\begin{array}{ccc}
+-(d+e)&d-e&d+e\\
+2(d+e)&2|d-e|&2(d+e).
+\end{array}
+$$
+It is the middle reading which betrays the advance.
+
+Two readings of $\pi$ would by themselves prove cancellation. The only differences which give this reading are $\pi/2$ and $-\pi/2$ modulo $2\pi$, and $0<2f<\pi$.
+
+If our addition fails to give zero we obtain the whole series of relative signs, by Theorem 2. Compare $y$ with $b+y$ instead, and it is the cancelling pair which gives us this information.
 
 What have we learnt by obtaining two zeros? If we were given the reversal, we have established that equal abscissae were paired, without naming either of them. Withdraw the assurance of the reversal. Two copies of the very same motion with unequal abscissae paired will do as well. Interchange the circles of the second copy, taking their colours with them, and every comparison survives.
 
-Restore the assurance. We should now like to know how the pairs were made. We may have joined the circles at equal abscissae before the signs were given. Or we may have tried the additions and kept the pairs which gave zero. We shall have secured precisely the same partners.
+Give us the reversal again. We know now who met. How were the meetings arranged? We may have joined the circles at equal abscissae before the signs were given. Or we may have tried the additions and kept the pairs which gave zero. We shall have secured precisely the same partners.
 
 It is one thing to find a friend for $-2$ by addition. It is another to find, on adding, that its friend is $2$.

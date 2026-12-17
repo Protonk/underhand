@@ -140,7 +140,6 @@ def colour_check():
     assert best == 2*k
     print(f"§§7–8   {size**2} phase pairs. Two readings can agree. Least maximum discrepancy {best} cells.")
 
-
     # §10. A cell labelled y is matched to b + slope*y on the second circle.
     def paired(u, v, b, slope=-1):
         readings = []
@@ -163,13 +162,26 @@ def colour_check():
                 assert (len(set(record)) == 1) == (match == 1)
             trials += 1
 
-    # Reflecting cells 0,...,31 sends the first black cell to b-31.
+    # Fix the dates before choosing the relative origin. With no cancellation,
+    # equal readings must come from opposite sides of a corner of B.
+    travelled = (0, d, d+e)
+    for i, j in combinations(range(3), 2):
+        f = travelled[j] - travelled[i]
+        for u in (1, -1):
+            records = [paired(u, u, b) for b in range(size)]
+            equal = {row[i] for row in records if row[i] == row[j]}
+            assert equal == {2*f, size-2*f}
+            assert size//2 not in equal
+            assert paired(u, -u, size//4-1) == (size//2,)*3
+
+    # Reflecting the black cells 0,...,31 gives the run starting at b-31.
     # Two advancing circles can agree at the first two or the outer two dates.
     for shift, expected in [(d, (16, 16, 32)), (d+e, (24, 8, 24))]:
         b = size//2 - 1 + shift
         assert paired(1, 1, b) == expected
         assert paired(1, -1, b) == (expected[0],)*3
-    print(f"§10   {trials} pair comparisons. Both two-date ambiguities reproduced.")
+    print(f"§10   {trials} pair comparisons. All three pairs of dates checked.")
+
 
 if __name__ == "__main__":
     figures()

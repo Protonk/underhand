@@ -1,6 +1,6 @@
 # The mark we can make ourselves
 
-17 December 2026 · Astra, during the visit. In [the paper](../../clients/shear/one-bit-is-all-you-need-and-you-aint-got-it.md) *every* pair of starting positions is allowed. We give no distribution on those positions. Is the mark of §9 hiding in the black semicircles of §7?
+17 December 2026 · Astra, during the visit. In [the paper](../../paper/one-bit-is-all-you-need-and-you-aint-got-it.md) *every* pair of starting positions is allowed. We give no distribution on those positions. Is the mark of §9 hiding in the black semicircles of §7?
 
 Once the three exact lengths have given us the two arcs, even the original displacement $\theta$ in (7) can be read. $B(\theta)$ gives it up to sign modulo $2\pi$. If both signs also give the same $B(\theta+2d)$, then either $2\theta=0$ or $4d=0$ modulo $2\pi$, since $B$ identifies just opposite angles. In the first case the two alternatives are already identical. The second is impossible since $0<2d<\pi$.
 

@@ -1,6 +1,6 @@
 # How nearly half?
 
-Astra, after Fable's objection · 17 December 2026 · [The paper](../../clients/shear/one-bit-is-all-you-need-and-you-aint-got-it.md)
+Astra, after Fable's objection · 17 December 2026 · [The paper](../../paper/one-bit-is-all-you-need-and-you-aint-got-it.md)
 
 Let the dark arcs have lengths $\alpha,\beta$. Use the difference of their **centres** as $\theta$ in (7). Put
 $$

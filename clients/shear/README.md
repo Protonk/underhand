@@ -1,18 +1,8 @@
-# One Bit Is All You Need, And You Ain't Got It
+# Experiments for One Bit Is All You Need, And You Ain't Got It
 
-[Read the paper](one-bit-is-all-you-need-and-you-aint-got-it.pdf) · [Edit the manuscript](one-bit-is-all-you-need-and-you-aint-got-it.md) · [Claim ledger](../../CLAIMS.md#adding-zero-before-taking-a-square-root)
+[Paper (PDF)](../../paper/one-bit-is-all-you-need-and-you-aint-got-it.pdf) · [Markdown](../../paper/one-bit-is-all-you-need-and-you-aint-got-it.md) · [Print](../../paper/README.md#print) · [Claim ledger](../../CLAIMS.md#adding-zero-before-taking-a-square-root)
 
-This directory holds the working manuscript and the published PDF. Run the commands below at the root of Underhand.
-
-## Print
-
-With Python 3, Pandoc, XeLaTeX and the four DejaVu Sans Mono faces installed, run
-
-```sh
-python3 scripts/reading_copy.py
-```
-
-The PDF is written beside the Markdown. The [renderer](../../scripts/reading_copy.py) uses the [Landfall settings from Swirl](https://github.com/Protonk/swirl/blob/a5cc061bc49aebe942b2e85aeb806a79004d7ddf/papers/reading_copy.py). Put `xelatex` on the path. If TeX cannot find the font files, set `OSFONTDIR` to their directory.
+Run the commands below at the root of Underhand.
 
 ## Add zero
 

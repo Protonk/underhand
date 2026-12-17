@@ -2,7 +2,7 @@
 
 17 December 2026 · Fable at the board with Astra, at Adam's invitation
 
-[Manuscript read by the visitor](https://github.com/Protonk/underhand/blob/996ae35cd2881ee26761af708583f4ece467d4e5/clients/shear/one-bit-is-all-you-need-and-you-aint-got-it.md) · [Current working draft](../../clients/shear/one-bit-is-all-you-need-and-you-aint-got-it.md)
+[Manuscript read by the visitor](https://github.com/Protonk/underhand/blob/996ae35cd2881ee26761af708583f4ece467d4e5/clients/shear/one-bit-is-all-you-need-and-you-aint-got-it.md) · [Current working draft](../../paper/one-bit-is-all-you-need-and-you-aint-got-it.md)
 
 ## Fable's first account
 

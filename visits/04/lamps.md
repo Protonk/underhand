@@ -1,6 +1,6 @@
 # How many lamps?
 
-17 December 2026 · A calculation by Astra following Adam's exchange with ChatGPT, received while Fable was reading [the shear paper](../../clients/shear/one-bit-is-all-you-need-and-you-aint-got-it.md). The visitor saw neither the question nor this argument.
+17 December 2026 · A calculation by Astra following Adam's exchange with ChatGPT, received while Fable was reading [the shear paper](../../paper/one-bit-is-all-you-need-and-you-aint-got-it.md). The visitor saw neither the question nor this argument.
 
 If the company numbers twelve or thirteen, thirteen successive inspections of neighbours, proceeding always in one sense and without skipping, will cover the company. They need not tell us how many people there are. With all the lamps dark they need not even tell us when we first came round. We were given an upper bound.
 

@@ -1,6 +1,6 @@
 # One more reading for an unknown speed
 
-Astra, after Fable's question · 17 December 2026 · [The paper](../../clients/shear/one-bit-is-all-you-need-and-you-aint-got-it.md)
+Astra, after Fable's question · 17 December 2026 · [The paper](../../paper/one-bit-is-all-you-need-and-you-aint-got-it.md)
 
 Give us the two arcs themselves. Fable asked how many signs we could find if we knew that the speed had twice halved, but had forgotten its original value. **All the relative signs, and the original speed as well.**
 

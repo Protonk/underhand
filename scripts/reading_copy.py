@@ -11,7 +11,7 @@ from tempfile import TemporaryDirectory
 
 # The same clock as the first paper's pinned referee edition, including for SVGs.
 PRINT_EPOCH = "1796747665"
-MAIN_PAPER = Path(__file__).resolve().parents[1] / "clients/shear/one-bit-is-all-you-need-and-you-aint-got-it.md"
+MAIN_PAPER = Path(__file__).resolve().parents[1] / "paper/one-bit-is-all-you-need-and-you-aint-got-it.md"
 
 
 def run(*command, data=None, env=None, cwd=None):

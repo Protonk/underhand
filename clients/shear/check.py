@@ -183,7 +183,34 @@ def colour_check():
     print(f"§10   {trials} pair comparisons. All three pairs of dates checked.")
 
 
+def reports():
+    """§11. A sign written into the series participates in the product."""
+    from math import prod
+
+    cases = 0
+    for length in range(1, 10):
+        for prior in product((-1, 1), repeat=length):
+            for copies in range(1, 5):
+                valid = []
+                for b in (-1, 1):
+                    signs = prior + (b,)*copies
+                    other = tuple(-s for s in signs)
+                    assert list(terms(signs)) == list(terms(other))
+                    right = b == prod(signs)
+                    reflected = -b == prod(other)
+                    assert (right == reflected) == (len(signs) % 2 == 1)
+                    if right:
+                        valid.append(b)
+                    cases += 1
+                if copies % 2:
+                    assert valid == ([-1, 1] if prod(prior) == 1 else [])
+                else:
+                    assert valid == [prod(prior)]
+    print(f"§11   {cases} writings, 1–9 old signs and 1–4 copies.")
+
+
 if __name__ == "__main__":
     figures()
     order()
     colour_check()
+    reports()

@@ -358,3 +358,52 @@ What have we learnt by obtaining two zeros? If we were given the reversal, we ha
 Give us the reversal again. We know now who met. How were the meetings arranged? We may have joined the circles at equal abscissae before the signs were given. Or we may have tried the additions and kept the pairs which gave zero. We shall have secured precisely the same partners.
 
 It is one thing to find a friend for $-2$ by addition. It is another to find, on adding, that its friend is $2$.
+
+<!-- page break -->
+
+## 11. Where shall we put the answer?
+
+Take a polynomial of (1). I wish to be told whether the number of its negative coefficients is odd. The sign of their product, with the positive coefficients included, will do.
+
+I shall have the answer written on the last coefficient.
+
+There is an ambiguity of some consequence in these directions. The last coefficient is to take part in the reckoning. We are prescribing the signs of a motion, and all the coefficients, including the last, take part in the motion.
+
+Let $p$ be the product of the signs preceding the last, and $b$ the sign to be entered. Then
+$$
+b=pb.
+$$
+If $p=-1$ neither inscription is correct. If $p=1$ we may answer it either way and be right.
+
+I shall have two copies of the answer.
+
+Reserve the last two terms, call the product of the preceding signs $p$ as before, and put the same sign $b$ on both. Now
+$$
+b=pb^2=p.
+$$
+Every choice of the preceding signs admits just one answer. Change any one of them. In the complete polynomial we shall have changed three signs. With three copies we are in our first difficulty again.
+
+### Can we read what we have written?
+
+Give us the three lengths of §7. We know all the signs relatively. We can see whether the last two signs agree. Suppose they do. What should we gain by an assurance that the answer was right?
+
+Take four terms. The two readings of the signs still possible before we use this assurance might be
+$$
+(+,-,-,-),\qquad (-,+,+,+).
+$$
+There are three minus signs in one line and one in the other. Both products are negative. The two copies agree in either case. They say minus in the first and plus in the second. If we are assured of a correct inscription we can discard the second reading and name the advancing circle.
+
+With five terms take
+$$
+(+,-,+,-,-),\qquad (-,+,-,+,+).
+$$
+Now we have three minus signs and two respectively. The copies say minus in the first case and plus in the second. Both inscriptions are right. We cannot name the circle.
+
+Indeed, on changing every sign, the answer written changes sign. The product changes sign precisely when the number of terms is odd. With an even number the product can be read from the relative signs alone. With an odd number we can check the writing. If one inscription is wrong so is the other.
+
+| Terms | Product known | Can check copies for truth | Directions if right |
+| --- | --- | --- | --- |
+| Even | Yes | No | One |
+| Odd | No | Yes | Two |
+
+In one case we know the answer and cannot say whether it has been given us. In the other we can say whether it has been given us and do not know what it is.

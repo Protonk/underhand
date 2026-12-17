@@ -91,9 +91,11 @@ They preferred the Dartmouth result. Among other things the Dartmouth calculatio
 
 I couldn’t find J1312−4728 in Schlaufman’s paper.
 
-I found it a second time in Table 2 of Boylan-Kolchin and Weisz. Farther down the page it’s a white dwarf, aged 12,410 million years. This time the reference is to Santiago Torres and his colleagues. Sure enough, there’s J1312−4728 in *their* Table 2.[^dwarf]
+I found it a second time in Table 2 of Boylan-Kolchin and Weisz. Farther down the page it’s a white dwarf, aged 12,410 million years. This time the reference is to Santiago Torres and his colleagues. Sure enough, there’s J1312−4728 in *their* Table 2.
 
-Schlaufman’s star is the primary in the binary 2MASS J18082002−5104378. All three determinations of its age have made the trip to the first entry for J1312−4728.
+Schlaufman’s star is the primary in the binary 2MASS J18082002−5104378. I make it a little over forty-six degrees from there to the white dwarf.[^dwarf]
+
+All three determinations of the age of the primary have made the trip to the first entry for J1312−4728.
 
 I’m glad they printed the other two answers.
 
@@ -103,15 +105,17 @@ I bet they knew someone would depend upon it.
 
 [^star]: K. C. Schlaufman, I. B. Thompson and A. R. Casey, [pp. 8–10 and Table 5](https://arxiv.org/pdf/1811.00549#page=8). The last entry here is named for the interface they used. For the position of the binary see their [Table 4](https://arxiv.org/pdf/1811.00549#page=6).
 
-[^dwarf]: S. Torres and colleagues, [Table 2](https://arxiv.org/pdf/2101.03341#page=8), Gaia DR2 6085402414245451520. The total age includes the life of the progenitor.
+[^dwarf]: S. Torres and colleagues, [Table 2](https://arxiv.org/pdf/2101.03341#page=8), Gaia DR2 6085402414245451520. The total age includes the life of the progenitor. That Gaia number identifies the white dwarf in [SIMBAD, GJ 3770](https://simbad.cds.unistra.fr/simbad/sim-id?Ident=GJ+3770). I compared the two positions at J2000.
 
 <!-- page break -->
 
 ### Ten seconds and twenty-one hours
 
-There was a little wait in those first few minutes before it was cool enough for deuterium to last. Nearly all the neutrons that got through the wait wound up in helium-4. I’d like to know how many we lost waiting.
+In the Particle Data Group’s account of those first few minutes you can make deuterium before it’s cool enough to keep it. Nearly all the neutrons that survive the wait wind up in helium-4.[^helium]
 
-How long does a free neutron live?[^helium]
+I’d like to know how many we lost waiting.
+
+How long does a free neutron live?
 
 Put some very slow neutrons in a magnetic bottle. Empty it and count the survivors. Do it again, giving them longer to die. Or run a beam of neutrons through a trap, catch the protons left by the decays and measure how much traffic there was on the road.
 

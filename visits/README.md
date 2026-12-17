@@ -1,6 +1,6 @@
 # The first visit
 
-Prepared for a first pair of junior scholars and a visiting mathematician. No results have been collected.
+The first pair of junior scholars completed [a reading and cross-check](01/README.md). The [opening calculation](brief.md) remains available separately for a visiting mathematician.
 
 ## Two independent readings
 

@@ -2,7 +2,7 @@
 
 Underhand is a local research project and an importable Lean library. Its aim is to meet the [Clay Mathematics Institute problem description](https://www.claymath.org/millennium/yang-mills-the-maths-gap/) for four-dimensional quantum Yang–Mills theory with a positive mass gap, for every compact simple gauge group.
 
-**We have a theorem about how to test a proposed bound. The construction of the theory and the bound for that theory are open here.** The [claim ledger](CLAIMS.md) gives the hypotheses, the proof and the distance to Clay's question.
+**Lean checks what the proposed measurements would imply, including across cutoffs. The construction of the theory and the bound for that theory are open here.** The [claim ledger](CLAIMS.md) gives the hypotheses, the proof and the distance to Clay's question.
 
 ## When can you make it?
 
@@ -11,6 +11,12 @@ Suppose we can prepare a disturbance, wait, and compare it with a copy of itself
 For a symmetric bounded half-step on a complex inner product space, the answer is **no**. Each preparation may have its own appointment, arbitrarily late. A single successful comparison of two consecutive readings per preparation suffices if the tested preparations are dense and the fraction is common to all of them. If the proposed fraction is too small, one preparation will fail at every positive appointment.
 
 The distinction between a dense set and a set whose *span* is dense already matters in two dimensions. Two readers can each pass. Subtract their preparations and the same appointment exposes a failure. [Checked example](clients/TwoReadings.lean)
+
+## What if the date moves with the cutoff?
+
+If a comparison may miss by a vanishing absolute error, waiting can hide every slow mode. [The deadline calculation](CLAIMS.md#cutoffs-and-the-cost-of-waiting) gives the sharp error rate. With sufficient precision, late readings have an advantage. One can test a family that spans densely without testing its linear combinations.
+
+On a periodic clock the two readings at the middle can even agree exactly. [A third reading](clients/periodic.md) detects what they concealed.
 
 ## Use it
 

@@ -10,8 +10,17 @@ if [ -f sources/yang-mills.pdf ]; then
 fi
 lake build
 lake env leanchecker -v Underhand.Delay
+lake env leanchecker -v Underhand.Cutoffs
+lake env leanchecker -v Underhand.Span
+lake env leanchecker -v Underhand.Differences
 cd clients
 lake build
 lake env lean Audit.lean
 lake env leanchecker -v Appointments
 lake env leanchecker -v TwoReadings
+lake env leanchecker -v Deadlines
+if command -v python3 >/dev/null 2>&1; then
+    python3 controls.py
+else
+    echo "Skipping exact controls because Python 3 was not found."
+fi

@@ -13,7 +13,22 @@ lake build
 
 The founding checkout has a local dependency cache. A fresh clone needs access to the pinned toolchain and dependencies on first use. The client depends on the root by relative path and shares its package cache. To build the example alone, run `lake build` from `clients/`.
 
-The [check](scripts/check.sh) verifies the guide digest if present, builds both packages, replays the compiled proof modules with `leanchecker` and runs [the audit](clients/Audit.lean). The audit prints the types of the main results and inspects the transitive axioms of its listed declarations. It rejects anything outside `propext`, `Classical.choice` and `Quot.sound`. Replay uses the Lean kernel. The check makes no claim about the truth of assumptions supplied as theorem arguments.
+The [check](scripts/check.sh) verifies the guide digest if present, builds both packages, replays the compiled proof modules with `leanchecker` and runs [the audit](clients/Audit.lean). The audit prints the types of the main results and inspects the transitive axioms of its listed declarations. It rejects anything outside `propext`, `Classical.choice` and `Quot.sound`. Replay uses the Lean kernel. The check makes no claim about the truth of assumptions supplied as theorem arguments. With Python 3.8 or later available it also runs [small exact controls](clients/controls.py) using the standard library.
+
+## Choose a test
+
+All of these names are in the `Underhand` namespace. Dates are counts of full steps of one fixed duration. See [the hypotheses and proofs](CLAIMS.md#cutoffs-and-the-cost-of-waiting).
+
+| Available evidence | Declaration |
+| --- | --- |
+| One exact comparison per member of a dense set on one space | [`delayed_iff`](Underhand/Delay.lean) |
+| An absolute error at a later date | [`timed_error`](Underhand/Cutoffs.lean) |
+| Two fixed limits per dense label and a comparison with controlled error | [`norm_le_of_cutoffs`](Underhand/Cutoffs.lean) |
+| All fixed positive limits on generators and arbitrarily late upper readings | [`lateUpper_iff`](Underhand/Span.lean) |
+| Raw drops with contractive cutoff powers | [`bound_of_differences`](Underhand/Differences.lean) |
+| Raw second differences with possibly expansive cutoff powers | [`bound_of_second_differences`](Underhand/Differences.lean) |
+
+[Deadlines](clients/Deadlines.lean) instantiates the two-date theorem with unrestricted waits, label-specific ceilings and a growing schedule. [Periodic traces](clients/periodic.md) explains the distinction between the last two rows. Both rows bound the action on the orthogonal complement of all fixed vectors.
 
 ## Start another client
 

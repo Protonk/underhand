@@ -1,7 +1,7 @@
 name = "underhand_client"
 version = "0.1.0"
 packagesDir = "../.lake/packages"
-defaultTargets = ["TwoReadings"]
+defaultTargets = ["TwoReadings", "Deadlines"]
 leanOptions = { warningAsError = true }
 
 [[require]]
@@ -13,3 +13,6 @@ name = "Appointments"
 
 [[lean_lib]]
 name = "TwoReadings"
+
+[[lean_lib]]
+name = "Deadlines"

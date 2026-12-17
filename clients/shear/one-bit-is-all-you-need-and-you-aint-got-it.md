@@ -99,7 +99,7 @@ D(P)-D(F)=
 -\int_r^s H(q)\,\frac{dq}{q}.                                \tag{5}
 $$
 
-The first integral is the important one. By the mean value theorem it is
+The first integral is the important one. By Cauchy’s mean value theorem it is
 
 $$
 \frac{F(\xi)}{\xi F'(\xi)}\{F(s)-F(S)\}
@@ -143,7 +143,7 @@ It is the same journey in all four lines. A second journey, undertaken when the 
 
 ### The number of figures
 
-There is some interest in estimating the error which we may allow in $D$. The polynomial $P$ is now given. We are to distinguish the two signs and the absence of a further term, for every continuation of $P$. Suppose that the error in the reported distance may be anything between $-2^{-b}$ and $2^{-b}$. The calculations with $P$ may be made as accurately as we please. We charge here only for the accuracy of the distance. The two speeds at which the observation begins and ends are prescribed exactly.
+There is some interest in estimating the error which we may allow in $D$. The polynomial $P$ is now given. We are to distinguish the two signs and the absence of a further term, for every continuation of $P$. Suppose that the error in the reported distance may be anything between $-2^{-b}$ and $2^{-b}$. The calculations with $P$ may be made as accurately as we please. We charge here only for the accuracy of the distance. The two speeds are prescribed exactly.
 
 An error less than $M/8$ will do. If the reported distance differs from $D(P)$ by less than $M/8$ we stop. Otherwise the sign of the difference settles the question. An error of $M$ will not do. The mean of the distances for $P$ and for $P$ with one more term is an admissible report for either.
 
@@ -201,9 +201,9 @@ Let us see how little we need put on the circles, and whether we need put it the
 
 ## 7. Two black semicircles
 
-Colour half of each circle black and the remainder white. Begin each black semicircle where you please. Let the colours be carried round without spreading. This is an addition to the problem. They have no effect upon (1). A translation of a circle through an arc $d$ translates its black semicircle through precisely that arc.
+Colour half of each circle black and the remainder white. Begin each black semicircle where you please. Let the colours be carried round without spreading. This is an addition to the problem. They have no effect upon (1).
 
-At the three speeds $a,a/2,a/4$ take the total lengths $L_0,L_1,L_2$ on which the colours disagree. Compare equal ordinates. We may displace the origin on either circle by any amount, provided we keep the displacement and the common sense of reckoning throughout. We keep no account of where the black begins or which circle is which.
+At the three prescribed speeds $a,a/2,a/4$ take the total lengths $L_0,L_1,L_2$ on which the colours disagree. Compare equal ordinates. We may displace the origin on either circle by any amount, provided we keep the displacement and the common sense of reckoning throughout. We keep no account of where the black begins or which circle is which.
 
 **Theorem 2.** *These three lengths determine everything determined by $D_a$. The first two do not.*
 
@@ -268,18 +268,20 @@ $$
 
 Thus an error of $k$ in each length will admit a common report. Take the means. Any smaller allowance separates the two motions.
 
-For a given initial polynomial and a proposed next term $N$, write $M'=c\,2^{-N}r^{N^2}$. An error less than $M'/4$ in each length suffices to distinguish the two signs and the absence of the term, by (4) and the result just proved. An error of $2M'$ may fail even for the polynomial and a single extension. The number of binary places required is therefore
+For a given initial polynomial and a proposed next term $N$, write $M'=c\,2^{-N}r^{N^2}$. An error less than $M'/4$ in each length alters the maximum above by less than $M'/8$. Compare the altered maximum with $\pm M'/8$. Between these limits we stop. Outside them we have the sign of the discrepancy, by (4). An error of $2M'$ always admits a common report for the polynomial and any single extension. The number of binary places required is therefore
 $$
 N^2\log_2(1/r)+N+O(1).
 $$
 
 We pay for the later journey. We may have measured the earlier one quite correctly.
 
+There is a reason for insisting on the word *prescribed*. Alter the upper speed alone by a small amount. The ratio of the alteration in the arc to that in the speed tends to $F(S)/(S F'(S))$, by §3. It lies between $15/17$ and $17/15$. A small independent error in fixing the occasion is thus quite as serious as an error of the same order in reading the arc.
+
 <!-- page break -->
 
 ## 9. The remaining sign
 
-The colours have saved us a good deal of trouble about the marks. We have still allowed the comparison of two colours at the same ordinate, the addition of lengths, and the recognition of the three speeds. In particular the comparison must be the same comparison each time. If we could move one origin afresh on each occasion we could make all three readings zero, whatever the series.
+We have allowed ourselves exact halves, three exact speeds, the comparison of colours at equal ordinates and the addition of lengths. In particular the comparison must be the same comparison each time. If we could move one origin afresh on each occasion we could make all three readings zero, whatever the series.
 
 Let the positive sense of $y$ be given. Ask for an account of the motion of the first circle. We are told that by the first is meant the one which advances. This is an excellent definition. For the arc between any two of our speeds we can verify every figure in the account.
 
@@ -301,7 +303,7 @@ There is a slight obscurity about the word *we*. Where did we keep our designati
 
 Put a mark on the first circle and allow a comparison of the mark with the motion. If the marked abscissa is $\mu\,2\pi/3$, the answer to the question whether we agree is the sign of $\mu\sigma_1$. Reflect the mark also. Both factors change sign. We have lost no means of agreeing.
 
-Suppose the marked circle advances. I may have marked a particular circle in advance and found on trial that it advanced. Or I may have waited for the motion and marked the advancing circle. In the latter case the assertion that the marked circle advances is a tautology. The mark itself can be placed alike in the two experiments, and the whole subsequent history, down to the last figure, will be the same.
+Suppose the marked circle advances. I may have marked a particular circle beforehand and found on trial that it advanced. Or I may have waited for the motion and marked the advancing circle. In the latter case the assertion that the marked circle advances is a tautology. The mark itself can be placed alike in the two experiments, and the whole subsequent record, down to the last figure, will be the same.[^cowles]
 
 It is easy to suggest a second trial. Change all the signs of (1) and repeat the prescription for putting on the mark. By the first prescription the marked circle now recedes. By the second it still advances.
 
@@ -312,3 +314,5 @@ $$
 where we understand that everything supplied to the prescription goes into the interchange. To keep the mark at the same abscissa, as the first prescription requires, we must have $\mu(-\sigma)=\mu(\sigma)$.
 
 We have changed all the signs a good many times in the course of the argument. The difficulty is to leave one alone.
+
+[^cowles]: The Speaker informed Mr. Cowles that he could not then withdraw his vote and, when Mr. Cowles asked to change it, advised him to withdraw it. [*Congressional Record*, vol. 21, 29 January 1890, p. 949](https://www.govinfo.gov/content/pkg/GPO-CRECB-1890-pt1-v21/pdf/GPO-CRECB-1890-pt1-v21-56-2.pdf#page=4).

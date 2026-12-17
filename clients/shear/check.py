@@ -141,6 +141,36 @@ def colour_check():
     print(f"§§7–8   {size**2} phase pairs. Two readings can agree. Least maximum discrepancy {best} cells.")
 
 
+    # §10. A cell labelled y is matched to b + slope*y on the second circle.
+    def paired(u, v, b, slope=-1):
+        readings = []
+        for x in (0, d, d+e):
+            first = black(u*x)
+            second = black(v*x)
+            readings.append(sum((y in first) != ((b+slope*y) % size in second)
+                                for y in range(size)))
+        return tuple(readings)
+
+    trials = 0
+    # Use the first motion's positive circle as the positive abscissa.
+    # In the second copy sign = -1 reverses the motion at each abscissa.
+    for sign, match, u, slope in product((-1, 1), repeat=4):
+        v = sign * match * u  # match = 1 keeps abscissae together
+        for b in range(size):
+            record = paired(u, v, b, slope)
+            assert (len(set(record)) == 1) == (u == slope*v)
+            if slope == -1 and sign == -1:
+                assert (len(set(record)) == 1) == (match == 1)
+            trials += 1
+
+    # Reflecting cells 0,...,31 sends the first black cell to b-31.
+    # Two advancing circles can agree at the first two or the outer two dates.
+    for shift, expected in [(d, (16, 16, 32)), (d+e, (24, 8, 24))]:
+        b = size//2 - 1 + shift
+        assert paired(1, 1, b) == expected
+        assert paired(1, -1, b) == (expected[0],)*3
+    print(f"§10   {trials} pair comparisons. Both two-date ambiguities reproduced.")
+
 if __name__ == "__main__":
     figures()
     order()

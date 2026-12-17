@@ -316,3 +316,32 @@ where we understand that everything supplied to the prescription goes into the i
 We have changed all the signs a good many times in the course of the argument. The difficulty is to leave one alone.
 
 [^cowles]: The Speaker informed Mr. Cowles that he could not then withdraw his vote and, when Mr. Cowles asked to change it, advised him to withdraw it. [*Congressional Record*, vol. 21, 29 January 1890, p. 949](https://www.govinfo.gov/content/pkg/GPO-CRECB-1890-pt1-v21/pdf/GPO-CRECB-1890-pt1-v21-56-2.pdf#page=4).
+
+<!-- page break -->
+
+## 10. The two additions
+
+We can do without a first circle if we can keep two circles together.
+
+Put beside (1) a second motion with all the signs reversed. For the moment we are given that the reversal was made at the same abscissae. Between the speeds $a$ and $a/2$ we have four displacements in the common sense of $y$,
+$$
++d,\quad -d\qquad\hbox{and}\qquad +d,\quad -d.
+$$
+Their sum is zero. Add them in pairs, one from each motion. There are just two ways of doing this.
+
+| Circles put together | Sums, in either order |
+| --- | --- |
+| Those at equal abscissae | $0,\quad 0$ |
+| Those at unequal abscissae | $2d,\quad -2d$ |
+
+It will do to examine either sum, provided we do so before adding it to the other.
+
+We can make the trial with the colours of §7. Keep the partners together for the three readings. Compare the colour at $y$ on one circle with that at $b-y$ on its partner, keeping $b$ fixed. If the black begins at $y_0$ on the second circle, it begins at $b-y_0-\pi$ when read backwards. A displacement of $v$ therefore counts as $-v$, and the difference of the two beginnings changes by the *sum* of the displacements.
+
+If the sum vanishes, the three lengths of disagreement are equal. They need not be zero. Otherwise we have precisely (7), possibly with both increments reversed. The three lengths cannot be equal, by (8). Indeed, if our addition fails to give zero we obtain the whole series of relative signs. Compare $y$ with $b+y$ instead, and it is the cancelling pair which gives us this information.
+
+What have we learnt by obtaining two zeros? If we were given the reversal, we have established that equal abscissae were paired, without naming either of them. Withdraw the assurance of the reversal. Two copies of the very same motion with unequal abscissae paired will do as well. Interchange the circles of the second copy, taking their colours with them, and every comparison survives.
+
+Restore the assurance. We should now like to know how the pairs were made. We may have joined the circles at equal abscissae before the signs were given. Or we may have tried the additions and kept the pairs which gave zero. We shall have secured precisely the same partners.
+
+It is one thing to find a friend for $-2$ by addition. It is another to find, on adding, that its friend is $2$.

@@ -13,14 +13,19 @@ lake env leanchecker -v Underhand.Delay
 lake env leanchecker -v Underhand.Cutoffs
 lake env leanchecker -v Underhand.Span
 lake env leanchecker -v Underhand.Differences
+lake env leanchecker -v Underhand.Windows
 cd clients
 lake build
 lake env lean Audit.lean
 lake env leanchecker -v Appointments
 lake env leanchecker -v TwoReadings
 lake env leanchecker -v Deadlines
+lake env leanchecker -v Periodic
+lake env leanchecker -v Handoff
 if command -v python3 >/dev/null 2>&1; then
     python3 controls.py
+    python3 windows.py
+    python3 covers.py
 else
     echo "Skipping exact controls because Python 3 was not found."
 fi

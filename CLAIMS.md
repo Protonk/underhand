@@ -120,6 +120,80 @@ Let $S_n=D_n-D_{n+1}=C_n-2C_{n+1}+C_{n+2}$. Supply convergence at fixed positive
 
 [Controls and the first two readings](visits/01/README.md) · [Exact finite checks](clients/controls.py)
 
+## Five readings in either order
+
+Let $C$ be a raw record at equally spaced dates, with one full step fixed in physical units. For $0<q<1$ take
+
+$$
+S_i=C_i-2C_{i+1}+C_{i+2},\qquad
+H_i=q(S_i+S_{i+2})-(1+q^2)S_{i+1}.
+$$
+
+The reader can keep the bit $H_i\ge0$ at an agreed price and appointment. Reversal of the five samples preserves $H_i$. Adding an affine function of the date to all five preserves it too. A common positive gain multiplies it by that gain. See [five_reverse and five_calibration](Underhand/Windows.lean). The bit by itself gives no evidence that the readings are genuine, the dates are late or the limits exist.
+
+### A reflected record — Lean
+
+Put $K=L-4$ on a circle of length $L$. The legal window starts are $0,\ldots,K$. Write the finite curvatures as
+
+$$
+S_i=x_i+x_{K+2-i},\qquad 0\le i\le K+2.
+$$
+
+Write $h$ for the same margin as $H$ computed on $x$ alone. Require $x$ nonnegative and nonincreasing with $h_{i+1}\le q h_i$. These are the three conditions of `Forward`. For $x_i=\sum_a w_a t_a^i$ with $w_a\ge0$ and $0\le t_a\le1$, the last condition follows term by term from
+
+$$
+q h_i-h_{i+1}=\sum_a w_a t_a^i(q-t_a)^2(1-qt_a)\ge0 .
+$$
+
+[Periodic.tests_of_periodic](clients/Periodic.lean) starts one step earlier, with a finite raw sum of $u_a(t_a^i+t_a^{L-i})$ at each cutoff, $u_a\ge0$, $0\le t_a\le1$, and $L\to\infty$. The forward weights for $S$ are $u_a(1-t_a)^2$. A stationary background drops out. Zero multipliers are allowed, including $0^0=1$. The finite sum and both the weights and multipliers can change with the cutoff.
+
+Suppose $K=n+m$ with $n\le m$. The two starts have the same margin $H_n=H_m=h_n+h_m$. Grant the small shortfall $H_n\ge-q^n\epsilon$, with $\epsilon\ge0$. Then $h_n\ge-q^n\epsilon$. Indeed if $h_n<0$, then $h_m\le q^{m-n}h_n<0$. Pulling back gives $h_i\ge-q^i\epsilon\ge-\epsilon$ for every $i\le n$.
+
+Put $z_i=x_i-qx_{i+1}$. Then $h_i=qz_i-z_{i+1}$, so $z_{k+d}\le q^d z_k+d\epsilon$ for $k+d\le n$. Since $(1-q)x_i\le z_i\le x_i$ and the reflected term is at most the forward term on this half, [Forward.earlier](Underhand/Windows.lean) gives the finite estimate
+
+$$
+(1-q) S_{k+d}\le 2(q^d S_k+d\epsilon),\qquad k+d\le n.
+$$
+
+### What passes to the limit — Lean
+
+`WindowTests q s` requires convergence of the folded values at each fixed positive date to $s_k$. For every $D$ require arbitrarily late stages with a successful window whose **nearer** start $n\ge D$. The errors $\epsilon_j$ above tend to zero. Exact signs mean $\epsilon_j=0$. Hold $k=1$ and $d$ fixed in the estimate, then pass to the limit along successes. This gives
+
+$$
+s_{d+1}\le\frac{2s_1}{1-q}q^d .
+$$
+
+No separate limits of the two halves enter. For each generator $v$ of a dense span on the limiting complex Hilbert space, let such an $s$ dominate the second differences of $\|A^k v\|^2$ at all fixed positive dates. Here $A$ is the bounded symmetric limiting half-step. The earlier square identity gives decay on $(A^2-I)v$. Hence [bound_of_windows](Underhand/Windows.lean) gives $\|A^2x\|\le q\|x\|$ off the full fixed space. The proof uses no prior contraction bound on $A^2$. The stages and dates may depend on the generator. [bound_of_relaxed_windows](Underhand/Windows.lean) also allows separate evidence at every price strictly between the target and one.
+
+The verdict can be made in local units inside one exact window. The convergence and absolute error hypotheses refer to the underlying record in common units. Five separately bounded errors of size at most $\eta$ can change $H$ by $4(1+q)^2\eta$, the sum of the absolute coefficients times $\eta$. A vanishing absolute allowance alone can admit a pure slower mode $q<t<1$. At $n=m$ its margin is $2u(1-t)^2t^n(q-t)(1-qt)$, strictly negative and tending to zero. The comparison is sufficient. A mode with a vanishing weight can fail every exact comparison even when its limiting readings vanish.
+
+### The appointment matters — trace algebra and counterexample
+
+For a self-adjoint insertion the [periodic trace](clients/periodic.md) supplies reflected pairs. For eigenvalues $a>b\ge0$, pair the two ordered entries. They give $t=b/a$ and $u=a^L |F_{ba}|^2/Z$ in the raw sum. Equal-eigenvalue blocks contribute a constant. With a general insertion add the records for $F$ and $F^*$ at the **same** start on the same clock. The coefficient uses $|F_{ba}|^2+|F_{ab}|^2$. If the separate fixed-date limits are the respective power curvatures, their sum dominates each. This is why the theorem accepts a majorant. These finite trace identifications are paper arguments.
+
+Rowan found that giving the two orientations separate appointments can count one success twice. Take
+
+$$
+T=\operatorname{diag}(1,2/3,1/3),\quad q=1/2,\quad
+F=|1\rangle\langle0|+|0\rangle\langle2|.
+$$
+
+With $m=L-4-n$ the raw numerator is $(2/3)^n+(1/3)^{L-n}$. Thus
+
+$$
+81 Z H_F(n)=5(1/3)^m-(2/3)^n,\qquad H_{F^*}(m)=H_F(n).
+$$
+
+Set $L=4j+4$. Give $F$ date $3j$ and $F^*$ date $j$. Both pass for every $j\ge1$ because $8/27<1/3$. Both starts escape from both ends. The fixed-date limits are the actual vacuum readings. The identity and these two insertions prepare a spanning set. The full step off the vacuum has norm $2/3$.
+
+At a shared date the sum is negative for every split with $n,m\ge3$, since each summand $(5-2^i)/3^i$ for $i=n,m$ is negative. Separate gains before adding can undo this repair. Multiplying the positive report at $3j$ by $2^j$ makes the sum there positive again. A common gain after pairing preserves the verdict.
+
+[How much must the two readers communicate?](clients/handoff.md) · [First accounts and objections](visits/02/README.md) · [Finite checks](clients/windows.py)
+
+## Which observations separate the profiles?
+
+[Who pays for the second change?](clients/covers.md) is an independent paper calculation using a different project's finite polymer functional. The same observations and the same prices of individual changes permit opposite rankings for joint changes. On three disjoint squares we also give a family of readings sufficient to recover the effective profile. This is a separate question from the transfer estimates.
+
 ## Connection to the prize — conditional
 
 Suppose a specific theory supplies a nonnegative self-adjoint energy $H$ with kernel exactly the vacuum line. Work on its orthogonal complement and require that space to be nonzero. Fix a physical time $a>0$ and take $A=\exp(-aH/2)$ there. By the spectral theorem, if $m$ is the infimum of the remaining spectrum then $\|A^2\|=\exp(-am)$. A common $0<q<1$ in the theorem would give $m\ge-\log(q)/a>0$. The nonempty spectrum on the complement makes $m$ finite. This spectral argument and the identification with a field theory are outside the current formalization.

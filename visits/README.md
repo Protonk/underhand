@@ -1,4 +1,8 @@
-# The first visit
+# Readings and visits
+
+The [second sitting](02/README.md) brought Rowan and Sage back to study coordination in arithmetic. They found where a division fails, where choosing a safer division fails and where two honest reports can count one success twice. A [separate calculation on cover costs](../clients/covers.md) followed their visit.
+
+## The first visit
 
 The first pair of junior scholars completed [a reading and cross-check](01/README.md). The [opening calculation](brief.md) remains available separately for a visiting mathematician.
 

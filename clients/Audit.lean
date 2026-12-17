@@ -1,5 +1,6 @@
 import TwoReadings
 import Deadlines
+import Handoff
 import Lean.Util.CollectAxioms
 
 #check Underhand.delayed_iff
@@ -8,6 +9,11 @@ import Lean.Util.CollectAxioms
 #check Underhand.lateUpper_iff
 #check Underhand.bound_of_second_differences
 #check Underhand.bound_of_differences
+#check Underhand.bound_of_windows
+#check Underhand.bound_of_relaxed_windows
+#check Periodic.tests_of_periodic
+#check Handoff.realized
+#check Handoff.distinct_transcripts
 #check Appointments.from_enclosures
 #check Appointments.witness
 
@@ -24,6 +30,15 @@ run_cmd
     ``Underhand.reading_of_difference, ``Underhand.full_step_of_decay,
     ``Underhand.bound_off_fixed_space, ``Underhand.bound_of_second_differences,
     ``Underhand.bound_of_differences,
+    ``Underhand.margin_curvature, ``Underhand.five_reverse, ``Underhand.five_calibration,
+    ``Underhand.margin_folded, ``Underhand.forward_mixture,
+    ``Underhand.Forward.transport, ``Underhand.Forward.prefix, ``Underhand.Forward.earlier,
+    ``Underhand.WindowTests.decay, ``Underhand.bound_of_windows,
+    ``Underhand.bound_of_relaxed_windows,
+    ``Periodic.curvature_modes, ``Periodic.curvature_folded, ``Periodic.margin_add,
+    ``Periodic.margin_at_start, ``Periodic.tests_of_periodic,
+    ``Handoff.positive, ``Handoff.unit_root, ``Handoff.column_power, ``Handoff.realized,
+    ``Handoff.five_samples, ``Handoff.decision, ``Handoff.distinct_transcripts,
     ``Deadlines.budget_of_norm, ``Deadlines.norm_of_bounded_dates,
     ``Deadlines.norm_of_unrestricted_dates, ``Deadlines.norm_of_deadlines,
     ``Appointments.from_enclosures, ``Appointments.witness,

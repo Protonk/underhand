@@ -18,6 +18,8 @@ If a comparison may miss by a vanishing absolute error, waiting can hide every s
 
 On a periodic clock the two readings at the middle can even agree exactly. [A third reading](clients/periodic.md) detects what they concealed.
 
+[Five readings](CLAIMS.md#five-readings-in-either-order) let us reverse a window and keep one comparison bit. What had to reach the comparison before we could do that? [Two readers share the middle three numbers.](clients/handoff.md)
+
 ## Use it
 
 ~~~sh

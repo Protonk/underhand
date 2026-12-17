@@ -13,7 +13,7 @@ lake build
 
 The founding checkout has a local dependency cache. A fresh clone needs access to the pinned toolchain and dependencies on first use. The client depends on the root by relative path and shares its package cache. To build the example alone, run `lake build` from `clients/`.
 
-The [check](scripts/check.sh) verifies the guide digest if present, builds both packages, replays the compiled proof modules with `leanchecker` and runs [the audit](clients/Audit.lean). The audit prints the types of the main results and inspects the transitive axioms of its listed declarations. It rejects anything outside `propext`, `Classical.choice` and `Quot.sound`. Replay uses the Lean kernel. The check makes no claim about the truth of assumptions supplied as theorem arguments. With Python 3.8 or later available it also runs [small exact controls](clients/controls.py) using the standard library.
+The [check](scripts/check.sh) verifies the guide digest if present, builds both packages, replays the compiled proof modules with `leanchecker` and runs [the audit](clients/Audit.lean). The audit prints the types of the main results and inspects the transitive axioms of its listed declarations. It rejects anything outside `propext`, `Classical.choice` and `Quot.sound`. Replay uses the Lean kernel. The check makes no claim about the truth of assumptions supplied as theorem arguments. With Python 3.8 or later available it also runs [small exact controls](clients/controls.py) using the standard library, including [the window checks](clients/windows.py) and [cover examples](clients/covers.py).
 
 ## Choose a test
 
@@ -27,8 +27,12 @@ All of these names are in the `Underhand` namespace. Dates are counts of full st
 | All fixed positive limits on generators and arbitrarily late upper readings | [`lateUpper_iff`](Underhand/Span.lean) |
 | Raw drops with contractive cutoff powers | [`bound_of_differences`](Underhand/Differences.lean) |
 | Raw second differences with possibly expansive cutoff powers | [`bound_of_second_differences`](Underhand/Differences.lean) |
+| Five raw readings on reflected records, with a shared price | [`bound_of_windows`](Underhand/Windows.lean) |
+| A separate sequence of windows at each relaxed price | [`bound_of_relaxed_windows`](Underhand/Windows.lean) |
 
-[Deadlines](clients/Deadlines.lean) instantiates the two-date theorem with unrestricted waits, label-specific ceilings and a growing schedule. [Periodic traces](clients/periodic.md) explains the distinction between the last two rows. Both rows bound the action on the orthogonal complement of all fixed vectors.
+[Deadlines](clients/Deadlines.lean) instantiates the two-date theorem with unrestricted waits, label-specific ceilings and a growing schedule. [Periodic traces](clients/periodic.md) explains the distinction between the two difference tests. The last four rows bound the action on the orthogonal complement of all fixed vectors.
+
+[Periodic.tests_of_periodic](clients/Periodic.lean) turns a sequence of signs on finite sums of reflected powers into `WindowTests`. A majorant for each generator suffices, so a sum can cover both members of an adjoint pair. [Handoff.realized and Handoff.distinct_transcripts](clients/Handoff.lean) check the example where [the resulting bit is expensive to compute](clients/handoff.md).
 
 ## Start another client
 

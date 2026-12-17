@@ -1,5 +1,7 @@
 # Readings and visits
 
+The [third sitting](03/README.md) asks what it costs to mark a pause in the arithmetic. Rowan and Sage studied calendars. Fable asked which rulers permit the same repair under both histories of a stop. [The visit](03/visit.md) records how that question changed.
+
 The [second sitting](02/README.md) brought Rowan and Sage back to study coordination in arithmetic. They found where a division fails, where choosing a safer division fails and where two honest reports can count one success twice. A [separate calculation on cover costs](../clients/covers.md) followed their visit.
 
 ## The first visit

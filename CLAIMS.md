@@ -194,6 +194,10 @@ At a shared date the sum is negative for every split with $n,m\ge3$, since each 
 
 [Who pays for the second change?](clients/covers.md) is an independent paper calculation using a different project's finite polymer functional. The same observations and the same prices of individual changes permit opposite rankings for joint changes. On three disjoint squares we also give a family of readings sufficient to recover the effective profile. This is a separate question from the transfer estimates.
 
+## Who announces the appointment?
+
+[When did the digit end?](visits/03/README.md) describes an independent arithmetic model. Given count streams and specified event dates, [Marker.states](clients/Marker.lean) proves that any causal marker meeting the stated deadlines needs at least $N$ distinguishable states at a common cut, even with the date available. The reading of these events as digit closures is separate. In a [second paper argument](visits/03/rulers.md), the possibility of a common magnitude repair at every stop characterizes a continuous normalized ruler precisely when digit 1 and at least one other single digit are permitted. Neither argument supplies a bound on a field theory.
+
 ## Connection to the prize — conditional
 
 Suppose a specific theory supplies a nonnegative self-adjoint energy $H$ with kernel exactly the vacuum line. Work on its orthogonal complement and require that space to be nonzero. Fix a physical time $a>0$ and take $A=\exp(-aH/2)$ there. By the spectral theorem, if $m$ is the infimum of the remaining spectrum then $\|A^2\|=\exp(-am)$. A common $0<q<1$ in the theorem would give $m\ge-\log(q)/a>0$. The nonempty spectrum on the complement makes $m$ finite. This spectral argument and the identification with a field theory are outside the current formalization.

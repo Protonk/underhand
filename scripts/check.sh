@@ -22,10 +22,13 @@ lake env leanchecker -v TwoReadings
 lake env leanchecker -v Deadlines
 lake env leanchecker -v Periodic
 lake env leanchecker -v Handoff
+lake env leanchecker -v Marker
 if command -v python3 >/dev/null 2>&1; then
     python3 controls.py
     python3 windows.py
     python3 covers.py
+    python3 ../visits/03/clock.py
+    python3 ../visits/03/rulers.py
 else
     echo "Skipping exact controls because Python 3 was not found."
 fi

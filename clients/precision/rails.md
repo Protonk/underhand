@@ -70,3 +70,9 @@ There is a harder case even with perfectly steady operating rules. Let the instr
 Compare a penny with retention $3/4$ and an instrument with retention $2/3$ to a penny with retention $1/2$ and a fixed instrument. **Every finite sequence of reports has exactly the same probability in the two experiments.** Even keeping every report will not separate them. This assumes the reports are the only observations. Passing a known sign through the same orientation at each reading would reveal it.
 
 That returns me to Figure 4. The identity check and the compressed job have to come back to the original rails. **What would let an inhabitant establish that the reference and the reading went through the same change?**
+
+### A clock to return to
+
+Peter D. Pešić, [The smallest clock](https://doi.org/10.1088/0143-0807/14/2/010), *European Journal of Physics* 14 (1993), 90–92. Adam’s copy is in `~/Desktop/Papers/Misc physics and tech/the smallest clock.pdf`.
+
+On p. 90 Pešić asks what must be added to an oscillator to register elapsed time. On p. 91 compare the accuracy estimated for the clock with the interval one can read from its biological record. What keeps count of the turns, and who can read that count? Revisit [Brualla’s comment](https://doi.org/10.1088/0143-0807/34/3/L65) and [Pešić’s reply](https://doi.org/10.1088/0143-0807/34/3/L69) before using the numerical bound.

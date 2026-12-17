@@ -8,6 +8,8 @@ Reading note, 16 December 2026. The outside results below are inputs from the tw
 
 [Arithmetic tensor geometry](https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf), §1.1–1.2. The new obstruction survives a specific combination of a small error in norm and a divisible integer error. In Corollary 1.2 the ratio of denominator bits to congruence bits must vanish, as must the relative norm error. Page 3 compares a diagonal and a sum of three terms with the same ranks across every cut and an unbounded separation in price. Appendix A identifies a class where the cut ranks **do** suffice. [We used it here.](codes.md)
 
+[What has to stay the same?](rails.md) follows Figure 4 through the controller’s self-application, checks ChatGPT’s rank-five example and returns to the instrument question.
+
 ## The inventory of permissions in §16
 
 **Changing the parameters.** Definition 16.1, p. 76, requires a value bound at every complex assignment. The parameter size restriction concerns the given assignment. These quantifiers have different jobs. At the end of §17.3, pp. 91–92, repeated read blocks use tied variables. Varying them independently would grant a different circuit.

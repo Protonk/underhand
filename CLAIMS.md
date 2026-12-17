@@ -198,6 +198,8 @@ When $2Y$ is longest, the triangle inequalities make two successive subtractions
 
 If instead one stores the ends and the excess modulo $M$ for counts below $M$, [two_lifts](Underhand/Lift.lean) shows exactly how two distinct admissible middles must differ. [triangle_lift](Underhand/Lift.lean) gives a sufficient promise for unique recovery. `Sheets.reflected` realizes the ambiguous pair used in [The price of the missing digit](clients/precision/codes.md). The calculation of the tensor price there is a paper consequence of an external theorem, independently of the Lean checks. [The reset estimate](clients/precision/tensor.md), [unequal registers](clients/precision/returns.md) and [two travellers](clients/precision/alongside.md) are separate calculations.
 
+[What has to stay the same?](clients/precision/rails.md) records the reading of §§15–16, a five-evaluation reconstruction and a separate two-sign calculation. On a fixed clock, with only the product of the signs visible, even the complete law of reports identifies only the product of the two independent retention parameters. These are paper arguments.
+
 ## Which observations separate the profiles?
 
 [Who pays for the second change?](clients/covers.md) is an independent paper calculation using a different project's finite polymer functional. The same observations and the same prices of individual changes permit opposite rankings for joint changes. On three disjoint squares we also give a family of readings sufficient to recover the effective profile. This is a separate question from the transfer estimates.

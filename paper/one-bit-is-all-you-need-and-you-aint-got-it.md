@@ -99,7 +99,7 @@ Schlaufman’s star is the primary in the binary 2MASS J18082002−5104378. All 
 
 I’m glad they printed the other two answers.
 
-I’d identified the star by the disagreement about its age.
+I bet they knew someone would depend upon it.
 
 [^names]: Boylan-Kolchin and Weisz, [Table 2 and p. 12, June 2021 preprint](https://arxiv.org/pdf/2103.15825v2#page=11). The first age is printed as 13.53 billion years in the table and 13.535 in the discussion. I’ve subtracted central values throughout.
 

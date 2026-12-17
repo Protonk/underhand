@@ -2,6 +2,7 @@ import TwoReadings
 import Deadlines
 import Handoff
 import Marker
+import Sheets
 import Lean.Util.CollectAxioms
 
 #check Underhand.delayed_iff
@@ -18,6 +19,16 @@ import Lean.Util.CollectAxioms
 #check Appointments.from_enclosures
 #check Appointments.witness
 #check Marker.states
+#check Underhand.Word.leRatio_iff
+#check Underhand.Word.detour_balance
+#check Underhand.Word.window_margin
+#check Underhand.Word.excess_reading
+#check Underhand.two_lifts
+#check Underhand.triangle_lift
+#check Sheets.reflected
+#check Sheets.opposite
+#check Sheets.fixed_bill
+#check Sheets.rounded
 
 open Lean in
 run_cmd
@@ -37,6 +48,15 @@ run_cmd
     ``Underhand.Forward.transport, ``Underhand.Forward.prefix, ``Underhand.Forward.earlier,
     ``Underhand.WindowTests.decay, ``Underhand.bound_of_windows,
     ``Underhand.bound_of_relaxed_windows,
+    ``Underhand.Fits.small, ``Underhand.Fits.twice, ``Underhand.Fits.on_grid,
+    ``Underhand.Fits.sub, ``Underhand.Fits.remainder, ``Underhand.Fits.triangle,
+    ``Underhand.Fits.on_three, ``Underhand.Word.detour_balance, ``Underhand.Word.leRatio_iff,
+    ``Underhand.Word.outside, ``Underhand.Word.excess_val, ``Underhand.Word.window_iff,
+    ``Underhand.Word.window_margin, ``Underhand.Word.curve_of_scale,
+    ``Underhand.Word.curvature_reading, ``Underhand.Word.curve_of_reading,
+    ``Underhand.Word.excess_reading, ``Underhand.two_lifts, ``Underhand.triangle_lift,
+    ``Sheets.erased, ``Sheets.reflected, ``Sheets.four, ``Sheets.opposite, ``Sheets.fixed_bill,
+    ``Sheets.fit, ``Sheets.rounded,
     ``Periodic.curvature_modes, ``Periodic.curvature_folded, ``Periodic.margin_add,
     ``Periodic.margin_at_start, ``Periodic.tests_of_periodic,
     ``Handoff.positive, ``Handoff.unit_root, ``Handoff.column_power, ``Handoff.realized,

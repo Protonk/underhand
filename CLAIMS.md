@@ -190,6 +190,14 @@ At a shared date the sum is negative for every split with $n,m\ge3$, since each 
 
 [How much must the two readers communicate?](clients/handoff.md) · [First accounts and objections](visits/02/README.md) · [Finite checks](clients/windows.py)
 
+### Working precision at the comparison — Lean
+
+Let $X,Y,Z$ be three **exact** consecutive curvatures in one positive unit with $Y^2\le XZ$. Let $q>0$ and supply the surcharge $(1-q)^2/q=u/v$ with $v>0$ and $2u\le v$. In particular this covers $1/2\le q\le1$ when the surcharge has a representable ratio. If $X,Y,Z,u,v$ fit $p$ binary significant bits each, [Word.window_margin](Underhand/WindowWords.lean) certifies the exact sign decision with every numerical write fitting $p$ bits. Zero and equality are included. Range, memory for control, and the acquisition of exact inputs are separate.
+
+When $2Y$ is longest, the triangle inequalities make two successive subtractions exact. For an operator record [Word.excess_reading](Underhand/WindowWords.lean) identifies their result in the common unit as $\|A^i(A^2-I)^2v_0\|^2$ for the original preparation $v_0$. Otherwise $X+Z-2Y\ge Y/2$ and the window passes. [The proof and the rounding counterexample](clients/precision/README.md) include two legal preparations indistinguishable from separately rounded bills. [Sheets](clients/Sheets.lean) checks the identities and the two nearest-even grids. Any inference at cutoffs still needs the hypotheses above.
+
+If instead one stores the ends and the excess modulo $M$ for counts below $M$, [two_lifts](Underhand/Lift.lean) shows exactly how two distinct admissible middles must differ. [triangle_lift](Underhand/Lift.lean) gives a sufficient promise for unique recovery. `Sheets.reflected` realizes the ambiguous pair used in [The price of the missing digit](clients/precision/codes.md). The calculation of the tensor price there is a paper consequence of an external theorem, independently of the Lean checks. [The reset estimate](clients/precision/tensor.md), [unequal registers](clients/precision/returns.md) and [two travellers](clients/precision/alongside.md) are separate calculations.
+
 ## Which observations separate the profiles?
 
 [Who pays for the second change?](clients/covers.md) is an independent paper calculation using a different project's finite polymer functional. The same observations and the same prices of individual changes permit opposite rankings for joint changes. On three disjoint squares we also give a family of readings sufficient to recover the effective profile. This is a separate question from the transfer estimates.

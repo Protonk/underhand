@@ -20,6 +20,8 @@ On a periodic clock the two readings at the middle can even agree exactly. [A th
 
 [Five readings](CLAIMS.md#five-readings-in-either-order) let us reverse a window and keep one comparison bit. What had to reach the comparison before we could do that? [Two readers share the middle three numbers.](clients/handoff.md)
 
+In [When may we subtract?](clients/precision/README.md), both bills round to 42. One calculation owes a yes and the other a no. The geometry of the same comparison allows an exact decision at the original width.
+
 ## Use it
 
 ~~~sh

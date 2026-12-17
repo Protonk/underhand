@@ -34,6 +34,12 @@ All of these names are in the `Underhand` namespace. Dates are counts of full st
 
 [Periodic.tests_of_periodic](clients/Periodic.lean) turns a sequence of signs on finite sums of reflected powers into `WindowTests`. A majorant for each generator suffices, so a sum can cover both members of an adjoint pair. [Handoff.realized and Handoff.distinct_transcripts](clients/Handoff.lean) check the example where [the resulting bit is expensive to compute](clients/handoff.md).
 
+## Compute one sign
+
+[Word.window](Underhand/WindowWords.lean) accepts three curvature words in common units, the two words for a surcharge, and proofs of log convexity, positive denominator and surcharge at most one half. `Word.window_margin` identifies its reply with the sign of `margin` at the corresponding rate. `Word.curve_of_reading` supplies the log convexity proof from operator data. `Word.excess_reading` identifies the exact word for the squared norm when twice the middle is longest.
+
+[Word.leRatio](Underhand/Arithmetic.lean) compares ratios without storing cross products. [two_lifts and triangle_lift](Underhand/Lift.lean) concern modular storage, a separate restriction from word width. [Sheets](clients/Sheets.lean) includes executable checks with three and five significant bits. The [calculation and controls](clients/precision/README.md) give the width convention, hypotheses and failure cases.
+
 ## Start another client
 
 In a separate Lake project using the same `lean-toolchain`, add this to `lakefile.toml`, substituting the path to your checkout.

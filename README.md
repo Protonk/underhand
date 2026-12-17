@@ -30,6 +30,12 @@ A listener arrives late. She hears three consecutive questions and gets none of 
 
 [![One tape shown by date, a run of 8,228 answers and the same run by waiting time.](clients/tabanrng/dates.png)](https://protonk.github.io/underhand/#grooves)
 
+## Where does the post put its answer?
+
+[The Road That Reports](clients/street/the-road-that-reports.md) · [PDF](clients/street/the-road-that-reports.pdf) · [The two calendars](https://protonk.github.io/underhand/street/) · [Exact replay](clients/street/README.md)
+
+Dido writes two copies of an answer into the road itself. Count from the office or start afresh at each group. On the same supplied street the second convention reverses both gap verdicts.
+
 ## Which circle did we mark?
 
 [One Bit Is All You Need, And You Ain't Got It](clients/shear/one-bit-is-all-you-need-and-you-aint-got-it.md) · [PDF](clients/shear/one-bit-is-all-you-need-and-you-aint-got-it.pdf) · Working draft

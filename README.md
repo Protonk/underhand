@@ -36,11 +36,11 @@ A listener arrives late. She hears three consecutive questions and gets none of 
 
 Dido writes two copies of an answer into the road itself. Count from the office or start afresh at each group. On the same supplied street the second convention reverses both gap verdicts.
 
-## Which circle did we mark?
+## Will there be another move?
 
-[One Bit Is All You Need, And You Ain't Got It](clients/shear/one-bit-is-all-you-need-and-you-aint-got-it.md) · [PDF](clients/shear/one-bit-is-all-you-need-and-you-aint-got-it.pdf) · Working draft
+[One Bit Is All You Need, And You Ain't Got It](clients/shear/one-bit-is-all-you-need-and-you-aint-got-it.md) · [PDF](clients/shear/one-bit-is-all-you-need-and-you-aint-got-it.pdf) · [Clock proofs](Underhand/Circuit.lean) · [Exact replay](clients/shear/circuit.py)
 
-Colour half of each of two circles black. The circles turn in opposite directions. Three measurements of the length over which the colours disagree recover the relative signs of a Fourier series, even if we have no idea where either black semicircle began. What changes if we take the instrument along when we reflect the motion?
+Colour half of each of two circles black. The circles turn in opposite directions. Three measurements of the length over which the colours disagree recover the relative signs of a Fourier series, even if we have no idea where either black semicircle began. One sign remains. Use the signs to set two rings of switches. Watch their occupied and vacant places for as long as you please. Join the two rings at a pair of vacancies. Will the joined ring move?
 
 ## Reproduce the experiments
 

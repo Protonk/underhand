@@ -6,3 +6,4 @@ import Underhand.Windows
 import Underhand.Arithmetic
 import Underhand.WindowWords
 import Underhand.Lift
+import Underhand.Circuit

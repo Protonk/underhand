@@ -15,6 +15,10 @@ The [Python experiments](scripts/experiments.sh) can run independently of Lean. 
 
 The [check](scripts/check.sh) verifies the guide digest if present, builds both packages, replays the compiled proof modules with `leanchecker` and runs [the audit](clients/Audit.lean). The audit prints the types of the main results and inspects the transitive axioms of its listed declarations. It rejects anything outside `propext`, `Classical.choice` and `Quot.sound`. Replay uses the Lean kernel. The check makes no claim about the truth of assumptions supplied as theorem arguments. With Python 3.8 or later available it also runs [small exact controls](clients/controls.py) using the standard library, including [the window checks](clients/windows.py) and [cover examples](clients/covers.py).
 
+## Counting changes on a ring
+
+Import `Underhand.Circuit` for [the exchange rule and clocks](Underhand/Circuit.lean). Read the occupations from a chosen switch, keeping its setting separately. `Move.account` prices a crossing there. `Move.short_tick` and `Move.long_tick` give the clocks and `shift` compares adjacent choices of beginning. `short_bound` and `long_bound` apply to any function on the indicated states with the one-tick property. `Walk.more` proves continued motion from a moving row. `quiet_iff` gives the exact number of moves for which a particular switch can be kept still. The [ledger](CLAIMS.md#the-dissenting-clerk-and-the-two-cuts) separates the statements about exchanges from the operator used after the join.
+
 ## Choose a test
 
 All of these names are in the `Underhand` namespace. Dates are counts of full steps of one fixed duration. See [the hypotheses and proofs](CLAIMS.md#cutoffs-and-the-cost-of-waiting).

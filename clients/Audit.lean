@@ -1,3 +1,4 @@
+import Underhand.Circuit
 import TwoReadings
 import Deadlines
 import Handoff
@@ -25,6 +26,13 @@ import Lean.Util.CollectAxioms
 #check Underhand.Word.excess_reading
 #check Underhand.two_lifts
 #check Underhand.triangle_lift
+#check Underhand.Circuit.Move.account
+#check Underhand.Circuit.Move.long_tick
+#check Underhand.Circuit.shift
+#check Underhand.Circuit.short_bound
+#check Underhand.Circuit.long_bound
+#check Underhand.Circuit.quiet_iff
+#check Underhand.Circuit.Walk.more
 #check Sheets.reflected
 #check Sheets.opposite
 #check Sheets.fixed_bill
@@ -55,6 +63,11 @@ run_cmd
     ``Underhand.Word.window_margin, ``Underhand.Word.curve_of_scale,
     ``Underhand.Word.curvature_reading, ``Underhand.Word.curve_of_reading,
     ``Underhand.Word.excess_reading, ``Underhand.two_lifts, ``Underhand.triangle_lift,
+    ``Underhand.Circuit.same_differences, ``Underhand.Circuit.change,
+    ``Underhand.Circuit.Move.preserved, ``Underhand.Circuit.Move.account,
+    ``Underhand.Circuit.Move.short_tick, ``Underhand.Circuit.Move.long_tick,
+    ``Underhand.Circuit.shift, ``Underhand.Circuit.live, ``Underhand.Circuit.Walk.more,
+    ``Underhand.Circuit.quiet_iff, ``Underhand.Circuit.turn, ``Underhand.Circuit.short_bound, ``Underhand.Circuit.long_bound,
     ``Sheets.erased, ``Sheets.reflected, ``Sheets.four, ``Sheets.opposite, ``Sheets.fixed_bill,
     ``Sheets.fit, ``Sheets.rounded,
     ``Periodic.curvature_modes, ``Periodic.curvature_folded, ``Periodic.margin_add,

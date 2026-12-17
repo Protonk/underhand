@@ -17,6 +17,7 @@ lake env leanchecker -v Underhand.Windows
 lake env leanchecker -v Underhand.Arithmetic
 lake env leanchecker -v Underhand.WindowWords
 lake env leanchecker -v Underhand.Lift
+lake env leanchecker -v Underhand.Circuit
 cd clients
 lake build
 lake env lean Audit.lean

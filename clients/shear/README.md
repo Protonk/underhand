@@ -25,3 +25,11 @@ python3 -m clients.shear.circuit
 ```
 
 [The first](check.py) brackets arcs and checks colour comparisons and the writings of §11. [The second](circuit.py) follows the switches, cuts and roads of §§12–17. Each prints the ranges it checks. For the clock proofs see [Circuit.lean](../../Underhand/Circuit.lean) and the [library guide](../../LIBRARY.md#replay).
+
+## The last place
+
+```sh
+python3 clients/precision/last_place.py
+```
+
+[The calculation for §12a](../precision/last-place.md) follows the clerks through both orders of business, varies the number of decimal places and counts the ways in which their figures can come to rest or keep changing places.

@@ -848,6 +848,45 @@ At each change a guest crosses from the predecessor’s side. The clerk can coun
 
 <!-- page break -->
 
+## 12a. The last place
+
+The clerk is to rub out a number and enter $.24904000$ in its place, to four decimals.
+
+He would like to know what number he rubbed out.
+
+In his dissertation Kahan considers the pair of equations[^lastplace]
+
+$$
+x=.0100+.9600y,\qquad y=.0100+.9600x.
+$$
+
+The solution is $x=y=.2500$. We are going to improve on a first guess. Our clerk keeps $x$. As soon as he has made his entry a second clerk uses it in finding the new $y$. This is the ordinary Gauss–Seidel iteration.
+
+Let $y=.2490$. We might have put down $.2510$ for $x$ or we might have put down $.2490$. In either case the new $x$ is $.24904000$ and the new $y$ is $.24907840$. If we do the arithmetic exactly the two accounts agree from the first entry onwards.
+
+Kahan proposes that we keep four decimals in the *alteration* of an entry, dropping the remaining figures towards zero. Here is the clerk’s first addition.
+
+| Old $x$ | Alteration proposed | Alteration made | New $x$ |
+| ---: | ---: | ---: | ---: |
+| $.2510$ | $-.00196000$ | $-.0019$ | $.2491$ |
+| $.2490$ | $+.00004000$ | $0$ | $.2490$ |
+
+The alterations proposed for $y$ are now $+.00013600$ and $+.00004000$ respectively. The second clerk adds $.0001$ or nothing. We have $.2491$ in both places or $.2490$ in both. In the first account each proposed alteration is now $.00003600$, in the second $.00004000$. We may leave the clerks at work for ever. They will never alter another figure.
+
+It may seem odd to have taken pains to write $.2491$ when $.2490$ was nearer.
+
+Let us make a small alteration in the hours of business. Each clerk is to read the other’s entry before either writes. This is Jacobi’s iteration. Start with $.2510$ and $.2490$. To eight places the proposals are $.24904000$ and $.25096000$. Take the nearer number at four places in each case. The two entries have changed places. At the next turn they change back.
+
+By Kahan’s rule each comes one unit in the last place nearer the answer at every turn. Indeed, if each is $k$ units from the answer, one on either side, each alteration proposed is $1.96k$ units in magnitude. For $k=10,9,\ldots,1$ the nearest integer is $2k$. On dropping the fraction we have $2k-1$. At the tenth turn the clerks agree.
+
+Our clerk need have kept very little of the number he rubbed out. Was it above $.24904000$? If so he writes $.2491$. Otherwise he writes $.2490$.
+
+In carrying out the operation exactly we have dispensed with a piece of information required to carry it out approximately.
+
+[^lastplace]: W. Kahan, *Gauss-Seidel Methods of Solving Large Systems of Linear Equations*, doctoral thesis, University of Toronto, 1958, pp. 2.1–2.2 and 4.1–4.4. The exchange is his example on p. 4.2, the rule his Prescription 4.3. The [two accounts and the count of turns](https://github.com/Protonk/underhand/blob/main/clients/precision/last-place.md) are ours.
+
+<!-- page break -->
+
 ## 13. Which end of the film?
 
 Take any number $n\ge 3$ of switches. Write 1 for an occupied place and 0 for a vacancy. We have now two sorts of 1. A line of switches $0110$, for example, gives the line of places $1010$, including the place from the last switch back to the first.

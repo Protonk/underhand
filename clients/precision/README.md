@@ -61,6 +61,7 @@ A contribution $a$ at multiplier $t$ needs raw weight $a/(t^3(1-t)^2)$. Both $d=
 
 ## Other places to stop
 
+* [The last place](last-place.md) gives two clerks the same exact replacement. Kahan’s rule obliges them to write different numbers.
 * [The price of the missing digit](codes.md) computes the change in a tensor price when the middle is doubled. The operational counterexample uses a four-step clock.
 * [Reading the two tensor papers](tensor.md) follows the coefficient recovery in §16 and the reset in Figure 5.
 * [What came back?](returns.md) follows one unequal write through an entire apparent period.

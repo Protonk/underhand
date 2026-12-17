@@ -240,6 +240,12 @@ Section 10 pairs two copies of the same relative series over the same speed inte
 
 In §11 the last one or two signs of a finite shear must report the product of *all* its signs. With two equal copies, every preceding string admits a unique completion. With the three readings fixed, an even total length fixes the product and a promise of correct writing selects an orientation. At odd length we can instead check the writing, and a correct pair still admits both orientations. These are conditions on admissible motions. No writing mechanism is inferred from the shear. The replay enumerates 8,176 strings with one through nine prior signs and one through four identical copies.
 
+## The last place
+
+In [One Bit, §12a](paper/one-bit-is-all-you-need-and-you-aint-got-it.md#12a-the-last-place) the exact first Gauss–Seidel replacement agrees for two starts. At four decimal places Kahan’s Prescription 4.3 gives different permanent pairs. Given the exact proposal between grid points, one bit specifying the side of the old entry is necessary in general and sufficient for that write.
+
+The [calculation](clients/precision/last-place.md) treats Kahan’s two equations on an unbounded decimal grid, with exact proposals and one update of both entries per sweep. In units of the last place about the solution, nearest rounding admits 25 fixed pairs under either schedule and 300 proper two-cycles under Jacobi alone. Truncating the changes admits 49 fixed pairs and no other cycles under either schedule. The [rational replay](clients/precision/last_place.py) checks the examples at four through thirteen places and the classification for all 10,201 starts in the square of radius 50. The proof for all integer pairs is on paper.
+
 ## The dissenting clerk and the two cuts
 
 [One Bit, §§12–15](paper/one-bit-is-all-you-need-and-you-aint-got-it.md#12-the-vacant-place) uses the individual stage rule of Sutherland’s *Micropipelines*, Figs. 8 and 10, on a ring. One move is one change, with an arbitrary choice of enabled switch. In the three-place instance the six successive seatings reproduce [*When, Again?*](https://github.com/Protonk/widdershins/blob/main/papers/when-again/when-again.md). The argument starts with the signs in §11. The author of the machine has access to those signs. The clerk given the lengths does not.

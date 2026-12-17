@@ -56,7 +56,7 @@ def group_code(sizes, missing, symbols, radix):
                 if len(new[j]) != len(known[j]) * sizes[i]:
                     break
             else:
-                result = visit(weights | {i: w}, new)
+                result = visit({**weights, i: w}, new)
                 if result is not None:
                     return result
         return None

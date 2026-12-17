@@ -1,0 +1,147 @@
+"""Exact finite checks for One Bit Is All You Need, And You Ain't Got It.
+
+Run with Python 3.8 or later. The Fourier calculations bound the true arcs.
+The separate integer circle tests exercise the comparison on literal colourings.
+"""
+
+from fractions import Fraction as Q
+from itertools import combinations, product
+from math import isqrt
+
+
+def terms(signs):
+    """The first entry is sigma_1. Subsequent frequencies double."""
+    for i, sign in enumerate(signs):
+        yield 2**i, (-1)**i * signs[0] * sign
+
+
+def root(signs, speed, bits):
+    """Bracket F(q) = speed on [0,1/4] by integer bisection, using (3)."""
+    # For q = j / 2^b the common denominator of F/c is 2^(b*N^2+N).
+    last = 2**(len(signs)-1)
+    lo = 0
+    for b in range(3, bits+3):
+        j = 2*lo + 1
+        shift = b*last**2 + last
+        numerator = sum(eps * j**(n*n) << (shift - b*n*n - n)
+                        for n, eps in terms(signs))
+        assert numerator > 0
+        # c = sqrt(3)/2. Both sides are positive before squaring.
+        if 3*(speed.denominator*numerator)**2 < (speed.numerator << (shift+1))**2:
+            lo = j
+        else:
+            lo = j-1
+    scale = 1 << (bits+2)
+    return Q(lo, scale), Q(lo+1, scale)
+
+
+def coefficient(bits):
+    c = isqrt(3 << (2*bits-2))
+    return Q(c, 2**bits), Q(c+1, 2**bits)
+
+
+def arc(signs, start, stop, c):
+    """Enclose the integral in §3, reversing the bounds for negative terms."""
+    low = high = Q(0)
+    for n, eps in terms(signs):
+        p = n*n
+        a = eps*(start[0]**p - stop[1]**p)/(p*2**n)
+        b = eps*(start[1]**p - stop[0]**p)/(p*2**n)
+        low += min(a, b)
+        high += max(a, b)
+    assert low > 0
+    return c[0]*low, c[1]*high
+
+
+def subtract(x, y):
+    return x[0]-y[1], x[1]-y[0]
+
+
+def figures():
+    signs = (1, 1, -1, 1)
+    a = Q(1, 32)
+    c = coefficient(320)
+    distances = []
+    for i in range(1, 5):
+        t = signs[:i]
+        distances.append(arc(t, root(t, a, 320), root(t, a/2, 320), c))
+    low, high = distances[-1]
+    assert int(low*10**18) == int(high*10**18) == 15629132819847416
+    for approx, mantissa, exponent in zip(distances, [4132820, 2757616, 2899266], [6, 20, 76]):
+        low, high = subtract(distances[-1], approx)
+        unit = Q(1, 10**(exponent+6))
+        assert (mantissa-Q(1, 2))*unit < low <= high < (mantissa+Q(1, 2))*unit
+    print("§4   All printed figures enclosed after 320 bisections.")
+
+
+def order():
+    """All distinct normalized series through frequency 8, including stops."""
+    bits = 384
+    c = coefficient(bits)
+    a = Q(1, 32)
+    arcs = {}
+    roots = {}
+    for length in range(4):
+        for tail in product((-1, 1), repeat=length):
+            t = (1,) + tail
+            q = [root(t, a/2**i, bits) for i in range(3)]
+            roots[t] = q
+            arcs[t] = [arc(t, x, y, c) for x, y in zip(q, q[1:])]
+            for j in range(1, len(t)):
+                prefix = t[:j]
+                n = 2**j
+                eps = (-1)**j * t[j]
+                for i in (0, 1):
+                    s = roots[prefix][i]
+                    low, high = subtract(arcs[prefix][i], arcs[t][i])
+                    if eps < 0:
+                        low, high = -high, -low
+                    assert c[1]*s[1]**(n*n)/2**(n+2) < low <= high
+                    assert high < 2*c[0]*s[0]**(n*n)/2**n
+    pairs = 0
+    for first, second in combinations(arcs.values(), 2):
+        if first[0][0] < second[0][0]:
+            first, second = second, first
+        h, k = (subtract(x, y) for x, y in zip(first, second))
+        assert 0 < k[0] <= k[1] < h[0]
+        pairs += 1
+    print(f"§§3–8   {len(arcs)} series through 8, {pairs} pairs with 0 < k < h.")
+
+
+def colour_check():
+    """Test the geometry separately, measuring arcs in cells, not radians."""
+    size = 64
+
+    def black(origin):
+        return {(origin+j) % size for j in range(size//2)}
+
+    def report(theta, d, e):
+        return tuple(len(black(theta+x) ^ black(-x)) for x in (0, d, d+e))
+
+    def compare(record, d, e):
+        x, y, z = record
+        return max(abs(y-x)-4*d, abs(z-y)-4*e)
+
+    long, short = (8, 4), (4, 2)
+    d, e = long
+    f, g = short
+    h, k = d-f, e-g
+    left = [report(t, *long) for t in range(size)]
+    right = [report(t, *short) for t in range(size)]
+    for x, y in zip(left, right):
+        assert compare(x, *long) == compare(y, *short) == 0
+        assert compare(x, *short) > 0 > compare(y, *long)
+    # Two readings agree even at the same starting phase.
+    t = -(d+f)
+    assert left[t][:2] == right[t][:2] and left[t][2] != right[t][2]
+    best = min(max(abs(i-j) for i, j in zip(x, y)) for x in left for y in right)
+    v = h + k//2
+    assert tuple(i-j for i, j in zip(left[-v], right[v])) == (0, -2*k, 2*k)
+    assert best == 2*k
+    print(f"§§7–8   {size**2} phase pairs. Two readings can agree. Least maximum discrepancy {best} cells.")
+
+
+if __name__ == "__main__":
+    figures()
+    order()
+    colour_check()

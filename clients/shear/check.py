@@ -140,6 +140,37 @@ def colour_check():
     assert best == 2*k
     print(f"§§7–8   {size**2} phase pairs. Two readings can agree. Least maximum discrepancy {best} cells.")
 
+    # §8a. Periods 3*size in x and y, b=size, cell centres at 3*y.
+    # A direct road costs size. At the three heights below no further
+    # x translate or second half-turn can tie it. Minimize over y lifts.
+    def nearest(y, height):
+        trials = []
+        for shift, turn, other in product((-1, 0, 1), (-1, 0, 1), range(size)):
+            sense = -1 if turn else 1
+            dx = (3*shift - sense - 1)*size
+            offset = (sense*other - y) % size
+            dy = 3*min(offset, size-offset)
+            trials.append((dx*dx + dy*dy + (turn*height)**2, other))
+        least = min(trials)[0]
+        # Keep one entry per road, even when all lead to the same centre.
+        return sorted(other for length, other in trials if length == least)
+
+    roads = []
+    for y in range(size):
+        low, tie, high = (nearest(y, height) for height in (size-1, size, size+1))
+        assert low == [(-y) % size]*2 and high == [y]
+        assert tie == sorted(low + high)
+        roads.extend((y, other) for other in tie)
+    for i, j in product(range(size), repeat=2):
+        totals = []
+        for s in (0, d, d+e):
+            first, second = black(i+s), black(j-s)
+            totals.append(sum((y in first) != (other in second) for y, other in roads))
+        constant = len(black(i) ^ {(-y) % size for y in black(j)})
+        assert totals == [reading + 2*constant for reading in report(i-j, d, e)]
+        assert compare(totals, d, e) == 0
+    print(f"§8a   Three heights, {size} centres. All {size**2} pairs retain both differences at the tie.")
+
     # §10. A cell labelled y is matched to b + slope*y on the second circle.
     def paired(u, v, b, slope=-1):
         readings = []

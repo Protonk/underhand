@@ -1,5 +1,7 @@
 # Readings and visits
 
+[Which two dates?](05/README.md) Three Luna readers and two Sol readers tried the last page of the shear paper. Changing which reading was missing changed how we wrote the argument.
+
 [Fable at the black semicircles](04/README.md) asked whether we needed the starting speed and how precisely we had to colour half a circle. [Four readings](04/speed.md) and [the two flat portions](04/halves.md) answer the two questions separately.
 
 The [third sitting](03/README.md) asks what it costs to mark a pause in the arithmetic. Rowan and Sage studied calendars. Fable asked which rulers permit the same repair under both histories of a stop. [The visit](03/visit.md) records how that question changed.

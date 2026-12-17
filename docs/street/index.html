@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#faf7ef">
+<title>The Road That Reports · Underhand</title>
+<style>
+:root{color-scheme:light;--paper:#faf7ef;--ink:#183632;--muted:#546964;--teal:#046655;--rust:#a14021;--hair:#cecfc1;--screen:#112f2d;--mint:#acf1cf;--gold:#ffc283;--mono:ui-monospace,'SFMono-Regular',Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.48 system-ui,sans-serif}
+main,header,footer{width:min(960px,94%);margin:auto}header{display:flex;align-items:center;gap:18px;padding:17px 0;border-bottom:1px solid var(--hair);font-size:.87rem}
+header a:first-child{font-weight:750;margin-right:auto;text-decoration:none;display:flex;gap:10px;align-items:center}
+a{color:var(--teal);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}
+h1,h2,p{margin:0}h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;line-height:1.05;letter-spacing:-.035em}
+h1{font-size:clamp(2.24rem,6.5vw,4.15rem);margin:24px 0 9px}h2{font-size:1.75rem;margin-bottom:12px}
+.intro{max-width:44em;font-size:1.04em;margin-bottom:19px}
+button,input,select{font:inherit;min-height:43px;cursor:pointer;accent-color:var(--teal)}
+button,select{border:1px solid var(--hair);color:inherit;background:transparent;font-weight:600;font-size:.92rem;border-radius:7px;padding:7px 12px;touch-action:manipulation}
+:focus-visible{outline:3px solid #d76926;outline-offset:3px}
+button[aria-pressed=true]{color:white;background:var(--teal);border-color:var(--teal)}
+button:disabled{cursor:default;opacity:.45}
+nav{display:flex;gap:7px;margin-bottom:14px}nav button{flex:1}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin-bottom:10px}
+#switches{display:flex;gap:8px 16px;flex-wrap:wrap;justify-content:space-between}
+#switches label{display:flex;gap:9px;align-items:center;font-size:.9rem}
+#switches[hidden]{display:none}.choice{display:flex;gap:4px}
+#premise{font-size:.94rem;min-height:3em;margin-bottom:12px}
+.panel{border-radius:13px;overflow:hidden;color:#fff9e8;background-color:var(--screen);background-image:linear-gradient(90deg,#ffffff04 1px,transparent 1px),linear-gradient(#ffffff04 1px,transparent 1px);background-size:21px 21px;padding:10px 24px 0}
+.key{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:9px 0 13px;border-bottom:1px solid #ffffff30;font: .84rem var(--mono)}
+.supply{color:#fff9e8}.answer{color:var(--gold)}.front{color:var(--mint)}.track{padding:16px 0;border-bottom:1px solid #ffffff30}
+.trackTitle,.live{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.trackTitle h3{font:600 1.12rem system-ui;margin:0}.verdict{font-size:1rem;letter-spacing:.01em;font-weight:600;color:var(--mint)}.zero{color:var(--gold)}
+.map{display:block;width:100%;height:auto;cursor:pointer;touch-action:manipulation}
+.live{font: .86rem var(--mono);flex-wrap:wrap;color:#c2d6ce;gap:5px}
+.live strong{font-size:1rem;font-variant-numeric:tabular-nums;color:white;overflow-wrap:anywhere}
+.faint{color:#bdd4cd}.panel button{color:white;border-color:#ffffff50;min-width:45px}
+caption{text-align:left;padding:0 0 8px;font-weight:600}table{border-collapse:collapse;font: .94rem var(--mono);width:100%;margin:12px 0 15px;max-width:34rem}th,td{padding:7px 0;border-bottom:1px solid var(--hair);text-align:left}td:last-child,th:last-child{text-align:right}
+.dial{display:flex;align-items:center;gap:10px;padding:8px 0}.dial input{flex:1;min-width:0;accent-color:#afe8c6}
+.counter{font: .94rem var(--mono);white-space:nowrap}
+#reading{padding:14px 0 18px;border-bottom:1px solid var(--hair);font-size:1rem}
+#why{padding:23px 0 26px;display:grid;grid-template-columns:1fr 1fr;gap:36px;font-size:.97rem}
+#why p+p{margin-top:.8em}footer{border-top:1px solid var(--hair);padding:14px 0 40px;display:flex;flex-wrap:wrap;gap:10px 24px;font-size:.87rem}
+@media(max-width:620px){
+body{font-size:16px}header{gap:12px;padding:12px 0}h1{margin-top:18px}
+.intro{margin-bottom:12px;font-size:.99rem}
+button,select{padding:6px 8px;font-size:.86rem}
+.row{margin-bottom:8px}#switches{gap:0}#switches label{justify-content:space-between;width:100%;font-size:.84rem}
+#premise{margin-bottom:10px;font-size:.88rem}.panel{padding:6px 12px 0}.key{font-size:.69rem;gap:3px;padding:6px 0 9px}
+.track{padding:10px 0}.trackTitle h3,.verdict{font-size:.91rem}.live,.live strong{font-size:.75rem}.map{margin:4px 0}
+.counter{font-size:.78rem}.dial{gap:6px}.dial button{min-width:36px}
+#why{grid-template-columns:1fr;gap:18px}#reading{font-size:.91rem}
+}
+</style>
+</head>
+<body>
+<header>
+<a href="https://github.com/Protonk/underhand"><svg aria-hidden="true" viewBox="0 0 42 26" width="38" height="25" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 13 Q12 -4 21 13 T39 13 M3 13 Q12 30 21 13 T39 13"/><circle cx="21" cy="13" r="3" fill="currentColor"/></svg>Underhand</a>
+<a href="https://github.com/Protonk/underhand/blob/main/clients/street/the-road-that-reports.md">Paper</a>
+<a href="https://raw.githubusercontent.com/Protonk/underhand/main/clients/street/the-road-that-reports.pdf">PDF</a>
+</header>
+<main>
+<h1>The Road That Reports</h1>
+<p class="intro">A single road is 0. A double road is 1. After each group Dido lays two more roads. Both say 1 if the number of doubles is odd, 0 if even. Count her roads too.</p>
+<nav aria-label="Experiment">
+<button id="compare" aria-pressed="true">Two calendars</button>
+<button id="same" aria-pressed="false">Identical receipts</button>
+</nav>
+<div id="switches">
+<label class="row">Groups
+<select id="calendar" aria-label="Paired calendars">
+<option value="0">2, 2 versus 1, 3</option>
+<option value="1">2, 4 versus 3, 3</option>
+<option value="2">4, 2 versus 1, 5</option>
+</select></label>
+<label class="row">First road
+<select id="first"><option value="0">Single</option><option value="1">Double</option></select></label>
+<div class="row choice" role="group" aria-label="How to reckon"><button id="cumulative" aria-pressed="true">From the office</button><button id="reset" aria-pressed="false">Start afresh</button></div>
+</div>
+<p id="premise"></p>
+<div class="panel">
+<div class="key"><span class="supply">● Supplied</span><span class="answer">● Dido’s pair</span><span class="front">│ Farthest reach</span></div>
+<section class="track" id="a"></section>
+<section class="track" id="b"></section>
+<div class="dial">
+<button id="prev" aria-label="Two fewer moves">−</button>
+<input aria-label="Pairs of moves" id="depth" type="range" min="0" max="16" value="4" step="1">
+<button id="next" aria-label="Two more moves">+</button>
+<output class="counter" for="depth" id="steps"></output>
+</div>
+</div>
+<div id="reading" aria-live="polite"></div>
+<section id="why">
+<div>
+<h2 id="explainTitle"></h2>
+<p id="explain"></p>
+<table>
+<caption>First four receipts at the group boundary</caption>
+<thead><tr><th>Street</th><th>Receipts</th><th>Answers</th></tr></thead>
+<tbody id="receipts"></tbody>
+</table>
+<p>A straight trip out and back across a double road has four choices. Across two doubles it has sixteen. Dido keeps the remainder on division by five. Each 4 flips her answer, each 1 leaves it alone. Starting afresh sets her old answer to zero first.</p>
+</div>
+<div>
+<h2>What can the office tell?</h2>
+<p>The office starts with one letter. Each arrival sends a copy out along every road, including the one it came by. Move the slider to count the copies back at the office after an even number of moves. The roads to the right of the green mark are out of range for that return.</p>
+<p>A positive gap means there’s one bound on the length of every run of doubles. With no gap, arbitrarily long runs occur. The badges use the promised continuation of each street. The slider alone cannot give us that promise.</p>
+<p><a href="https://github.com/Protonk/underhand/blob/main/clients/street/the-road-that-reports.md#3-the-length-of-an-uninterrupted-run">Why this decides a spectral gap</a></p>
+</div>
+</section>
+</main>
+<footer><a href="https://github.com/Protonk/swirl/blob/main/papers/one-bit-is-all-you-need-and-you-aint-got-it/one-bit-is-all-you-need-and-you-aint-got-it.md#11-where-shall-we-put-the-answer">Where shall we put the answer?</a>
+<a href="https://github.com/Protonk/widdershins/blob/main/papers/when-again/when-again.md#a-letter-still-on-the-way">When, Again?</a>
+<a href="https://github.com/Protonk/underhand/blob/main/clients/street/street.py">Exact checks</a></footer>
+<noscript>Please enable JavaScript to operate the post.</noscript>
+<script src="street.js"></script>
+</body>
+</html>

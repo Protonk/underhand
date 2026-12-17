@@ -30,6 +30,12 @@ A listener arrives late. She hears three consecutive questions and gets none of 
 
 [![One tape shown by date, a run of 8,228 answers and the same run by waiting time.](clients/tabanrng/dates.png)](https://protonk.github.io/underhand/#grooves)
 
+## Which circle did we mark?
+
+[One Bit Is All You Need, And You Ain't Got It](clients/shear/one-bit-is-all-you-need-and-you-aint-got-it.md) · [PDF](clients/shear/one-bit-is-all-you-need-and-you-aint-got-it.pdf) · Working draft
+
+Colour half of each of two circles black. The circles turn in opposite directions. Three measurements of the length over which the colours disagree recover the relative signs of a Fourier series, even if we have no idea where either black semicircle began. What changes if we take the instrument along when we reflect the motion?
+
 ## Reproduce the experiments
 
 ~~~sh

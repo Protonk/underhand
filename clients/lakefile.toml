@@ -1,0 +1,15 @@
+name = "underhand_client"
+version = "0.1.0"
+packagesDir = "../.lake/packages"
+defaultTargets = ["TwoReadings"]
+leanOptions = { warningAsError = true }
+
+[[require]]
+name = "underhand"
+path = ".."
+
+[[lean_lib]]
+name = "Appointments"
+
+[[lean_lib]]
+name = "TwoReadings"

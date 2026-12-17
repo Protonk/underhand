@@ -36,15 +36,13 @@ I want the business of getting ready to do an experiment, doing it, remembering 
 
 ## Just The Way It Is
 
-Let’s give the physicist his laboratory back. I have a little work for him.
-
 How long ago were the first three minutes?
 
 About 7,257 trillion minutes, give or take twelve trillion.
 
 We can give you a fairly detailed account of what went on in those three minutes. In the light of one quasar the people at Keck could pick out eight lines due to the deuterium in an intervening cloud. Add six other clouds and we’ll tell you how much of the stuff those minutes left us. For every hundred million atoms of ordinary hydrogen, 2,527 of the heavy kind, give or take thirty.[^cloud]
 
-Of course it’s possible to know a great deal about an event and have a hell of a time dating it. I only wish I could arrange never to need both.
+It’s possible to know a great deal about an event and have a hell of a time dating it. I only wish I could arrange never to need both.
 
 Was a particular star in our neighbourhood around when the hydrogen between the galaxies was losing its electrons? We have people who can estimate the age of a star in years. We have people who can tell us how much the universe has stretched the light from a distant galaxy. I’d like the two departments to make an appointment.
 
@@ -57,7 +55,7 @@ Michael Boylan-Kolchin and Daniel Weisz did the arithmetic twice.[^calendars] Th
 
 On one calendar the whole affair was over before it began on the other.
 
-Now do me a favour. Subtract the middle column of figures from the first. How old was the universe when this business began?
+I did a little subtraction. How old was the universe when this business began?
 
 467 million years. 486 million years.
 
@@ -65,9 +63,9 @@ We were within nineteen million years of one another until we tried to say when 
 
 Both calculations use the Planck observations of the microwave sky. The first uses the standard history of the expansion. In the second there’s extra energy about early on, and observations of galaxies and exploding stars and a local determination of the expansion rate enter the fit as well. The twelve trillion minutes are one standard deviation in the first calculation. The second calculation moves the date by nearly 290 trillion minutes.
 
-Suppose we could settle between these accounts on the evidence of a star. On one point I hope we can come to an amicable agreement with the stellar department in advance.
+Writing a program to find the age of a star I might quite innocently have put in an upper limit. Boylan-Kolchin and Weisz advise against giving the age of the universe too much weight in such a calculation.
 
-For Christ’s sake leave them at liberty to find a star older than the universe.
+For Christ’s sake leave the astronomers at liberty to find a star older than the universe.
 
 [^cloud]: R. Cooke, M. Pettini and C. Steidel, [abstract and §2](https://arxiv.org/pdf/1710.11129), on the eight lines and the combined estimate. The longer tour is in [*Just The Way It Is*](https://github.com/Protonk/swirl/blob/a5cc061bc49aebe942b2e85aeb806a79004d7ddf/papers/just-the-way-it-is/just-the-way-it-is.md).
 
@@ -81,7 +79,7 @@ I went looking for one in the very paper I’ve been quoting. In Table 2, immedi
 
 The age I wanted was 13,535 million years, give or take two million. Subtract it from the two ages of the universe. On the first account we have a star born 262 million years after the beginning. On the second we’ve had the star on our hands for 289 million years by the time we get round to making the universe.
 
-I’d better tell you where the two million came from.
+I was particularly interested in the two million.
 
 Kevin Schlaufman, Ian Thompson and Andrew Casey had the light of a very old star measured in a great many colours, an estimate of the distance from the Gaia satellite and a library of calculations of the lives of stars. The two million years is a measure of the precision of the fit they got with the Dartmouth library. They had access to two other libraries.[^star]
 
@@ -91,15 +89,15 @@ Kevin Schlaufman, Ian Thompson and Andrew Casey had the light of a very old star
 | MIST | $11{,}120\pm70$ |
 | PARAM 1.3 | $12{,}747\pm553$ |
 
-They give good reasons for preferring the first answer. In particular the Dartmouth calculations allowed them to make a better job of matching the chemical composition. I’ll take their preference. I’m hanging on to the other two answers.
+They preferred the Dartmouth result. Among other things the Dartmouth calculations allowed them to make a better job of matching the chemical composition.
 
-There’s something else I’d better tell you. I couldn’t find J1312−4728 in Schlaufman’s paper.
+I couldn’t find J1312−4728 in Schlaufman’s paper.
 
 I found it a second time in Table 2 of Boylan-Kolchin and Weisz. Farther down the page it’s a white dwarf, aged 12,410 million years. This time the reference is to Santiago Torres and his colleagues. Sure enough, there’s J1312−4728 in *their* Table 2.[^dwarf]
 
 Schlaufman’s star is the primary in the binary 2MASS J18082002−5104378. All three determinations of its age have made the trip to the first entry for J1312−4728.
 
-I don’t suppose it would take the authors a minute to put the name right. It took me a little longer to appreciate what I’d done.
+I’m glad they printed the other two answers.
 
 I’d identified the star by the disagreement about its age.
 
@@ -126,15 +124,15 @@ At a meeting at the Paul Scherrer Institute in 2025 the averages reported for th
 | Count survivors | 877.8 | 0.3 |
 | Count protons | 888.1 | 2.0 |
 
-I can fix this for you.
+How many protons would we have to lose?
 
 Take the bottle’s answer. Suppose I’ve got the neutron exposure in the beam exactly right. The fraction of the expected rate of decay I get by counting protons is then $877.8/888.1$. I’ve only to lose about twelve protons in a thousand over and above the losses I’ve allowed for.
 
-Prefer the beam? Give the bottle an additional, independent way of losing neutrons at a constant fractional rate. Subtract the reciprocals of the two lifetimes, taking the larger reciprocal first. Invert the difference.
+Suppose instead that the beam’s answer is right and the bottle leaks. If escape and decay proceed independently at constant fractional rates, the rates add. The difference of the reciprocals of the two lifetimes gives us the rate of escape.
 
 The mean time to escape from my defective bottle, for a neutron relieved of the necessity of decaying, is twenty-one hours.
 
-If I now tell you the discrepancy is readily accounted for by experimental error, I hope you’ll tell me to go to hell. I’ve done the division. Somebody else has to find the leak.
+If I now tell you the discrepancy is readily accounted for by experimental error, I hope you’ll tell me to go to hell. I haven’t found a leak.
 
 I’ve also been a little free with the word *beam*.
 
@@ -158,19 +156,21 @@ At Super-Kamiokande they drew a line two metres in from the wall of the tank. If
 
 They got another 4,700 tonnes of water into the experiment. In the records going back to 1996 they found another 78 kilotonne-years of exposure. You’d have had to sit by the old 22,500 tonnes for nearly three and a half years to accumulate that much.
 
-I’d better be a little more particular about what I’ve bought. Suppose I’m looking for a proton decaying into a positron and a neutral pion. In the old volume I expect to recognise 39.8 per cent of the decays. In the additional water, 25.8 per cent. At that rate I’ve bought two and a quarter years.[^water]
+Suppose we’re looking for a proton decaying into a positron and a neutral pion. In the old volume they expect to recognise 39.8 per cent of the decays. In the additional water, 25.8 per cent. By that reckoning we’ve bought two and a quarter years.[^water]
 
 Number of candidates in the enlarged search, April 1996 to May 2018, zero.
 
-At LUX-ZEPLIN they took the precaution of putting eight imitations of what they were looking for into the data. They were looking for dark matter in liquid xenon. One got thrown out in the ordinary course of business. They told the analysts which seven to take out *after* the rules for selecting events and the statistical models were settled.[^salt]
+At LUX-ZEPLIN they were looking for dark matter in liquid xenon. As a precaution against bias in the analysis they put eight imitations of what they were looking for into the data. They call it salting.
 
-I should hate to have to tell the history of that experiment in a language in which it was quite sufficient to specify what was known to the LUX-ZEPLIN collaboration.
+One got thrown out in the ordinary course of business. The analysts were told which seven to take out *after* the rules for selecting events and the statistical models were settled.[^salt]
+
+When did the LUX-ZEPLIN collaboration know which seven they were?
 
 You can get into the same difficulty with a supernova.
 
 Hubble photographed four images of Supernova Refsdal in 2014. The intervening cluster of galaxies gave the light several ways to get here. There was a splendid opportunity to predict where and when another image would turn up. It turned up.
 
-One group got 449 days for the delay from the first image in their list to the new one. Have a look at how they got 361 days on doing the calculation over.[^refsdal] Tracing the several roads backwards through their model they’d got slightly different places for the star. For the second calculation they took the centre of the four places and made the light leave from there on every journey.
+Mathilde Jauzac and her colleagues got 449 days for the delay from the first image in their list to the new one. On doing the calculation over they got 361.[^refsdal] Tracing the several roads backwards through their model they’d got slightly different places for the star. For the second calculation they took the centre of the four places and made the light leave from there on every journey.
 
 Everybody knew the star had exploded once. Where in the goddamn calculation had we said so?
 
@@ -198,11 +198,11 @@ Alan Calder and his colleagues had some radiographs of a target made in three la
 
 I’d have liked to pick the calculation which looked most like the photograph.
 
-On inspection, six levels of refinement looked particularly good for the fine detail. As they went on refining the mesh they got more of it. Their arithmetic was dissipating less of it. How much of the real thing had been lost in taking the picture? There was a limit to the resolution of the instrument. There was also the little matter of getting three dimensions onto a plate.[^flash]
+Calder and his colleagues thought six levels of refinement gave the best likeness in the fine detail. As they went on refining the mesh they got more of it. Their arithmetic was dissipating less of it. They point out that we’re likely to have lost some of the fine detail in the photograph too. There was a limit to the resolution of the instrument. There was also the little matter of getting three dimensions onto a plate.[^flash]
 
 I’d hate to certify a calculation for having lost just as much detail as the camera.
 
-The people at the Event Horizon Telescope gave their models of Sagittarius A* at the centre of the Milky Way the answer to one question. They adjusted the density scale until the mean flux density at 230 gigahertz came within a few per cent of the observed 2.4 janskys.
+The people at the Event Horizon Telescope used the observed brightness of Sagittarius A* at the centre of the Milky Way to set the scale of the densities in their models. They adjusted it until the mean flux density at 230 gigahertz came within a few per cent of the observed 2.4 janskys.
 
 Now give each model three hours. Divide the standard deviation of the flux in those three hours by its mean in the *same* three hours. You can multiply every reading by any positive constant you please without improving your answer a damn bit.
 
@@ -220,8 +220,6 @@ On the whole the models were too lively. We had a good deal of difficulty gettin
 
 ### The near side
 
-I’ve been complaining about the expense of an observer. Let me show you how to save a considerable part of it.
-
 We look almost straight down on the spiral galaxy NGC 4622. The two conspicuous outer arms wind one way. A fainter arm winds the other way. Which way does the galaxy turn?
 
 We have a velocity measurement. Relative to the centre the southern part of the galaxy is coming towards us. Clockwise will do. Tilt the disc the other way and counterclockwise will do equally well.
@@ -232,15 +230,15 @@ Masanori Iye, Kenichi Tadaki and Hideya Fukumoto could see dust in the west too.
 
 For the velocity measurement Iye and his colleagues refer us to Buta and his colleagues.
 
-Now look at what Iye and his colleagues propose to do with a collection of a hundred and forty-six galaxies.[^west] Satisfy yourself that the arms trail quite generally and you can go to work on a very much larger collection. All you have to do to get a sign for the component of the angular momentum along the line of sight is look at which way the arms wind in a photograph.
+Of the hundred and forty-six galaxies in their study Iye and his colleagues leave two expressly in doubt. NGC 4622 is one of them.[^west]
+
+There’s a considerable economy to be made here. If the arms generally trail, the astronomers point out, we can go to work on a very much larger collection. A photograph will give us the sense in which the arms wind and hence a sign for the component of the angular momentum along the line of sight.
 
 You can dispense with the spectrograph. You can dispense with the dust.
 
-I’ll grant you that most spiral arms trail. I’ll even let you use that information to tell me which way a galaxy turns.
+What the hell would a galaxy have to do, under that arrangement, to inform us of an exception?
 
-What the hell would the galaxy have to do, under that arrangement, to inform you of an exception?
-
-The three astronomers have left NGC 4622 expressly in doubt. They make a further observation which I like very much. Suppose we’d got the convention backwards and all the arms led. We could still investigate a preference for one part of the sky over another.
+They make a further observation which I like very much. Suppose we’d got the convention backwards and all the arms led. We could still investigate a preference for one part of the sky over another.
 
 For instance, make a list of all the pairs of galaxies in your sample to which you’ve assigned like signs. Reverse every sign. You needn’t change a line of the list.
 
@@ -256,7 +254,13 @@ For this particular job I can live quite happily with a hundred and forty-six wr
 
 ## Now for something completely different
 
-I’d like to be able to give you a translation of what follows into the language we’ve just been using. I’ve had a little experience translating between two languages considerably closer to one another.
+The first time they did the experiment at Darmstadt they had to settle beforehand how finely they’d distinguish one frequency from another. In 2014 they could change their minds afterwards.[^samples]
+
+I looked up what they’d kept of those seventy seconds.
+
+A million seven hundred thousand complex numbers.
+
+For the following experiment I’ll supply one of my own.
 
 I tried to translate an instruction to add zero in C into an instruction to add zero in C.
 
@@ -273,31 +277,46 @@ The two sums compare equal. Every arithmetic operation in the table is exact.
 
 In the first addition we leave the imaginary part alone. In the second we add the two imaginary parts. The sum of the unlike zeros is positive zero. On the negative real axis the square root uses the sign of the imaginary zero to distinguish the two banks of the cut.
 
-I can repair the translation. Give the complex zero a negative imaginary part. Try it on *both* banks. It works.
+It looks as though I should have given the complex zero a negative imaginary part. That works on *both* banks.
 
 Now round towards minus infinity. The same repair puts both starting points on the lower bank. We need a positive imaginary zero this time.
 
 Here’s a prescription for either rounding direction. Add the two unlike zeros. Change the sign of the answer. Use *that* for the imaginary part of the complex zero you’re going to add.
 
-You can leave the decision about rounding to somebody else. Insist that he leave it alone between the two additions. I wonder how many of us would have thought to ask him. Neither addition requires any rounding.
+You can leave the decision about rounding to somebody else. Insist that he leave it alone between the two additions. I wonder how many of us would have thought to ask him.
 
-There’s a parenthesis in a paper of Kahan’s which I’ve put at the head of §9. The sign can tell the square root exactly what to do and misinform us about which bank we came from.
+Neither addition requires any rounding.
 
-I looked up what the people in Darmstadt had on file for those seventy seconds.
-
-A million seven hundred thousand complex numbers.[^samples]
-
-I know of no trouble with anybody’s zero in Darmstadt. My difficulty is with the offer to translate.
-
-Had I stopped at the addition I could have proved to you, by the rules of the very arithmetic in which I got into trouble, that I’d given you an equal number. You were going to *do* something with it.
-
-You’ve spent a good part of your life learning what you can do with a clock. If I tell you which thing in my construction is your clock you’re quite entitled to go ahead and use it. You might, for instance, want to keep it running for six seconds after you’d got rid of everything whose motion I’d been describing.
-
-On the next page I shall give you the time. I’d be obliged if you’d keep an eye on who else I give it to.
+[^samples]: Ozturk and colleagues, [p. 4](https://arxiv.org/pdf/1907.06920#page=4), the RSA 5103A record used for the plots.
 
 [^zeros]: [C working draft N3220, G.5.3](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3220.pdf#page=557) and G.6.1 ¶3, [IEEE 754-2019](https://doi.org/10.1109/IEEESTD.2019.8766229), §6.3. Use Annex G arithmetic and form the pairs directly with `CMPLX`. [The calculation](https://github.com/Protonk/underhand/blob/main/clients/shear/zero.c) uses `csqrt`.
 
-[^samples]: Ozturk and colleagues, [p. 4](https://arxiv.org/pdf/1907.06920#page=4), the RSA 5103A record used for the plots.
+<!-- page break -->
+
+<!-- blank page -->
+
+<!-- page break -->
+
+## 0. I Heard It On The Grapevine
+
+*A riddle*
+
+> Ich hör es von den Weisen:\
+> Ein Nagel bewahrt ein Eisen,\
+> ein Eisen das Ross, ein Ross den Mann,\
+> ein Mann die Burg, der kämpfen kann.\
+> Eine Burg bezwingt das Land,\
+> sodass es um Huld ringt.\
+> Der Nagel ist wohl angewandt,\
+> der Eisen, Ross, Mann, Burg und Land\
+> zu solchen Ehren verholfen hat.\
+> Daher steht sein Name so hoch.
+
+If I told you how I translated this or gave you an English translation, would it help you understand what I mean by pausing to write this?
+
+<!-- page break -->
+
+[This Page IS Intentionally Left Blank]
 
 <!-- page break -->
 
@@ -788,23 +807,6 @@ Indeed, on changing every sign, the answer written changes sign. The product cha
 | Odd | No | Yes | Two |
 
 In one case we know the answer and cannot say whether it has been given us. In the other we can say whether it has been given us and do not know what it is.
-
-<!-- page break -->
-
-## 11a. I Heard It On The Grapevine
-
-> Ich hör es von den Weisen:\
-> Ein Nagel bewahrt ein Eisen,\
-> ein Eisen das Ross, ein Ross den Mann,\
-> ein Mann die Burg, der kämpfen kann.\
-> Eine Burg bezwingt das Land,\
-> sodass es um Huld ringt.\
-> Der Nagel ist wohl angewandt,\
-> der Eisen, Ross, Mann, Burg und Land\
-> zu solchen Ehren verholfen hat.\
-> Daher steht sein Name so hoch.
-
-If I told you how I translated this or gave you an English translation, would it help you understand what I mean by pausing to write this?
 
 <!-- page break -->
 

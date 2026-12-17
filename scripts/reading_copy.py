@@ -107,8 +107,24 @@ def typeset(doc, figures, *, title, first_page=1, title_page=False, epoch=PRINT_
         return source.with_suffix(".pdf").read_bytes()
 
 
+def prepare_pages(text):
+    """Use Martingale's unnumbered leaves on either side of the riddle."""
+    boundary = "<!-- page break -->"
+    notice = "[This Page IS Intentionally Left Blank]"
+    leaves = text.split(boundary)
+    for i, leaf in enumerate(leaves):
+        content = leaf.strip()
+        if content not in ("<!-- blank page -->", notice):
+            continue
+        layout = r"\thispagestyle{empty}\null"
+        if content == notice:
+            layout += r"\vfill\centerline{" + content + r"}\vfill\null"
+        leaves[i] = "\n\n~~~{=latex}\n" + layout + "\n~~~\n\n"
+    return boundary.join(leaves)
+
+
 def render_paper(source, first_page=1):
-    doc = markdown_document(source.read_text(encoding="utf-8"))
+    doc = markdown_document(prepare_pages(source.read_text(encoding="utf-8")))
     blocks = doc["blocks"]
     heading = next((i for i, b in enumerate(blocks) if b["t"] == "Header" and b["c"][0] == 1), None)
     title = ""

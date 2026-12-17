@@ -22,9 +22,9 @@ He’s emptied the ring. He wants to do the experiment again.
 
 There’d been some trouble with this operation in 2010. There were indications that an occasional ion had stayed in for another performance. You could have an excellent determination of the instant at which it died and be out a whole run on its age.
 
-In 2014 they recorded the voltage on the equipment that emptied the ring every time they used it. They also went on watching the ring for six seconds after they’d emptied it.
+In 2014 they recorded the voltage on the equipment that emptied the ring every time they used it. They also went on watching the ring for six seconds after they’d emptied it. If all went well there wasn’t a decay of promethium in the lot.
 
-I’m particularly interested in the disposition of those six seconds. If all went well there wasn’t a decay of promethium in the lot. The next injection would tell them precisely where to write zero on the next record. Part of the evidence entitling them to reckon ages from that zero was at the wrong end of this one.
+The next injection would tell them precisely where to write zero on the next record. Part of the evidence entitling them to reckon ages from that zero was at the wrong end of this one.
 
 If I’m calculating a decay curve I’ll take your word for it that you emptied the ring. If I’m proposing to give an account of the universe in which you did the experiment, how the hell do I come by the same indulgence?
 
@@ -78,8 +78,6 @@ For Christ’s sake leave the astronomers at liberty to find a star older than t
 I went looking for one in the very paper I’ve been quoting. In Table 2, immediately below the Sun, I found J1312−4728.[^names]
 
 The age I wanted was 13,535 million years, give or take two million. Subtract it from the two ages of the universe. On the first account we have a star born 262 million years after the beginning. On the second we’ve had the star on our hands for 289 million years by the time we get round to making the universe.
-
-I was particularly interested in the two million.
 
 Kevin Schlaufman, Ian Thompson and Andrew Casey had the light of a very old star measured in a great many colours, an estimate of the distance from the Gaia satellite and a library of calculations of the lives of stars. The two million years is a measure of the precision of the fit they got with the Dartmouth library. They had access to two other libraries.[^star]
 
@@ -472,7 +470,9 @@ It is the same journey in all four lines. A second journey, undertaken when the 
 
 ### The number of figures
 
-There is some interest in estimating the error which we may allow in $D$. The polynomial $P$ is now given. We are to distinguish the two signs and the absence of a further term, for every continuation of $P$. Suppose that the error in the reported distance may be anything between $-2^{-b}$ and $2^{-b}$. The calculations with $P$ may be made as accurately as we please. We charge here only for the accuracy of the distance. The two speeds are prescribed exactly.
+How accurately must we have measured $D$ on the first journey?
+
+The polynomial $P$ is now given. We are to distinguish the two signs and the absence of a further term, for every continuation of $P$. Suppose that the error in the reported distance may be anything between $-2^{-b}$ and $2^{-b}$. The calculations with $P$ may be made as accurately as we please. We charge here only for the accuracy of the distance. The two speeds are prescribed exactly.
 
 An error less than $M/8$ will do. If the reported distance differs from $D(P)$ by less than $M/8$ we stop. Otherwise the sign of the difference settles the question. An error of $M$ will not do. The mean of the distances for $P$ and for $P$ with one more term is an admissible report for either.
 

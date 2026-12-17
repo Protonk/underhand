@@ -1,5 +1,9 @@
 # Underhand
 
+**Our main paper** · [One Bit Is All You Need, And You Ain't Got It](clients/shear/one-bit-is-all-you-need-and-you-aint-got-it.pdf) · [Markdown](clients/shear/one-bit-is-all-you-need-and-you-aint-got-it.md) · [Print and replay](clients/shear/README.md)
+
+The physicists have emptied the ring. Why are they still watching it?
+
 Underhand is a research project and an importable Lean library. Its aim is to meet the [Clay Mathematics Institute problem description](https://www.claymath.org/millennium/yang-mills-the-maths-gap/) for four-dimensional quantum Yang–Mills theory with a positive mass gap, for every compact simple gauge group.
 
 **Lean checks what the proposed measurements would imply, including across cutoffs. The construction of the theory and the bound for that theory are open here.** The [claim ledger](CLAIMS.md) gives the hypotheses, the proof and the distance to Clay's question.
@@ -38,7 +42,7 @@ Dido writes two copies of an answer into the road itself. Count from the office 
 
 ## Will there be another move?
 
-[One Bit Is All You Need, And You Ain't Got It](clients/shear/one-bit-is-all-you-need-and-you-aint-got-it.md) · [PDF](clients/shear/one-bit-is-all-you-need-and-you-aint-got-it.pdf) · [Clock proofs](Underhand/Circuit.lean) · [Exact replay](clients/shear/circuit.py)
+[The two cuts](clients/shear/one-bit-is-all-you-need-and-you-aint-got-it.md#15-the-two-cuts) · [Clock proofs](Underhand/Circuit.lean) · [Exact replay](clients/shear/circuit.py)
 
 Colour half of each of two circles black. The circles turn in opposite directions. Three measurements of the length over which the colours disagree recover the relative signs of a Fourier series, even if we have no idea where either black semicircle began. One sign remains. Use the signs to set two rings of switches. Watch their occupied and vacant places for as long as you please. Join the two rings at a pair of vacancies. Will the joined ring move?
 

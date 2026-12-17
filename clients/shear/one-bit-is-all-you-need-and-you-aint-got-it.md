@@ -2,6 +2,305 @@
 
 **Abstract.** Colour half of each of two circles black, beginning where you please on either. In a certain motion of the circles three measurements of the extent to which the colours disagree determine the signs of a Fourier series to within a simultaneous change of sign. With two measurements even the sign of the second coefficient relative to the first may be in doubt. We find the cost of dispensing with a common zero. We use the signs to set a circular machine. Two such machines, whose separate motions we can follow indefinitely, are then joined. Will there be another move?
 
+## Apologia
+
+I want to put a physicist in the universe.
+
+I’m aware that there are several in it already. That’s where I got the idea.
+
+We can generally manage it in a sentence. Let there be an observer at the origin. I object to this procedure on grounds of economy. It’s too damned cheap.
+
+In Darmstadt in 2014 they were watching some promethium ions go round a ring. Each had one electron left. Occasionally one of the ions would take in its electron and go on round the ring as neodymium. You could tell by the frequency with which it came round.
+
+In Figure 2 of their paper you can see one of them do it at about fifty-eight seconds.[^empty] At sixty-three another. You can even tell, from the way the two new signals settle down, which way along the track the escaping neutrinos took momentum. Backwards the first time. Forwards the second.
+
+At sixty-four seconds the promethium and the neodymium disappear together.
+
+That’s the physicist.
+
+He’s emptied the ring. He wants to do the experiment again.
+
+There’d been some trouble with this operation in 2010. There were indications that an occasional ion had stayed in for another performance. You could have an excellent determination of the instant at which it died and be out a whole run on its age.
+
+In 2014 they recorded the voltage on the equipment that emptied the ring every time they used it. They also went on watching the ring for six seconds after they’d emptied it.
+
+I’m particularly interested in the disposition of those six seconds. If all went well there wasn’t a decay of promethium in the lot. The next injection would tell them precisely where to write zero on the next record. Part of the evidence entitling them to reckon ages from that zero was at the wrong end of this one.
+
+If I’m calculating a decay curve I’ll take your word for it that you emptied the ring. If I’m proposing to give an account of the universe in which you did the experiment, how the hell do I come by the same indulgence?
+
+I want the business of getting ready to do an experiment, doing it, remembering the result and acting on it to be among the things the universe can do. I’d like to find out how much of this business arithmetic can undertake on its own account.
+
+[^empty]: F. C. Ozturk and colleagues, [*New Test of Modulated Electron Capture Decay*](https://arxiv.org/pdf/1907.06920#page=2), pp. 2–4 and [Fig. 2](https://arxiv.org/pdf/1907.06920#page=5). The clock is the laboratory’s. They were looking for a rhythm of about seven seconds in the rate of decay. They didn’t find it in 2014. The difficulty with the emptying in 2010 hasn’t been shown to account for the original report in 2008.
+
+<!-- page break -->
+
+## Just The Way It Is
+
+Let’s give the physicist his laboratory back. I have a little work for him.
+
+How long ago were the first three minutes?
+
+About 7,257 trillion minutes, give or take twelve trillion.
+
+We can give you a fairly detailed account of what went on in those three minutes. In the light of one quasar the people at Keck could pick out eight lines due to the deuterium in an intervening cloud. Add six other clouds and we’ll tell you how much of the stuff those minutes left us. For every hundred million atoms of ordinary hydrogen, 2,527 of the heavy kind, give or take thirty.[^cloud]
+
+Of course it’s possible to know a great deal about an event and have a hell of a time dating it. I only wish I could arrange never to need both.
+
+Was a particular star in our neighbourhood around when the hydrogen between the galaxies was losing its electrons? We have people who can estimate the age of a star in years. We have people who can tell us how much the universe has stretched the light from a distant galaxy. I’d like the two departments to make an appointment.
+
+Michael Boylan-Kolchin and Daniel Weisz did the arithmetic twice.[^calendars] They took the same stretch of history, from a redshift of ten down to a redshift of six, as a working estimate of the period of reionization. Here are their dates in millions of years.
+
+| | Age today | Began this long ago | Ended this long ago |
+| --- | ---: | ---: | ---: |
+| First account | 13,797 | 13,330 | 12,870 |
+| Second account | 13,246 | 12,760 | 12,320 |
+
+On one calendar the whole affair was over before it began on the other.
+
+Now do me a favour. Subtract the middle column of figures from the first. How old was the universe when this business began?
+
+467 million years. 486 million years.
+
+We were within nineteen million years of one another until we tried to say when *we* were.
+
+Both calculations use the Planck observations of the microwave sky. The first uses the standard history of the expansion. In the second there’s extra energy about early on, and observations of galaxies and exploding stars and a local determination of the expansion rate enter the fit as well. The twelve trillion minutes are one standard deviation in the first calculation. The second calculation moves the date by nearly 290 trillion minutes.
+
+Suppose we could settle between these accounts on the evidence of a star. On one point I hope we can come to an amicable agreement with the stellar department in advance.
+
+For Christ’s sake leave them at liberty to find a star older than the universe.
+
+[^cloud]: R. Cooke, M. Pettini and C. Steidel, [abstract and §2](https://arxiv.org/pdf/1710.11129), on the eight lines and the combined estimate. The longer tour is in [*Just The Way It Is*](https://github.com/Protonk/swirl/blob/a5cc061bc49aebe942b2e85aeb806a79004d7ddf/papers/just-the-way-it-is/just-the-way-it-is.md).
+
+[^calendars]: M. Boylan-Kolchin and D. R. Weisz, [*Uncertain Times*](https://arxiv.org/pdf/2103.15825#page=3), pp. 3–4, Table 1 and [§4.1](https://arxiv.org/pdf/2103.15825#page=9). These are their 2021 examples. I use the dates in the text. The caption of Fig. 7 has 12,790 for 12,870. Either way the intervals are disjoint. I used 525,960 minutes to the year. See [p. 16](https://arxiv.org/pdf/2103.15825#page=16) on the use of the cosmological age as a prior when dating stars.
+
+<!-- page break -->
+
+### Which star?
+
+I went looking for one in the very paper I’ve been quoting. In Table 2, immediately below the Sun, I found J1312−4728.[^names]
+
+The age I wanted was 13,535 million years, give or take two million. Subtract it from the two ages of the universe. On the first account we have a star born 262 million years after the beginning. On the second we’ve had the star on our hands for 289 million years by the time we get round to making the universe.
+
+I’d better tell you where the two million came from.
+
+Kevin Schlaufman, Ian Thompson and Andrew Casey had the light of a very old star measured in a great many colours, an estimate of the distance from the Gaia satellite and a library of calculations of the lives of stars. The two million years is a measure of the precision of the fit they got with the Dartmouth library. They had access to two other libraries.[^star]
+
+| | Age in millions of years |
+| --- | ---: |
+| Dartmouth | $13{,}535\pm2$ |
+| MIST | $11{,}120\pm70$ |
+| PARAM 1.3 | $12{,}747\pm553$ |
+
+They give good reasons for preferring the first answer. In particular the Dartmouth calculations allowed them to make a better job of matching the chemical composition. I’ll take their preference. I’m hanging on to the other two answers.
+
+There’s something else I’d better tell you. I couldn’t find J1312−4728 in Schlaufman’s paper.
+
+I found it a second time in Table 2 of Boylan-Kolchin and Weisz. Farther down the page it’s a white dwarf, aged 12,410 million years. This time the reference is to Santiago Torres and his colleagues. Sure enough, there’s J1312−4728 in *their* Table 2.[^dwarf]
+
+Schlaufman’s star is the primary in the binary 2MASS J18082002−5104378. All three determinations of its age have made the trip to the first entry for J1312−4728.
+
+I don’t suppose it would take the authors a minute to put the name right. It took me a little longer to appreciate what I’d done.
+
+I’d identified the star by the disagreement about its age.
+
+[^names]: Boylan-Kolchin and Weisz, [Table 2 and p. 12, June 2021 preprint](https://arxiv.org/pdf/2103.15825v2#page=11). The first age is printed as 13.53 billion years in the table and 13.535 in the discussion. I’ve subtracted central values throughout.
+
+[^star]: K. C. Schlaufman, I. B. Thompson and A. R. Casey, [pp. 8–10 and Table 5](https://arxiv.org/pdf/1811.00549#page=8). The last entry here is named for the interface they used. For the position of the binary see their [Table 4](https://arxiv.org/pdf/1811.00549#page=6).
+
+[^dwarf]: S. Torres and colleagues, [Table 2](https://arxiv.org/pdf/2101.03341#page=8), Gaia DR2 6085402414245451520. The total age includes the life of the progenitor.
+
+<!-- page break -->
+
+### Ten seconds and twenty-one hours
+
+There was a little wait in those first few minutes before it was cool enough for deuterium to last. Nearly all the neutrons that got through the wait wound up in helium-4. I’d like to know how many we lost waiting.
+
+How long does a free neutron live?[^helium]
+
+Put some very slow neutrons in a magnetic bottle. Empty it and count the survivors. Do it again, giving them longer to die. Or run a beam of neutrons through a trap, catch the protons left by the decays and measure how much traffic there was on the road.
+
+At a meeting at the Paul Scherrer Institute in 2025 the averages reported for the two procedures, in seconds, were
+
+| | Mean life | Quoted uncertainty |
+| --- | ---: | ---: |
+| Count survivors | 877.8 | 0.3 |
+| Count protons | 888.1 | 2.0 |
+
+I can fix this for you.
+
+Take the bottle’s answer. Suppose I’ve got the neutron exposure in the beam exactly right. The fraction of the expected rate of decay I get by counting protons is then $877.8/888.1$. I’ve only to lose about twelve protons in a thousand over and above the losses I’ve allowed for.
+
+Prefer the beam? Give the bottle an additional, independent way of losing neutrons at a constant fractional rate. Subtract the reciprocals of the two lifetimes, taking the larger reciprocal first. Invert the difference.
+
+The mean time to escape from my defective bottle, for a neutron relieved of the necessity of decaying, is twenty-one hours.
+
+If I now tell you the discrepancy is readily accounted for by experimental error, I hope you’ll tell me to go to hell. I’ve done the division. Somebody else has to find the leak.
+
+I’ve also been a little free with the word *beam*.
+
+At J-PARC in Japan they count the electrons from the decays. They reckon the neutron exposure by counting captures on helium-3 in the same chamber. They get 877.2 seconds. It’s the least precise of the three determinations.[^neutrons]
+
+They have a beam.
+
+I’m going to put a number into a calculation of the abundance of helium in the early universe. Somewhere in getting it there I have to decide which of these experiments are repetitions of one another.
+
+[^helium]: B. Fields, P. Molaro and S. Sarkar, [*Big Bang Nucleosynthesis*](https://pdg.lbl.gov/2025/reviews/rpp2025-rev-bbang-nucleosynthesis.pdf), pp. 1–2. The lifetime also enters the rates of conversion between protons and neutrons.
+
+[^neutrons]: B. Lauss and D. Ries, [*The beam–bottle debate at PSI*](https://cerncourier.com/the-beam-bottle-debate-at-psi/), opening and accounts of the three experiments. For the pair of storage times see [F. M. Gonzalez and colleagues, abstract](https://arxiv.org/pdf/2106.10375). [Y. Fuwa and colleagues](https://arxiv.org/pdf/2412.19519), abstract and p. 2, give 1.7 seconds statistical uncertainty and $+4.0,-3.6$ systematic. The two repairs above are mine.
+
+<!-- page break -->
+
+### What time did you find out?
+
+One way to acquire three and a half more years of observation is to move a line on a drawing of a tank of water.
+
+At Super-Kamiokande they drew a line two metres in from the wall of the tank. If you came to the conclusion that a proton had decayed, you had to locate the event on the right side of that line. By improving the reconstruction they were able to go back over the observations with the line a metre nearer the wall.
+
+They got another 4,700 tonnes of water into the experiment. In the records going back to 1996 they found another 78 kilotonne-years of exposure. You’d have had to sit by the old 22,500 tonnes for nearly three and a half years to accumulate that much.
+
+I’d better be a little more particular about what I’ve bought. Suppose I’m looking for a proton decaying into a positron and a neutral pion. In the old volume I expect to recognise 39.8 per cent of the decays. In the additional water, 25.8 per cent. At that rate I’ve bought two and a quarter years.[^water]
+
+Number of candidates in the enlarged search, April 1996 to May 2018, zero.
+
+At LUX-ZEPLIN they took the precaution of putting eight imitations of what they were looking for into the data. They were looking for dark matter in liquid xenon. One got thrown out in the ordinary course of business. They told the analysts which seven to take out *after* the rules for selecting events and the statistical models were settled.[^salt]
+
+I should hate to have to tell the history of that experiment in a language in which it was quite sufficient to specify what was known to the LUX-ZEPLIN collaboration.
+
+You can get into the same difficulty with a supernova.
+
+Hubble photographed four images of Supernova Refsdal in 2014. The intervening cluster of galaxies gave the light several ways to get here. There was a splendid opportunity to predict where and when another image would turn up. It turned up.
+
+One group got 449 days for the delay from the first image in their list to the new one. Have a look at how they got 361 days on doing the calculation over.[^refsdal] Tracing the several roads backwards through their model they’d got slightly different places for the star. For the second calculation they took the centre of the four places and made the light leave from there on every journey.
+
+Everybody knew the star had exploded once. Where in the goddamn calculation had we said so?
+
+The measured delay was 376 days. The improved calculation used no new observations. In the table of predictions it carries an asterisk. By the time it was done the reappearance had been reported.
+
+[^water]: A. Takenaka and colleagues, [pp. 2, 4–6](https://arxiv.org/pdf/2010.16098#page=4) and [p. 9](https://arxiv.org/pdf/2010.16098#page=9). Distance from the reconstructed event to the nearest inner wall. Multiply the 78 by 25.8, divide by 39.8 and then by 22.5. This compares expected signal counts alone.
+
+[^salt]: LZ Collaboration, [p. 5](https://arxiv.org/pdf/2410.17036#page=5), paragraph on salting. The 280-day search found no excess over the expected backgrounds.
+
+[^refsdal]: [M. Jauzac and colleagues](https://pure-oai.bham.ac.uk/ws/files/26720891/Jauzac_et_al_Hubble_Frontier_Fields_MNRAS_Published.pdf#page=12), Table 6 and §5.2.2. P. Kelly and colleagues, [§3 and Fig. 3](https://arxiv.org/pdf/1512.04654#page=3) and [Tables S3–4](https://arxiv.org/pdf/2305.06367#page=49), SX relative to S1. The two estimates were $449\pm45$ and $361\pm42$ days.
+
+<!-- page break -->
+
+### Who paid for the computer?
+
+I seem to have got from the age of the universe to an asterisk. I’d like to stay with the exploding stars a little longer.
+
+In 2002 the University of Chicago announced a twenty-two million dollar contract with the Department of Energy. The people at the Flash Center were working on the numerical simulation of stellar explosions. The Department had an interest in finding out how far you could trust a calculation about an explosion. Our nuclear weapons were getting old.[^chicago]
+
+I say *our*. I didn’t order the things. My parents weren’t alive when we decided to build them. I have very little difficulty with the pronoun when I consider who’s to be blown up.
+
+So I have a professional interest, as a prospective participant in the experiment, in what these people meant by *validation*.
+
+Alan Calder and his colleagues had some radiographs of a target made in three layers through which a laser had driven a shock. They could calculate what the radiographs ought to look like. They could also afford to do the calculation over, dividing the mesh into smaller and smaller cells.
+
+I’d have liked to pick the calculation which looked most like the photograph.
+
+On inspection, six levels of refinement looked particularly good for the fine detail. As they went on refining the mesh they got more of it. Their arithmetic was dissipating less of it. How much of the real thing had been lost in taking the picture? There was a limit to the resolution of the instrument. There was also the little matter of getting three dimensions onto a plate.[^flash]
+
+I’d hate to certify a calculation for having lost just as much detail as the camera.
+
+The people at the Event Horizon Telescope gave their models of Sagittarius A* at the centre of the Milky Way the answer to one question. They adjusted the density scale until the mean flux density at 230 gigahertz came within a few per cent of the observed 2.4 janskys.
+
+Now give each model three hours. Divide the standard deviation of the flux in those three hours by its mean in the *same* three hours. You can multiply every reading by any positive constant you please without improving your answer a damn bit.
+
+The astronomers had forty-two stretches of three hours to compare with stretches taken out of the lives of the models. In their Table 5 there are seventeen models which passed ten of the eleven tests. Twelve came to grief on this one.[^centre]
+
+On the whole the models were too lively. We had a good deal of difficulty getting the centre of the Milky Way to do as little as it does.
+
+[^chicago]: S. Koppes, University of Chicago, [21 November 2002](https://chronicle.uchicago.edu/021121/flash.shtml), on the five-year contract, the stockpile and Robert Rosner’s account of the work.
+
+[^flash]: A. Calder and colleagues, [*On Validating an Astrophysical Simulation Code*](https://arxiv.org/pdf/astro-ph/0206251#page=38), §5.2 and Figs. 11, 16. They also measured the lengths of the spikes. The visual comparison was theirs.
+
+[^centre]: Event Horizon Telescope Collaboration, [Sagittarius A*, V](https://arxiv.org/pdf/2311.09478#page=7), p. 7, [§3.3.1](https://arxiv.org/pdf/2311.09478#page=13) and [Table 5](https://arxiv.org/pdf/2311.09478#page=22). They compared distributions. Changing the density in a model needn’t multiply all its fluxes by a constant.
+
+<!-- page break -->
+
+### The near side
+
+I’ve been complaining about the expense of an observer. Let me show you how to save a considerable part of it.
+
+We look almost straight down on the spiral galaxy NGC 4622. The two conspicuous outer arms wind one way. A fainter arm winds the other way. Which way does the galaxy turn?
+
+We have a velocity measurement. Relative to the centre the southern part of the galaxy is coming towards us. Clockwise will do. Tilt the disc the other way and counterclockwise will do equally well.
+
+Ronald Buta, Gene Byrd and Tarsh Freeman took the trouble to find out which edge was nearer. The galaxy has a bright central bulge and a thin sheet of dust is a great deal easier to see if somebody has had the consideration to put a lamp behind it. They found the dust lanes more conspicuous to the east. East nearer. Clockwise. The two big arms go round tips first.[^east]
+
+Masanori Iye, Kenichi Tadaki and Hideya Fukumoto could see dust in the west too. They doubted that at so slight a tilt one could settle the matter from the dust. They preferred the west side nearer, which would let the two big arms trail in the usual way.
+
+For the velocity measurement Iye and his colleagues refer us to Buta and his colleagues.
+
+Now look at what Iye and his colleagues propose to do with a collection of a hundred and forty-six galaxies.[^west] Satisfy yourself that the arms trail quite generally and you can go to work on a very much larger collection. All you have to do to get a sign for the component of the angular momentum along the line of sight is look at which way the arms wind in a photograph.
+
+You can dispense with the spectrograph. You can dispense with the dust.
+
+I’ll grant you that most spiral arms trail. I’ll even let you use that information to tell me which way a galaxy turns.
+
+What the hell would the galaxy have to do, under that arrangement, to inform you of an exception?
+
+The three astronomers have left NGC 4622 expressly in doubt. They make a further observation which I like very much. Suppose we’d got the convention backwards and all the arms led. We could still investigate a preference for one part of the sky over another.
+
+For instance, make a list of all the pairs of galaxies in your sample to which you’ve assigned like signs. Reverse every sign. You needn’t change a line of the list.
+
+Reverse *one* sign. If you’ve used the whole sample of a hundred and forty-six you have a hundred and forty-five entries to put in or take out.
+
+For this particular job I can live quite happily with a hundred and forty-six wrong answers. It’s the possibility of getting a hundred and forty-five of them right that worries me.
+
+[^east]: R. Buta, G. Byrd and T. Freeman, [*The Ringed Spiral Galaxy NGC 4622*](https://arxiv.org/pdf/astro-ph/0211002#page=9), §6, pp. 9–10. Keep north up and east to the left.
+
+[^west]: M. Iye, K. Tadaki and H. Fukumoto, [§4.1, entry for NGC 4622, and §4.2](https://arxiv.org/pdf/1910.10926#page=7). The list of pairs is my example.
+
+<!-- page break -->
+
+## Now for something completely different
+
+I’d like to be able to give you a translation of what follows into the language we’ve just been using. I’ve had a little experience translating between two languages considerably closer to one another.
+
+I tried to translate an instruction to add zero in C into an instruction to add zero in C.
+
+The first zero was real. The second was complex.
+
+Write a complex number as a pair, real part first. Use signed zeros, round to nearest and start with $(-1,-0)$. Here is the entire calculation, including the next instruction.[^zeros]
+
+| Add | Sum | Principal square root of the sum |
+| --- | --- | --- |
+| $+0$ | $(-1,-0)$ | $-i$ |
+| $(+0,+0)$ | $(-1,+0)$ | $+i$ |
+
+The two sums compare equal. Every arithmetic operation in the table is exact.
+
+In the first addition we leave the imaginary part alone. In the second we add the two imaginary parts. The sum of the unlike zeros is positive zero. On the negative real axis the square root uses the sign of the imaginary zero to distinguish the two banks of the cut.
+
+I can repair the translation. Give the complex zero a negative imaginary part. Try it on *both* banks. It works.
+
+Now round towards minus infinity. The same repair puts both starting points on the lower bank. We need a positive imaginary zero this time.
+
+Here’s a prescription for either rounding direction. Add the two unlike zeros. Change the sign of the answer. Use *that* for the imaginary part of the complex zero you’re going to add.
+
+You can leave the decision about rounding to somebody else. Insist that he leave it alone between the two additions. I wonder how many of us would have thought to ask him. Neither addition requires any rounding.
+
+There’s a parenthesis in a paper of Kahan’s which I’ve put at the head of §9. The sign can tell the square root exactly what to do and misinform us about which bank we came from.
+
+I looked up what the people in Darmstadt had on file for those seventy seconds.
+
+A million seven hundred thousand complex numbers.[^samples]
+
+I know of no trouble with anybody’s zero in Darmstadt. My difficulty is with the offer to translate.
+
+Had I stopped at the addition I could have proved to you, by the rules of the very arithmetic in which I got into trouble, that I’d given you an equal number. You were going to *do* something with it.
+
+You’ve spent a good part of your life learning what you can do with a clock. If I tell you which thing in my construction is your clock you’re quite entitled to go ahead and use it. You might, for instance, want to keep it running for six seconds after you’d got rid of everything whose motion I’d been describing.
+
+On the next page I shall give you the time. I’d be obliged if you’d keep an eye on who else I give it to.
+
+[^zeros]: [C working draft N3220, G.5.3](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3220.pdf#page=557) and G.6.1 ¶3, [IEEE 754-2019](https://doi.org/10.1109/IEEESTD.2019.8766229), §6.3. Use Annex G arithmetic and form the pairs directly with `CMPLX`. [The calculation](https://github.com/Protonk/underhand/blob/main/clients/shear/zero.c) uses `csqrt`.
+
+[^samples]: Ozturk and colleagues, [p. 4](https://arxiv.org/pdf/1907.06920#page=4), the RSA 5103A record used for the plots.
+
+<!-- page break -->
+
 > How long can the motion which we observe have been going on?
 
 ## 1. The age of a motion

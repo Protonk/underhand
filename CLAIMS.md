@@ -218,6 +218,10 @@ In particular the Lean theorem allows the zero space. It proves neither nontrivi
 
 [Three knocks without a date](clients/tabanrng/README.md#three-knocks-without-a-date) is a paper derivation with [finite Python checks](clients/tabanrng/test_tabanrng.py). Its clock counts multiplications in a rooted circle walk. The observer gets consecutive knocks and an exact ratio of waits. A strict increase fixes the history through the middle knock up to complementation. Equal waits can hide the length. Losing a knock can give a legal history of another walk. The experiment concerns what the observer may conclude about the record. It supplies no operator bound and adds no Lean hypotheses.
 
+## Adding zero before taking a square root
+
+In [Now for something completely different](clients/shear/one-bit-is-all-you-need-and-you-aint-got-it.md#now-for-something-completely-different) the input is $(-1,\pm0)$. Take the real and complex additions of C Annex G with signed zeros, then the principal complex square root. Under nearest rounding, unlike zeros sum to positive zero. Under downward rounding they sum to negative zero. Like signs persist. Negating the sum of unlike zeros therefore supplies the imaginary addend which preserves either bank, provided both additions use the same mode. A change between these two modes sends both inputs to one bank. The [replay](clients/shear/zero.c) checks all four schedules on the host. The paper makes no diagnosis of the Darmstadt data.
+
 ## Three lengths of disagreement — paper proof
 
 [One Bit Is All You Need, And You Ain't Got It](clients/shear/one-bit-is-all-you-need-and-you-aint-got-it.md) studies a periodic shear with prescribed moduli and signs free on successive powers of two. The time unit is the decay time of the first harmonic. In §§2–5 a speed halving determines an arc. At every sufficiently small prescribed starting speed the first differing term orders any two distinct relative sign sequences the same way, even when one sequence ends there.

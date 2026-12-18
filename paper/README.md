@@ -1,6 +1,6 @@
 # One Bit Is All You Need, And You Ain't Got It
 
-[Paper (PDF)](one-bit-is-all-you-need-and-you-aint-got-it.pdf) · [Manuscript](one-bit-is-all-you-need-and-you-aint-got-it.md) · [Library guide](../LIBRARY.md) · [Print](#print)
+[Paper (PDF)](one-bit-is-all-you-need-and-you-aint-got-it.pdf) · [Manuscript](one-bit-is-all-you-need-and-you-aint-got-it.md) · [TeX source](one-bit-is-all-you-need-and-you-aint-got-it.tex) · [Library guide](../LIBRARY.md) · [Print](#print)
 
 ## Will there be another move?
 
@@ -57,10 +57,18 @@ For the [signed zeros](../clients/shear/README.md#add-zero), [choice of roads an
 
 ## Print
 
-With Python 3, Pandoc, XeLaTeX and the four DejaVu Sans Mono faces installed, run this from the root of Underhand
+Edit the Markdown. The `.tex` file contains the complete source sent to XeLaTeX, including the preamble. To regenerate it from the root of Underhand, you need only Python 3 and Pandoc.
+
+```sh
+python3 scripts/reading_copy.py --tex-only
+```
+
+Run `python3 scripts/reading_copy.py --check` to compare the file with fresh Pandoc output without writing anything. This edition uses Pandoc 3.12.1. Other versions may supply a different template.
+
+To rebuild both the TeX and the PDF, put `xelatex` on the path and install the four DejaVu Sans Mono faces.
 
 ```sh
 python3 scripts/reading_copy.py
 ```
 
-The PDF is written beside the Markdown. The [renderer](../scripts/reading_copy.py) uses the [Landfall settings from Swirl](https://github.com/Protonk/swirl/blob/a5cc061bc49aebe942b2e85aeb806a79004d7ddf/papers/reading_copy.py). Put `xelatex` on the path. If TeX cannot find the font files, set `OSFONTDIR` to their directory.
+The [renderer](../scripts/reading_copy.py) writes both files beside the manuscript using the [Landfall settings from Swirl](https://github.com/Protonk/swirl/blob/a5cc061bc49aebe942b2e85aeb806a79004d7ddf/papers/reading_copy.py). If TeX cannot find the font files, set `OSFONTDIR` to their directory.

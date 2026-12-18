@@ -1,4 +1,4 @@
-"""Typeset Underhand's paper with the Landfall renderer used in Swirl."""
+"""Generate the paper's TeX source and PDF from the Markdown manuscript."""
 
 import argparse
 from hashlib import sha256
@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 import subprocess
 from tempfile import TemporaryDirectory
+from typing import NamedTuple
 
 
 # The same clock as the first paper's pinned referee edition, including for SVGs.
@@ -70,7 +71,13 @@ def pdf_figures(figures, epoch):
     return dict(print_figure(name, content, epoch) for name, content in figures.items())
 
 
-def typeset(doc, figures, *, title, first_page=1, title_page=False, epoch=PRINT_EPOCH):
+class PrintSource(NamedTuple):
+    latex: bytes
+    identity: str
+    figures: dict
+
+
+def latex_source(doc, figures, *, title, first_page=1, title_page=False):
     data = json.dumps(doc).encode()
     layout = []
     if first_page != 1:
@@ -94,15 +101,19 @@ def typeset(doc, figures, *, title, first_page=1, title_page=False, epoch=PRINT_
         "-V", "colorlinks=true", "-V", "urlcolor=blue", "-V", "linkcolor=blue", "-V", "filecolor=blue",
         "-V", f"title-meta={title}", "-V", f"pdf-trailer-id=<{identity}> <{identity}>", *layout, data=data,
     )
+    return PrintSource(latex, identity, figures)
+
+
+def typeset(paper, *, epoch=PRINT_EPOCH):
     environment = {**os.environ, "SOURCE_DATE_EPOCH": epoch, "FORCE_SOURCE_DATE": "1", "TZ": "UTC"}
     with TemporaryDirectory() as directory:
-        for name, content in figures.items():
+        for name, content in paper.figures.items():
             path = Path(directory) / name
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(content)
         # xdvipdfmx uses the input name in font subset tags; keep it reproducible.
-        source = Path(directory) / f"paper-{identity}.tex"
-        source.write_bytes(latex)
+        source = Path(directory) / f"paper-{paper.identity}.tex"
+        source.write_bytes(paper.latex)
         for _ in range(2):
             run("xelatex", "-no-shell-escape", "-halt-on-error", "-interaction=nonstopmode",
                 source.name, cwd=directory, env=environment)
@@ -125,7 +136,7 @@ def prepare_pages(text):
     return boundary.join(leaves)
 
 
-def render_paper(source, first_page=1):
+def prepare_paper(source, first_page=1):
     doc = markdown_document(prepare_pages(source.read_text(encoding="utf-8")))
     blocks = doc["blocks"]
     heading = next((i for i, b in enumerate(blocks) if b["t"] == "Header" and b["c"][0] == 1), None)
@@ -178,11 +189,35 @@ def render_paper(source, first_page=1):
                 attributes[2].append(["width", "100%"])
         elif node.get("t") == "RawBlock" and node["c"] == ["html", "<!-- page break -->"]:
             node["c"] = ["latex", r"\clearpage"]
-    return typeset(doc, figures, title=title, first_page=first_page)
+    return latex_source(doc, figures, title=title, first_page=first_page)
+
+
+def render_paper(source, first_page=1):
+    return typeset(prepare_paper(source, first_page))
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--tex-only", action="store_true", help="write only the TeX source with Pandoc")
+    mode.add_argument("--check", action="store_true", help="check the TeX source without writing files")
+    parser.add_argument("manuscript", nargs="?", type=Path, default=MAIN_PAPER)
+    args = parser.parse_args()
+    source = args.manuscript
+    tex = source.with_suffix(".tex")
+    paper = prepare_paper(source)
+    if args.check:
+        if not tex.is_file() or tex.read_bytes() != paper.latex:
+            raise SystemExit(f"{tex.name} is missing or differs from the Pandoc output. "
+                             "Check the Pandoc version in paper/README.md and rebuild with --tex-only.")
+        return
+
+    # Finish both passes before replacing either copy if the typesetter fails.
+    pdf = None if args.tex_only else typeset(paper)
+    tex.write_bytes(paper.latex)
+    if pdf is not None:
+        source.with_suffix(".pdf").write_bytes(pdf)
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("manuscript", nargs="?", type=Path, default=MAIN_PAPER)
-    source = parser.parse_args().manuscript
-    source.with_suffix(".pdf").write_bytes(render_paper(source))
+    main()

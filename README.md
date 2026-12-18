@@ -10,7 +10,7 @@ Underhand is a paper and a Lean library about what a measurement entitles us to 
 
 Colour half of each of two circles black. Start where you please on either. In a certain motion three measurements of the length over which the colours disagree recover the signs of a Fourier series up to one common reversal. Use the signs to set a ring of switches. The reversal makes no difference to the movements of the vacancy. Cut two such rings at their vacant places and join them. The vacancy may have disappeared.
 
-[Paper](paper/one-bit-is-all-you-need-and-you-aint-got-it.pdf) · [Editable manuscript](paper/one-bit-is-all-you-need-and-you-aint-got-it.md) · [TeX source](https://raw.githubusercontent.com/Protonk/underhand/main/paper/one-bit-is-all-you-need-and-you-aint-got-it.tex) · [Lean companion](paper/README.md) · [Claims and hypotheses](CLAIMS.md)
+[Paper](paper/one-bit-is-all-you-need-and-you-aint-got-it.pdf) · [Editable manuscript](paper/one-bit-is-all-you-need-and-you-aint-got-it.md) · [TeX source](https://raw.githubusercontent.com/Protonk/underhand/main/paper/one-bit-is-all-you-need-and-you-aint-got-it.tex) · [Source ZIP](https://raw.githubusercontent.com/Protonk/underhand/main/paper/one-bit-is-all-you-need-and-you-aint-got-it.zip) · [Lean companion](paper/README.md) · [Claims and hypotheses](CLAIMS.md)
 
 ## The library
 

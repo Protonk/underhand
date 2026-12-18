@@ -1,13 +1,17 @@
-"""Generate the paper's TeX source and PDF from the Markdown manuscript."""
+"""Generate the paper's TeX source, submission ZIP and reading copy."""
 
 import argparse
 from hashlib import sha256
+from io import BytesIO
 import json
 import os
 from pathlib import Path
+import re
 import subprocess
 from tempfile import TemporaryDirectory
+from time import gmtime
 from typing import NamedTuple
+from zipfile import ZIP_DEFLATED, BadZipFile, ZipFile, ZipInfo
 
 
 # The same clock as the first paper's pinned referee edition, including for SVGs.
@@ -91,10 +95,22 @@ def latex_source(doc, figures, *, title, first_page=1, title_page=False):
                          r"\begin{center}{\LARGE\@title\par}" + byline +
                          r"\end{center}\vspace{.5em}}\makeatother"]
     identity = sha256(data + " ".join(layout).encode()).hexdigest()[:32]
+    tables = []
+    if any(block["t"] == "Table" for block in doc["blocks"]):
+        tables = [
+            "-V", r"header-includes=\captionsetup[table]{font=small,labelfont=bf,labelsep=period,skip=3pt}",
+            "-V", r"header-includes=\setlength{\LTpre}{5pt}\setlength{\LTpost}{1pt}",
+            "-V", r"header-includes=\AtBeginEnvironment{longtable}{\small}",
+        ]
     latex = run(
         "pandoc", "--from=json", "--to=latex", "--standalone", "--pdf-engine=xelatex", "--fail-if-warnings",
         "-V", "papersize=letter", "-V", "geometry=margin=0.85in", "-V", "fontsize=11pt",
+        # Fix the paragraph spacing even when the host has the optional parskip package.
+        "-V", "indent=true", "-V", r"header-includes=\setlength{\parindent}{0pt}"
+              r"\setlength{\parskip}{6pt plus 2pt minus 1pt}",
         "-V", r"header-includes=\usepackage{float}",
+        "-V", r"header-includes=\ifPDFTeX\DeclareUnicodeCharacter{2212}{\textminus}\fi",
+        *tables,
         "-V", "monofont=DejaVuSansMono.ttf",
         "-V", "monofontoptions=Scale=0.85,BoldFont=DejaVuSansMono-Bold.ttf,"
               "ItalicFont=DejaVuSansMono-Oblique.ttf,BoldItalicFont=DejaVuSansMono-BoldOblique.ttf",
@@ -120,6 +136,28 @@ def typeset(paper, *, epoch=PRINT_EPOCH):
         return source.with_suffix(".pdf").read_bytes()
 
 
+def prepare_tables(text):
+    """Keep GitHub's visible table numbers in step with LaTeX's counter."""
+    paragraphs = text.split("\n\n")
+    number = 0
+    for i, paragraph in enumerate(paragraphs):
+        if not re.match(r"^\|.*\|\n\|[ :|-]+\|\n", paragraph):
+            continue
+        number += 1
+        name = f"Table {number}"
+        caption = paragraphs[i + 1] if i + 1 < len(paragraphs) else ""
+        prefix = f"**{name}.** "
+        if not caption.startswith(prefix) or not caption[len(prefix):].strip():
+            raise ValueError(f"Expected a caption starting with {prefix.strip()} after the table")
+        ref = rf"Table\ \ref{{tab:{number}}}"
+        intro, count = re.subn(rf"\b{name}\b", lambda _: ref, paragraphs[i - 1] if i else "")
+        if not count:
+            raise ValueError(f"Introduce {name} in the preceding paragraph")
+        paragraphs[i - 1] = intro
+        paragraphs[i + 1] = f"Table: {caption[len(prefix):]} {{#tab:{number}}}"
+    return "\n\n".join(paragraphs)
+
+
 def prepare_pages(text):
     """Use Martingale's unnumbered leaves on either side of the riddle."""
     boundary = "<!-- page break -->"
@@ -137,7 +175,10 @@ def prepare_pages(text):
 
 
 def prepare_paper(source, first_page=1):
-    doc = markdown_document(prepare_pages(source.read_text(encoding="utf-8")))
+    text = source.read_text(encoding="utf-8")
+    if source.resolve() == MAIN_PAPER:
+        text = prepare_tables(text)
+    doc = markdown_document(prepare_pages(text))
     blocks = doc["blocks"]
     heading = next((i for i, b in enumerate(blocks) if b["t"] == "Header" and b["c"][0] == 1), None)
     title = ""
@@ -196,25 +237,54 @@ def render_paper(source, first_page=1):
     return typeset(prepare_paper(source, first_page))
 
 
+def source_zip(tex, paper):
+    """Pack this self-contained article at the archive root, with a fixed date."""
+    if paper.figures:
+        raise ValueError("The submission now needs figure files. Include them at the ZIP root.")
+    member = ZipInfo(tex.name, gmtime(int(PRINT_EPOCH))[:6])
+    member.external_attr = 0o100644 << 16
+    data = BytesIO()
+    with ZipFile(data, "w") as archive:
+        archive.writestr(member, paper.latex, compress_type=ZIP_DEFLATED)
+    return data.getvalue()
+
+
+def check_zip(path, tex, paper):
+    # Different zlib releases can compress identical sources differently.
+    try:
+        with ZipFile(path) as archive:
+            if archive.namelist() == [tex.name] and archive.read(tex.name) == paper.latex:
+                return
+    except (FileNotFoundError, BadZipFile):
+        pass
+    raise SystemExit(f"Rebuild {path.name} with --tex-only to include just the current TeX source.")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
-    mode.add_argument("--tex-only", action="store_true", help="write only the TeX source with Pandoc")
-    mode.add_argument("--check", action="store_true", help="check the TeX source without writing files")
+    mode.add_argument("--tex-only", action="store_true", help="write the source without running LaTeX")
+    mode.add_argument("--check", action="store_true", help="check the source and paper ZIP without writing files")
     parser.add_argument("manuscript", nargs="?", type=Path, default=MAIN_PAPER)
     args = parser.parse_args()
     source = args.manuscript
     tex = source.with_suffix(".tex")
+    archive = source.with_suffix(".zip") if source.resolve() == MAIN_PAPER else None
     paper = prepare_paper(source)
     if args.check:
         if not tex.is_file() or tex.read_bytes() != paper.latex:
             raise SystemExit(f"{tex.name} is missing or differs from the Pandoc output. "
                              "Check the Pandoc version in paper/README.md and rebuild with --tex-only.")
+        if archive:
+            check_zip(archive, tex, paper)
         return
 
-    # Finish both passes before replacing either copy if the typesetter fails.
+    # Finish the requested builds before replacing any of the published copies.
+    bundle = source_zip(tex, paper) if archive else None
     pdf = None if args.tex_only else typeset(paper)
     tex.write_bytes(paper.latex)
+    if archive:
+        archive.write_bytes(bundle)
     if pdf is not None:
         source.with_suffix(".pdf").write_bytes(pdf)
 

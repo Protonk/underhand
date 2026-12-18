@@ -31,16 +31,6 @@
   \usepackage[]{microtype}
   \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
 }{}
-\makeatletter
-\@ifundefined{KOMAClassName}{% if non-KOMA class
-  \IfFileExists{parskip.sty}{%
-    \usepackage{parskip}
-  }{% else
-    \setlength{\parindent}{0pt}
-    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
-}{% if KOMA class
-  \KOMAoptions{parskip=half}}
-\makeatother
 \usepackage{longtable,booktabs,array}
 \usepackage{caption}
 \captionsetup[table]{skip=6pt}
@@ -54,7 +44,12 @@
 \setlength{\emergencystretch}{3em} % prevent overfull lines
 \providecommand{\tightlist}{%
   \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt plus 2pt minus 1pt}
 \usepackage{float}
+\ifPDFTeX\DeclareUnicodeCharacter{2212}{\textminus}\fi
+\captionsetup[table]{font=small,labelfont=bf,labelsep=period,skip=3pt}
+\setlength{\LTpre}{5pt}\setlength{\LTpost}{1pt}
+\AtBeginEnvironment{longtable}{\small}
 \makeatletter\renewcommand{\@maketitle}{\begin{center}{\LARGE\@title\par}{\normalsize\@author\par}\end{center}\vspace{.5em}}\makeatother
 \usepackage{bookmark}
 \IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
@@ -74,14 +69,14 @@
   pdfcreator={LaTeX via pandoc}}
 
 \ifXeTeX
-\special{pdf:trailerid [ <2c8937556b0b826624e195b947f704f9> <2c8937556b0b826624e195b947f704f9> ]}
+\special{pdf:trailerid [ <60d93c8a640db551017e9a4cf87422cc> <60d93c8a640db551017e9a4cf87422cc> ]}
 \fi
 \ifPDFTeX
 \pdftrailerid{}
-\pdftrailer{/ID [ <2c8937556b0b826624e195b947f704f9> <2c8937556b0b826624e195b947f704f9> ]}
+\pdftrailer{/ID [ <60d93c8a640db551017e9a4cf87422cc> <60d93c8a640db551017e9a4cf87422cc> ]}
 \fi
 \ifLuaTeX
-\pdfvariable trailerid {[ <2c8937556b0b826624e195b947f704f9> <2c8937556b0b826624e195b947f704f9> ]}
+\pdfvariable trailerid {[ <60d93c8a640db551017e9a4cf87422cc> <60d93c8a640db551017e9a4cf87422cc> ]}
 \fi
 
 \title{One Bit Is All You Need, And You Ain't Got It}
@@ -200,11 +195,17 @@ twice.\footnote{M. Boylan-Kolchin and D. R. Weisz,
   \href{https://arxiv.org/pdf/2103.15825\#page=16}{p.~16} on the use of
   the cosmological age as a prior when dating stars.} They took the same
 stretch of history, from a redshift of ten down to a redshift of six, as
-a working estimate of the period of reionization. Here are their dates
-in millions of years.
+a working estimate of the period of reionization. Table~\ref{tab:1}
+gives their dates in millions of years.
 
-{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}lrrr@{}}
+\caption{Two calendars for reionization
+(\href{https://arxiv.org/pdf/2103.15825\#page=9}{Boylan-Kolchin and
+Weisz}).}\label{tab:1}\tabularnewline
+\toprule\noalign{}
+& Age today & Began this long ago & Ended this long ago \\
+\midrule\noalign{}
+\endfirsthead
 \toprule\noalign{}
 & Age today & Began this long ago & Ended this long ago \\
 \midrule\noalign{}
@@ -214,7 +215,6 @@ in millions of years.
 First account & 13,797 & 13,330 & 12,870 \\
 Second account & 13,246 & 12,760 & 12,320 \\
 \end{longtable}
-}
 
 On one calendar the whole affair was over before it began on the other.
 
@@ -246,8 +246,8 @@ than the universe.
 
 \subsubsection{Which star?}\label{which-star}
 
-I went looking for one in the very paper I've been quoting. In Table 2,
-immediately below the Sun, I found J1312−4728.\footnote{Boylan-Kolchin
+I went looking for one in the very paper I've been quoting. In their
+second table, immediately below the Sun, I found J1312−4728.\footnote{Boylan-Kolchin
   and Weisz, \href{https://arxiv.org/pdf/2103.15825v2\#page=11}{Table 2
   and p.~12, June 2021 preprint}. The first age is printed as 13.53
   billion years in the table and 13.535 in the discussion. I've
@@ -264,14 +264,21 @@ old star measured in a great many colours, an estimate of the distance
 from the Gaia satellite and a library of calculations of the lives of
 stars. The two million years is a measure of the precision of the fit
 they got with the Dartmouth library. They had access to two other
-libraries.\footnote{K. C. Schlaufman, I. B. Thompson and A. R. Casey,
+libraries. All three answers are in Table~\ref{tab:2}.\footnote{K. C.
+  Schlaufman, I. B. Thompson and A. R. Casey,
   \href{https://arxiv.org/pdf/1811.00549\#page=8}{pp.~8--10 and Table
   5}. The last entry here is named for the interface they used. For the
   position of the binary see their
   \href{https://arxiv.org/pdf/1811.00549\#page=6}{Table 4}.}
 
-{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}lr@{}}
+\caption{Three ages of the same star
+(\href{https://arxiv.org/pdf/1811.00549\#page=8}{Schlaufman, Thompson
+and Casey}).}\label{tab:2}\tabularnewline
+\toprule\noalign{}
+& Age in millions of years \\
+\midrule\noalign{}
+\endfirsthead
 \toprule\noalign{}
 & Age in millions of years \\
 \midrule\noalign{}
@@ -282,7 +289,6 @@ Dartmouth & \(13{,}535\pm2\) \\
 MIST & \(11{,}120\pm70\) \\
 PARAM 1.3 & \(12{,}747\pm553\) \\
 \end{longtable}
-}
 
 They preferred the Dartmouth result. Among other things the Dartmouth
 calculations allowed them to make a better job of matching the chemical
@@ -331,11 +337,17 @@ survivors. Do it again, giving them longer to die. Or run a beam of
 neutrons through a trap, catch the protons left by the decays and
 measure how much traffic there was on the road.
 
-At a meeting at the Paul Scherrer Institute in 2025 the averages
-reported for the two procedures, in seconds, were
+Table~\ref{tab:3} gives the averages reported at a meeting at the Paul
+Scherrer Institute in 2025.
 
-{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}lrr@{}}
+\caption{Mean life of the free neutron in seconds
+(\href{https://cerncourier.com/the-beam-bottle-debate-at-psi/}{Lauss and
+Ries}).}\label{tab:3}\tabularnewline
+\toprule\noalign{}
+& Mean life & Quoted uncertainty \\
+\midrule\noalign{}
+\endfirsthead
 \toprule\noalign{}
 & Mean life & Quoted uncertainty \\
 \midrule\noalign{}
@@ -345,7 +357,6 @@ reported for the two procedures, in seconds, were
 Count survivors & 877.8 & 0.3 \\
 Count protons & 888.1 & 2.0 \\
 \end{longtable}
-}
 
 How many protons would we have to lose?
 
@@ -614,8 +625,8 @@ to add zero in C.
 The first zero was real. The second was complex.
 
 Write a complex number as a pair, real part first. Use signed zeros,
-round to nearest and start with \((-1,-0)\). Here is the entire
-calculation, including the next instruction.\footnote{\href{https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3220.pdf\#page=557}{C
+round to nearest and start with \((-1,-0)\). Table~\ref{tab:4} gives the
+entire calculation, including the next instruction.\footnote{\href{https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3220.pdf\#page=557}{C
   working draft N3220, G.5.3} and G.6.1 ¶3,
   \href{https://doi.org/10.1109/IEEESTD.2019.8766229}{IEEE 754-2019},
   §6.3. Use Annex G arithmetic and form the pairs directly with
@@ -623,8 +634,13 @@ calculation, including the next instruction.\footnote{\href{https://www.open-std
   \href{https://github.com/Protonk/underhand/blob/main/clients/shear/zero.c}{The
   calculation} uses \texttt{csqrt}.}
 
-{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}lll@{}}
+\caption{Principal square roots after adding zero to
+\((-1,-0)\).}\label{tab:4}\tabularnewline
+\toprule\noalign{}
+Add & Sum & Principal square root of the sum \\
+\midrule\noalign{}
+\endfirsthead
 \toprule\noalign{}
 Add & Sum & Principal square root of the sum \\
 \midrule\noalign{}
@@ -634,7 +650,6 @@ Add & Sum & Principal square root of the sum \\
 \(+0\) & \((-1,-0)\) & \(-i\) \\
 \((+0,+0)\) & \((-1,+0)\) & \(+i\) \\
 \end{longtable}
-}
 
 The two sums compare equal. Every arithmetic operation in the table is
 exact.
@@ -922,14 +937,19 @@ is no second term.
 Here is a numerical example. We have taken the four signs of (1) to be
 \(+,+,-,+\), and stopped at 8. The distance travelled is
 \(.015629132819847416\ldots\). The errors of the successive calculations
-of it are as follows.\footnote{One may bisect the interval {[}0, ¼{]}
-  320 times for each root, comparing squares to remove the square root
-  of 3. Bound each power in the formula of §3 by its two end values,
-  retaining the common factor \emph{c} until after subtraction. The
-  entries are rounded to seven significant figures.}
+are set out in Table~\ref{tab:5}.\footnote{One may bisect the interval
+  {[}0, ¼{]} 320 times for each root, comparing squares to remove the
+  square root of 3. Bound each power in the formula of §3 by its two end
+  values, retaining the common factor \emph{c} until after subtraction.
+  The entries are rounded to seven significant figures.}
 
-{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}rr@{}}
+\caption{Error in the distance on stopping at each
+frequency.}\label{tab:5}\tabularnewline
+\toprule\noalign{}
+Last frequency retained in \(P\) & \(D-D(P)\) \\
+\midrule\noalign{}
+\endfirsthead
 \toprule\noalign{}
 Last frequency retained in \(P\) & \(D-D(P)\) \\
 \midrule\noalign{}
@@ -941,7 +961,6 @@ Last frequency retained in \(P\) & \(D-D(P)\) \\
 4 & \(+2.899266\times 10^{-76}\) \\
 8 & \(0\) \\
 \end{longtable}
-}
 
 It is the same journey in all four lines. A second journey, undertaken
 when the first calculation had been completed, might be a very poor
@@ -1617,11 +1636,16 @@ We can do without a first circle if we can keep two circles together.
 Put beside (1) a second motion with all the signs reversed. For the
 moment we are given that the reversal was made at the same abscissae.
 Enter the displacements from speed \(a\) to speed \(a/2\) in two
-columns, one for each abscissa. We may put the advance of the first
-motion on the left.
+columns, one for each abscissa. In Table~\ref{tab:6} we have put the
+advance of the first motion on the left.
 
-{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}lrr@{}}
+\caption{Displacements before and after reversal of all the
+signs.}\label{tab:6}\tabularnewline
+\toprule\noalign{}
+Motion & At one abscissa & At the other \\
+\midrule\noalign{}
+\endfirsthead
 \toprule\noalign{}
 Motion & At one abscissa & At the other \\
 \midrule\noalign{}
@@ -1631,7 +1655,6 @@ Motion & At one abscissa & At the other \\
 First & \(+d\) & \(-d\) \\
 Second & \(-d\) & \(+d\) \\
 \end{longtable}
-}
 
 Add by columns. We have two zeros. Add diagonally. We have \(2d\) and
 \(-2d\). Either sum will tell us which addition was made, provided we
@@ -1758,10 +1781,15 @@ Indeed, on changing every sign, the answer written changes sign. The
 product changes sign precisely when the number of terms is odd. With an
 even number the product can be read from the relative signs alone. With
 an odd number we can check the writing. If one inscription is wrong so
-is the other.
+is the other. Table~\ref{tab:7} collects the two cases.
 
-{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}llll@{}}
+\caption{What the relative signs tell us about the two
+copies.}\label{tab:7}\tabularnewline
+\toprule\noalign{}
+Terms & Know product & Can test copies & Ways round if right \\
+\midrule\noalign{}
+\endfirsthead
 \toprule\noalign{}
 Terms & Know product & Can test copies & Ways round if right \\
 \midrule\noalign{}
@@ -1771,7 +1799,6 @@ Terms & Know product & Can test copies & Ways round if right \\
 Even & Yes & No & One \\
 Odd & No & Yes & Two \\
 \end{longtable}
-}
 
 In one case we know the answer and cannot say whether it has been given
 us. In the other we can say whether it has been given us and do not know
@@ -1798,10 +1825,16 @@ possible take any one and reckon afresh.
 
 Call the places following the three switches A, C, B respectively. Put
 Alice between neighbours \(01\), Dido between \(10\), and leave the
-place between like neighbours vacant.
+place between like neighbours vacant. Begin with \(101\) as in
+Table~\ref{tab:8}.
 
-{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}cccc@{}}
+\caption{Six moves of the switches and the places of the two
+guests.}\label{tab:8}\tabularnewline
+\toprule\noalign{}
+Switches & Alice & Dido & Vacancy \\
+\midrule\noalign{}
+\endfirsthead
 \toprule\noalign{}
 Switches & Alice & Dido & Vacancy \\
 \midrule\noalign{}
@@ -1816,7 +1849,6 @@ Switches & Alice & Dido & Vacancy \\
 001 & C & B & A \\
 101 & C & A & B \\
 \end{longtable}
-}
 
 Each line obliges us to make the next. Alice and Dido go once round. The
 vacancy goes twice round the other way. At its first return the guests
@@ -1881,11 +1913,16 @@ and the new \(y\) is \(.24907840\). If we do the arithmetic exactly the
 two accounts agree from the first entry onwards.
 
 Kahan proposes that we keep four decimals in the \emph{alteration} of an
-entry, dropping the remaining figures towards zero. Here is the clerk's
-first addition.
+entry, dropping the remaining figures towards zero. Table~\ref{tab:9}
+gives the clerk's first addition.
 
-{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}rrrr@{}}
+\caption{Two alterations cut short at the fourth decimal
+place.}\label{tab:9}\tabularnewline
+\toprule\noalign{}
+Old \(x\) & Alteration proposed & Alteration made & New \(x\) \\
+\midrule\noalign{}
+\endfirsthead
 \toprule\noalign{}
 Old \(x\) & Alteration proposed & Alteration made & New \(x\) \\
 \midrule\noalign{}
@@ -1895,7 +1932,6 @@ Old \(x\) & Alteration proposed & Alteration made & New \(x\) \\
 \(.2510\) & \(-.00196000\) & \(-.0019\) & \(.2491\) \\
 \(.2490\) & \(+.00004000\) & \(0\) & \(.2490\) \\
 \end{longtable}
-}
 
 The alterations proposed for \(y\) are now \(+.00013600\) and
 \(+.00004000\) respectively. The second clerk adds \(.0001\) or nothing.
@@ -1953,12 +1989,17 @@ second notation, is to replace \(10\) by \(01\). Any such pair will do.
 
 Open the line of places at one switch and forbid a move across the
 opening. Count an inversion for each 1 followed, anywhere to its right,
-by a 0. Each move removes one inversion. In the following film the last
-column counts changes of digit between neighbours, omitting the two ends
-as a pair.
+by a 0. Each move removes one inversion. Take the film in
+Table~\ref{tab:10}. The last column counts changes of digit between
+neighbours, omitting the two ends as a pair.
 
-{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}crr@{}}
+\caption{Four places on an open line. Each move exchanges \(10\) for
+\(01\).}\label{tab:10}\tabularnewline
+\toprule\noalign{}
+Places & Inversions & Changes \\
+\midrule\noalign{}
+\endfirsthead
 \toprule\noalign{}
 Places & Inversions & Changes \\
 \midrule\noalign{}
@@ -1971,7 +2012,6 @@ Places & Inversions & Changes \\
 0101 & 1 & 3 \\
 0011 & 0 & 1 \\
 \end{longtable}
-}
 
 We have finished sorting. Run the film backwards and read each line from
 the other end. We have the very same five photographs.\footnote{The ends
@@ -1989,9 +2029,15 @@ second photograph.
 
 Put a clerk at each switch. Each begins with the place just following
 that switch, and counts inversions as before. Nobody forbids a move.
+Compare their four accounts in Table~\ref{tab:11}.
 
-{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}crrrr@{}}
+\caption{Inversions counted from each of the four
+switches.}\label{tab:11}\tabularnewline
+\toprule\noalign{}
+Places & I & II & III & IV \\
+\midrule\noalign{}
+\endfirsthead
 \toprule\noalign{}
 Places & I & II & III & IV \\
 \midrule\noalign{}
@@ -2005,7 +2051,6 @@ Places & I & II & III & IV \\
 0011 & 0 & 2 & 4 & 2 \\
 1010 & 3 & 1 & 3 & 1 \\
 \end{longtable}
-}
 
 For \(n-1\) clerks the alteration is an ordinary exchange. For the
 remaining clerk \(0w1\) becomes \(1w0\). We gain one inversion for the
@@ -2045,11 +2090,16 @@ switch at which the clerk begins. Read
 An ordinary exchange reduces both by one. At the exceptional exchange
 the second sum increases by \(n-1+n\) or by \(n-1-n\). Either will do.
 
-Here is the second reckoning for the film. We have taken \(0100\) for
-the original switches.
+In Table~\ref{tab:12} we have made the second reckoning for the film,
+taking \(0100\) for the original switches.
 
-{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}crrrr@{}}
+\caption{The four readings of the eight-place
+clock.}\label{tab:12}\tabularnewline
+\toprule\noalign{}
+Places & I & II & III & IV \\
+\midrule\noalign{}
+\endfirsthead
 \toprule\noalign{}
 Places & I & II & III & IV \\
 \midrule\noalign{}
@@ -2063,7 +2113,6 @@ Places & I & II & III & IV \\
 0011 & 0 & 2 & 4 & 6 \\
 1010 & 7 & 1 & 3 & 5 \\
 \end{longtable}
-}
 
 Move the beginning one place on. Moving an initial 0 to the end adds
 \(k\) inversions. Moving a 1 loses \(n-k\), and just in this case the
@@ -2125,9 +2174,15 @@ set it for \(j\) even, reversed for \(j\) odd. At a cut we have either
 \(101\) or \(010\). The exposed ends of the same piece are alike.
 Compare one end of one piece with one of the other. Write \(b=0\) for
 agreement and \(b=1\) for disagreement. Both new places will read \(b\).
+Take the two joins in Table~\ref{tab:13}.
 
-{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}ccc@{}}
+\caption{Occupations after joining two rings at their
+vacancies.}\label{tab:13}\tabularnewline
+\toprule\noalign{}
+Pieces & Switches together & Occupations \\
+\midrule\noalign{}
+\endfirsthead
 \toprule\noalign{}
 Pieces & Switches together & Occupations \\
 \midrule\noalign{}
@@ -2137,7 +2192,6 @@ Pieces & Switches together & Occupations \\
 101 and 101 & 101101 & 110110 \\
 101 and 010 & 101010 & 111111 \\
 \end{longtable}
-}
 
 Complementing both pieces supplies the other two cases. Complementing
 either piece alone before the separate runs leaves the whole of both
@@ -2275,11 +2329,16 @@ back. Give her the remainder on division by five. She gets 1 for even
 latter reverse it. Begin with zero. Two copies add nothing to the
 parity. Thus every pair can be laid in just one way.
 
-Here are the actual streets, written as zeros and ones. The column on
-the right repeats. Parentheses enclose the places left out for Dido.
+Read Table~\ref{tab:14} as two streets, one to a line. The column on the
+right repeats. Parentheses enclose the places left out for Dido.
 
-{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}lcc@{}}
+\caption{The widths of the roads, with Dido's entries in
+parentheses.}\label{tab:14}\tabularnewline
+\toprule\noalign{}
+& Beginning & Each succeeding group \\
+\midrule\noalign{}
+\endfirsthead
 \toprule\noalign{}
 & Beginning & Each succeeding group \\
 \midrule\noalign{}
@@ -2289,7 +2348,6 @@ the right repeats. Parentheses enclose the places left out for Dido.
 First & \(10110(11)\) & \(0110(11)\) \\
 Second & \(11111(11)\) & \(1111(11)\) \\
 \end{longtable}
-}
 
 Every width she supplies is the width we took out. Give us every receipt
 she will ever get. They are \(4,1,1,1,\ldots\) in either case. Give us

@@ -48,12 +48,14 @@ It’s possible to know a great deal about an event and have a hell of a time da
 
 Was a particular star in our neighbourhood around when the hydrogen between the galaxies was losing its electrons? We have people who can estimate the age of a star in years. We have people who can tell us how much the universe has stretched the light from a distant galaxy. I’d like the two departments to make an appointment.
 
-Michael Boylan-Kolchin and Daniel Weisz did the arithmetic twice.[^calendars] They took the same stretch of history, from a redshift of ten down to a redshift of six, as a working estimate of the period of reionization. Here are their dates in millions of years.
+Michael Boylan-Kolchin and Daniel Weisz did the arithmetic twice.[^calendars] They took the same stretch of history, from a redshift of ten down to a redshift of six, as a working estimate of the period of reionization. Table 1 gives their dates in millions of years.
 
 | | Age today | Began this long ago | Ended this long ago |
 | --- | ---: | ---: | ---: |
 | First account | 13,797 | 13,330 | 12,870 |
 | Second account | 13,246 | 12,760 | 12,320 |
+
+**Table 1.** Two calendars for reionization ([Boylan-Kolchin and Weisz](https://arxiv.org/pdf/2103.15825#page=9)).
 
 On one calendar the whole affair was over before it began on the other.
 
@@ -77,17 +79,19 @@ For pity’s sake leave the astronomers at liberty to find a star older than the
 
 ### Which star?
 
-I went looking for one in the very paper I’ve been quoting. In Table 2, immediately below the Sun, I found J1312−4728.[^names]
+I went looking for one in the very paper I’ve been quoting. In their second table, immediately below the Sun, I found J1312−4728.[^names]
 
 The age I wanted was 13,535 million years, give or take two million. Subtract it from the two ages of the universe. On the first account we have a star born 262 million years after the beginning. On the second we’ve had the star on our hands for 289 million years by the time we get round to making the universe.
 
-Kevin Schlaufman, Ian Thompson and Andrew Casey had the light of a very old star measured in a great many colours, an estimate of the distance from the Gaia satellite and a library of calculations of the lives of stars. The two million years is a measure of the precision of the fit they got with the Dartmouth library. They had access to two other libraries.[^star]
+Kevin Schlaufman, Ian Thompson and Andrew Casey had the light of a very old star measured in a great many colours, an estimate of the distance from the Gaia satellite and a library of calculations of the lives of stars. The two million years is a measure of the precision of the fit they got with the Dartmouth library. They had access to two other libraries. All three answers are in Table 2.[^star]
 
 | | Age in millions of years |
 | --- | ---: |
 | Dartmouth | $13{,}535\pm2$ |
 | MIST | $11{,}120\pm70$ |
 | PARAM 1.3 | $12{,}747\pm553$ |
+
+**Table 2.** Three ages of the same star ([Schlaufman, Thompson and Casey](https://arxiv.org/pdf/1811.00549#page=8)).
 
 They preferred the Dartmouth result. Among other things the Dartmouth calculations allowed them to make a better job of matching the chemical composition.
 
@@ -119,12 +123,14 @@ How long does a free neutron live?
 
 Put some very slow neutrons in a magnetic bottle. Empty it and count the survivors. Do it again, giving them longer to die. Or run a beam of neutrons through a trap, catch the protons left by the decays and measure how much traffic there was on the road.
 
-At a meeting at the Paul Scherrer Institute in 2025 the averages reported for the two procedures, in seconds, were
+Table 3 gives the averages reported at a meeting at the Paul Scherrer Institute in 2025.
 
 | | Mean life | Quoted uncertainty |
 | --- | ---: | ---: |
 | Count survivors | 877.8 | 0.3 |
 | Count protons | 888.1 | 2.0 |
+
+**Table 3.** Mean life of the free neutron in seconds ([Lauss and Ries](https://cerncourier.com/the-beam-bottle-debate-at-psi/)).
 
 How many protons would we have to lose?
 
@@ -270,12 +276,14 @@ I tried to translate an instruction to add zero in C into an instruction to add 
 
 The first zero was real. The second was complex.
 
-Write a complex number as a pair, real part first. Use signed zeros, round to nearest and start with $(-1,-0)$. Here is the entire calculation, including the next instruction.[^zeros]
+Write a complex number as a pair, real part first. Use signed zeros, round to nearest and start with $(-1,-0)$. Table 4 gives the entire calculation, including the next instruction.[^zeros]
 
 | Add | Sum | Principal square root of the sum |
 | --- | --- | --- |
 | $+0$ | $(-1,-0)$ | $-i$ |
 | $(+0,+0)$ | $(-1,+0)$ | $+i$ |
+
+**Table 4.** Principal square roots after adding zero to $(-1,-0)$.
 
 The two sums compare equal. Every arithmetic operation in the table is exact.
 
@@ -469,7 +477,7 @@ With exact comparisons, if $D=D(P)$ the series ends with $P$. Otherwise (4) give
 
 For the first approximation $P=cq/2$ and $D(P)=a/2$. As $\epsilon_2=-\sigma_1\sigma_2$, we have, on taking $a=1/32$, a particularly simple result. The first two coefficients of (1) have like signs if either circle turns through *farther* than $1/64$, and unlike signs if it turns through *less*. In case of equality there is no second term.
 
-Here is a numerical example. We have taken the four signs of (1) to be $+,+,-,+$, and stopped at 8. The distance travelled is $.015629132819847416\ldots$. The errors of the successive calculations of it are as follows.[^figures]
+Here is a numerical example. We have taken the four signs of (1) to be $+,+,-,+$, and stopped at 8. The distance travelled is $.015629132819847416\ldots$. The errors of the successive calculations are set out in Table 5.[^figures]
 
 | Last frequency retained in $P$ | $D-D(P)$ |
 | ---: | ---: |
@@ -477,6 +485,8 @@ Here is a numerical example. We have taken the four signs of (1) to be $+,+,-,+$
 | 2 | $+2.757616\times 10^{-20}$ |
 | 4 | $+2.899266\times 10^{-76}$ |
 | 8 | $0$ |
+
+**Table 5.** Error in the distance on stopping at each frequency.
 
 It is the same journey in all four lines. A second journey, undertaken when the first calculation had been completed, might be a very poor substitute for it.
 
@@ -906,12 +916,14 @@ We have changed all the signs a good many times in the course of the argument. T
 
 We can do without a first circle if we can keep two circles together.
 
-Put beside (1) a second motion with all the signs reversed. For the moment we are given that the reversal was made at the same abscissae. Enter the displacements from speed $a$ to speed $a/2$ in two columns, one for each abscissa. We may put the advance of the first motion on the left.
+Put beside (1) a second motion with all the signs reversed. For the moment we are given that the reversal was made at the same abscissae. Enter the displacements from speed $a$ to speed $a/2$ in two columns, one for each abscissa. In Table 6 we have put the advance of the first motion on the left.
 
 | Motion | At one abscissa | At the other |
 | --- | ---: | ---: |
 | First | $+d$ | $-d$ |
 | Second | $-d$ | $+d$ |
+
+**Table 6.** Displacements before and after reversal of all the signs.
 
 Add by columns. We have two zeros. Add diagonally. We have $2d$ and $-2d$. Either sum will tell us which addition was made, provided we examine it before adding it to the other.
 
@@ -978,12 +990,14 @@ With five terms take $(+,-,+,-,-)$ and $(-,+,-,+,+)$.
 
 Now we have three minus signs and two respectively. The copies say minus in the first case and plus in the second. Both inscriptions are right. We cannot name the circle.
 
-Indeed, on changing every sign, the answer written changes sign. The product changes sign precisely when the number of terms is odd. With an even number the product can be read from the relative signs alone. With an odd number we can check the writing. If one inscription is wrong so is the other.
+Indeed, on changing every sign, the answer written changes sign. The product changes sign precisely when the number of terms is odd. With an even number the product can be read from the relative signs alone. With an odd number we can check the writing. If one inscription is wrong so is the other. Table 7 collects the two cases.
 
 | Terms | Know product | Can test copies | Ways round if right |
 | --- | --- | --- | --- |
 | Even | Yes | No | One |
 | Odd | No | Yes | Two |
+
+**Table 7.** What the relative signs tell us about the two copies.
 
 In one case we know the answer and cannot say whether it has been given us. In the other we can say whether it has been given us and do not know what it is.
 
@@ -995,7 +1009,7 @@ Write 1 for a plus and 0 for a minus. The last two inscriptions of §11 are $101
 
 Use the control rule of Sutherland’s *Micropipelines*.[^sutherland] If the two neighbours of a switch disagree, give it the value of its predecessor. Otherwise leave it alone. Count one actual alteration at a time. Where several are possible take any one and reckon afresh.
 
-Call the places following the three switches A, C, B respectively. Put Alice between neighbours $01$, Dido between $10$, and leave the place between like neighbours vacant.
+Call the places following the three switches A, C, B respectively. Put Alice between neighbours $01$, Dido between $10$, and leave the place between like neighbours vacant. Begin with $101$ as in Table 8.
 
 | Switches | Alice | Dido | Vacancy |
 |:---:|:---:|:---:|:---:|
@@ -1006,6 +1020,8 @@ Call the places following the three switches A, C, B respectively. Put Alice bet
 | 011 | A | B | C |
 | 001 | C | B | A |
 | 101 | C | A | B |
+
+**Table 8.** Six moves of the switches and the places of the two guests.
 
 Each line obliges us to make the next. Alice and Dido go once round. The vacancy goes twice round the other way. At its first return the guests have exchanged places.
 
@@ -1043,12 +1059,14 @@ The solution is $x=y=.2500$. We are going to improve on a first guess. Our clerk
 
 Let $y=.2490$. We might have put down $.2510$ for $x$ or we might have put down $.2490$. In either case the new $x$ is $.24904000$ and the new $y$ is $.24907840$. If we do the arithmetic exactly the two accounts agree from the first entry onwards.
 
-Kahan proposes that we keep four decimals in the *alteration* of an entry, dropping the remaining figures towards zero. Here is the clerk’s first addition.
+Kahan proposes that we keep four decimals in the *alteration* of an entry, dropping the remaining figures towards zero. Table 9 gives the clerk’s first addition.
 
 | Old $x$ | Alteration proposed | Alteration made | New $x$ |
 | ---: | ---: | ---: | ---: |
 | $.2510$ | $-.00196000$ | $-.0019$ | $.2491$ |
 | $.2490$ | $+.00004000$ | $0$ | $.2490$ |
+
+**Table 9.** Two alterations cut short at the fourth decimal place.
 
 The alterations proposed for $y$ are now $+.00013600$ and $+.00004000$ respectively. The second clerk adds $.0001$ or nothing. We have $.2491$ in both places or $.2490$ in both. In the first account each proposed alteration is now $.00003600$, in the second $.00004000$. We may leave the clerks at work for ever. They will never alter another figure.
 
@@ -1079,7 +1097,7 @@ Take any number $n\ge 3$ of switches. Write 1 for an occupied place and 0 for a 
 
 A switch changes just when its predecessor differs from it and its successor agrees with it. Thus the whole business of a move, in the second notation, is to replace $10$ by $01$. Any such pair will do.
 
-Open the line of places at one switch and forbid a move across the opening. Count an inversion for each 1 followed, anywhere to its right, by a 0. Each move removes one inversion. In the following film the last column counts changes of digit between neighbours, omitting the two ends as a pair.
+Open the line of places at one switch and forbid a move across the opening. Count an inversion for each 1 followed, anywhere to its right, by a 0. Each move removes one inversion. Take the film in Table 10. The last column counts changes of digit between neighbours, omitting the two ends as a pair.
 
 | Places | Inversions | Changes |
 |:---:|---:|---:|
@@ -1089,13 +1107,15 @@ Open the line of places at one switch and forbid a move across the opening. Coun
 | 0101 | 1 | 3 |
 | 0011 | 0 | 1 |
 
+**Table 10.** Four places on an open line. Each move exchanges $10$ for $01$.
+
 We have finished sorting. Run the film backwards and read each line from the other end. We have the very same five photographs.[^film]
 
 ### Close the line
 
 At once we may go from $0011$ to $1010$. We have got back to the second photograph.
 
-Put a clerk at each switch. Each begins with the place just following that switch, and counts inversions as before. Nobody forbids a move.
+Put a clerk at each switch. Each begins with the place just following that switch, and counts inversions as before. Nobody forbids a move. Compare their four accounts in Table 11.
 
 | Places | I | II | III | IV |
 |:---:|---:|---:|---:|---:|
@@ -1105,6 +1125,8 @@ Put a clerk at each switch. Each begins with the place just following that switc
 | 0101 | 1 | 3 | 1 | 3 |
 | 0011 | 0 | 2 | 4 | 2 |
 | 1010 | 3 | 1 | 3 | 1 |
+
+**Table 11.** Inversions counted from each of the four switches.
 
 For $n-1$ clerks the alteration is an ordinary exchange. For the remaining clerk $0w1$ becomes $1w0$. We gain one inversion for the two ends and one for every letter of $w$, whatever it is.
 
@@ -1130,7 +1152,7 @@ $$
 
 An ordinary exchange reduces both by one. At the exceptional exchange the second sum increases by $n-1+n$ or by $n-1-n$. Either will do.
 
-Here is the second reckoning for the film. We have taken $0100$ for the original switches.
+In Table 12 we have made the second reckoning for the film, taking $0100$ for the original switches.
 
 | Places | I | II | III | IV |
 |:---:|---:|---:|---:|---:|
@@ -1140,6 +1162,8 @@ Here is the second reckoning for the film. We have taken $0100$ for the original
 | 0101 | 1 | 3 | 5 | 7 |
 | 0011 | 0 | 2 | 4 | 6 |
 | 1010 | 7 | 1 | 3 | 5 |
+
+**Table 12.** The four readings of the eight-place clock.
 
 Move the beginning one place on. Moving an initial 0 to the end adds $k$ inversions. Moving a 1 loses $n-k$, and just in this case the new initial switch is the complement of the old. The second clock gains $k$ places in either case. The clerks need never set their clocks together. We have allowed each to see the row.
 
@@ -1168,12 +1192,14 @@ Let both rings go as long as we please. Stop each at a return of its own vacancy
 
 **Theorem 6.** *The separate accounts, even if continued indefinitely on the separate rings, do not determine whether a single move is possible on the joined ring. One comparison suffices. In the case in which one move is possible there is always another.*
 
-Suppose the vacancy has returned $j$ times. The first switch is as we set it for $j$ even, reversed for $j$ odd. At a cut we have either $101$ or $010$. The exposed ends of the same piece are alike. Compare one end of one piece with one of the other. Write $b=0$ for agreement and $b=1$ for disagreement. Both new places will read $b$.
+Suppose the vacancy has returned $j$ times. The first switch is as we set it for $j$ even, reversed for $j$ odd. At a cut we have either $101$ or $010$. The exposed ends of the same piece are alike. Compare one end of one piece with one of the other. Write $b=0$ for agreement and $b=1$ for disagreement. Both new places will read $b$. Take the two joins in Table 13.
 
 | Pieces | Switches together | Occupations |
 |:---:|:---:|:---:|
 | 101 and 101 | 101101 | 110110 |
 | 101 and 010 | 101010 | 111111 |
+
+**Table 13.** Occupations after joining two rings at their vacancies.
 
 Complementing both pieces supplies the other two cases. Complementing either piece alone before the separate runs leaves the whole of both vacancy records unaltered. Indeed the rule for changing a switch commutes with complementation. At the join this alteration reverses $b$.
 
@@ -1249,12 +1275,14 @@ Leave out two widths after the first five and two after every subsequent four. A
 
 Dido gets one receipt for each group of five or four supplied widths, before she fills the two gaps following it. Send a letter straight through the group and straight home, taking all choices of road independently. A group containing $h$ doubles gives $4^h$ letters back. Give her the remainder on division by five. She gets 1 for even $h$ and 4 for odd. In the former case keep the old answer, in the latter reverse it. Begin with zero. Two copies add nothing to the parity. Thus every pair can be laid in just one way.
 
-Here are the actual streets, written as zeros and ones. The column on the right repeats. Parentheses enclose the places left out for Dido.
+Read Table 14 as two streets, one to a line. The column on the right repeats. Parentheses enclose the places left out for Dido.
 
 | | Beginning | Each succeeding group |
 |---|:---:|:---:|
 | First | $10110(11)$ | $0110(11)$ |
 | Second | $11111(11)$ | $1111(11)$ |
+
+**Table 14.** The widths of the roads, with Dido’s entries in parentheses.
 
 Every width she supplies is the width we took out. Give us every receipt she will ever get. They are $4,1,1,1,\ldots$ in either case. Give us also every answer she will ever write. They are all affirmative.
 

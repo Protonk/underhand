@@ -199,18 +199,12 @@ def prepare_paper(source, first_page=1):
                 w["t"] == "Str" and "@" in w["c"] for w in blocks[0]["c"]):
             doc["meta"]["author"] = {"t": "MetaInlines", "c": blocks.pop(0)["c"]}
 
-    # Let the closing paragraph finish. Set the final note like a footnote,
-    # retaining its Markdown heading and inline emphasis in the source.
-    if (len(blocks) >= 2 and blocks[-2]["t"] == "Header"
-            and blocks[-2]["c"][1][0] == "acknowledgements" and blocks[-1]["t"] == "Para"):
-        label, note = blocks[-2:]
-        blocks[-2:] = [{"t": "Para", "c": [
-            {"t": "RawInline", "c": ["latex", r"\begingroup\footnotesize "]},
-            {"t": "Emph", "c": label["c"][2] + [{"t": "Str", "c": "."}]},
-            {"t": "RawInline", "c": ["latex", r"\enspace "]},
-            *note["c"],
-            {"t": "RawInline", "c": ["latex", r"\par\endgroup"]},
-        ]}]
+    # Set the closing funding statement in the same type as the footnotes.
+    if (blocks and blocks[-1]["t"] == "Para"
+            and text.rstrip().rsplit("\n\n", 1)[-1].startswith("*Funding statement:* ")):
+        note = blocks[-1]["c"]
+        note.insert(0, {"t": "RawInline", "c": ["latex", r"\begingroup\footnotesize "]})
+        note.append({"t": "RawInline", "c": ["latex", r"\par\endgroup"]})
 
     figures = {}
     for node in pandoc_nodes(blocks):

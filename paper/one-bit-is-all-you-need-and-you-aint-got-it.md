@@ -1292,6 +1292,4 @@ We can reverse the verdict about the gap without altering any of them. Before jo
 
 We had supposed ourselves a bit short of knowing which way the machine went. We were a bit short of knowing whether, on putting the two machines together, there would be another move.
 
-## Acknowledgements
-
-Thank you to Steve Rayan for detailed comments on an earlier draft. This paper was composed *with* ChatGPT by talking to it. Fable was asked to help, but the universe had other plans. All errors are my own.
+*Funding statement:* the author received no funding to perform this work.

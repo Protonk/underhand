@@ -31,6 +31,8 @@ import Lean.Util.CollectAxioms
 #check Underhand.Circuit.two_need_comparison
 #check Underhand.Circuit.three_need_no_comparison
 #check Underhand.LastPlace.proposal_alone
+#check Underhand.Lengths.report_fits
+#check Underhand.Lengths.Grid.least_matched
 #check Underhand.Semicircles.folded
 #check Underhand.Semicircles.identify
 #check Underhand.Circuit.Move.account
@@ -80,6 +82,10 @@ run_cmd
     ``Underhand.Lengths.separates, ``Underhand.Semicircles.folded,
     ``Underhand.Semicircles.Fits.exact, ``Underhand.Semicircles.Fits.above,
     ``Underhand.Semicircles.Fits.below, ``Underhand.Semicircles.identify,
+    ``Underhand.Lengths.report_fits, ``Underhand.Lengths.Grid.lower,
+    ``Underhand.Lengths.Grid.least, ``Underhand.Lengths.Grid.attain,
+    ``Underhand.Lengths.Grid.same_residue, ``Underhand.Lengths.Grid.least_matched,
+    ``Underhand.Lengths.Grid.attain_matched,
     ``Underhand.Circuit.same_differences, ``Underhand.Circuit.change,
     ``Underhand.Circuit.Move.preserved, ``Underhand.Circuit.Move.account,
     ``Underhand.Circuit.Move.short_tick, ``Underhand.Circuit.Move.long_tick,

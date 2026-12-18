@@ -33,3 +33,23 @@ lake -d finite env lean forays/Office.lean
 ```
 
 One office, one opening letter. At two moves four copies are home. At four moves twenty are home. Change twenty to twenty-one. Could any street have issued the new account?
+
+## Two readers at the bench
+
+Two readers started from the paper and a clean copy of this repository. Each left a small experiment.
+
+### [The third move](ThirdMove.lean)
+
+```sh
+lake -d finite env lean forays/ThirdMove.lean
+```
+
+Let the first clerk see every separate film, the settings of his switch and its neighbours, and the number of choices for the first move. Can the first three changes all pass him by? Leave the first and last pieces alone. Turn over the middle one.
+
+### [Half a cell](HalfCell.lean)
+
+```sh
+lake -d finite env lean forays/HalfCell.lean
+```
+
+The best starting positions in §8 can lie between cells. Try rounding the two distances from zero in opposite directions. What would it cost to make the first two photographs, one from each experiment, agree exactly? [The calculation for every even grid](../CLAIMS.md#half-a-cell).

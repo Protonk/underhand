@@ -34,7 +34,7 @@ open Underhand.Circuit
 #check three_need_no_comparison
 ```
 
-The first calculation joins the switches. The second joins the reports. In [the proofs](../Underhand/Finite/Join.lean) the person answering gets just the reports. For two pieces we give that person the complete repeating films. For three pieces we can throw the reports away. Try four.
+The first calculation joins the switches. The second joins the reports. In [the proofs](../Underhand/Finite/Join.lean) the person answering gets just the reports. For two pieces we give that person the complete repeating films. For three pieces we can throw the reports away. Try four. Or let [the first clerk see his neighbours](../forays/ThirdMove.lean).
 
 ## Find a calculation
 
@@ -46,6 +46,7 @@ Each name in the middle column can follow `import`. The [finite sources](../Unde
 | [The first neglected term](one-bit-is-all-you-need-and-you-aint-got-it.md#3-the-first-neglected-term) through [What date have we found?](one-bit-is-all-you-need-and-you-aint-got-it.md#5-what-date-have-we-found) | [`Underhand.Finite.Shear`](../Underhand/Finite/Shear.lean) | [Keep the dates or keep the speeds](../forays/Appointments.lean). The roots and integrals are rationally enclosed for finite polynomials. The estimate for an infinite tail is on paper. |
 | [The adjustment of the zero](one-bit-is-all-you-need-and-you-aint-got-it.md#6-the-adjustment-of-the-zero) · [Two black semicircles](one-bit-is-all-you-need-and-you-aint-got-it.md#7-two-black-semicircles) | [`Underhand.Finite.Lengths`](../Underhand/Finite/Lengths.lean) | [Change two numbers](../forays/Lengths.lean). `report` sees the initial phase. `margin` sees only the lengths and a proposed journey. |
 | [The price of the third reading](one-bit-is-all-you-need-and-you-aint-got-it.md#8-the-price-of-the-third-reading) | [`Underhand.Lengths`](../Underhand/Lengths.lean) | Over the reals, `Semicircles.folded` gives (8) on a single fold. `Semicircles.identify` takes the common ordering of the two arcs as a hypothesis. |
+| §8 on a grid | [`Underhand.Finite.Grid`](../Underhand/Finite/Grid.lean) | `Lengths.report_fits` proves (8) from `report`. Try [half a cell](../forays/HalfCell.lean) and compare the best discrepancies with and without equal first readings. |
 | [The remaining sign](one-bit-is-all-you-need-and-you-aint-got-it.md#9-the-remaining-sign) through [Where shall we put the answer?](one-bit-is-all-you-need-and-you-aint-got-it.md#11-where-shall-we-put-the-answer) | [`Underhand.Finite.Observation`](../Underhand/Finite/Observation.lean) | Also import `Underhand.Finite.Shear`. Try `compatible` with `Shear.terms` as the record. Restrict the list to [correct inscriptions](../clients/shear/check.py) and try again. |
 | [The vacant place](one-bit-is-all-you-need-and-you-aint-got-it.md#12-the-vacant-place) · [The two cuts](one-bit-is-all-you-need-and-you-aint-got-it.md#15-the-two-cuts) | [`Underhand.Finite.Join`](../Underhand/Finite/Join.lean) | `moves`, `cut`, `join`, `tape`. [What can the clerk answer?](../forays/Cuts.lean) |
 | [The last place](one-bit-is-all-you-need-and-you-aint-got-it.md#12a-the-last-place) | [`Underhand.Finite.LastPlace`](../Underhand/Finite/LastPlace.lean) | Try `sweep false 2500 (2510,2490)` and change the first entry to 2490. [Let both clerks read first](../clients/precision/last-place.md). |

@@ -14,7 +14,7 @@ for file in forays/*.lean; do
     lake -d finite env lean "$file"
 done
 lake build
-for name in Circuit Join LastPlace Lengths Observation Office Shear; do
+for name in Circuit Grid Join LastPlace Lengths Observation Office Shear; do
     lake env leanchecker -v "Underhand.Finite.$name"
 done
 lake env leanchecker -v Underhand.Lengths

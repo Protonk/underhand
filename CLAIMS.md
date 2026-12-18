@@ -258,6 +258,17 @@ In §11 the last one or two signs of a finite shear must report the product of *
 
 For [64 cells](forays/Lengths.lean), the journey (8, 4) shares no triple with (4, 2) over all $64^2$ pairs of starting phases. It shares two with (7, 5), including (30, 2, 18) at phase 49 on both. The lengths obey (8) in this example. The two journeys are ordered oppositely on the two legs. These are freely chosen cell counts.
 
+### Half a cell
+
+[The first grid experiment](forays/HalfCell.lean) compares (8, 4) with (6, 3) on 64 cells. At phases −2 and 3 the records are (4, 28, 44) and (6, 30, 42). Over the 4,096 pairs of phases the least maximum discrepancy is 2. Insist on equal first readings and it is 4.
+
+More generally let the journeys be $(d+h,e+k)$ and $(d,e)$ in whole cells on a circle of $2s$ cells, with $0<k\le h$ and $2(d+h+e+k)\le s$. [The fold calculation](Underhand/Finite/Lengths.lean) proves (8) from the cell readings at any integer phase. [The grid calculation](Underhand/Finite/Grid.lean) gives the two minima.
+
+* With both phases free the answer is $2k$, as in §8. Round the two magnitudes $h+k/2$ in opposite directions, starting the longer journey on the negative side.
+* With equal first readings the answer is $4\lceil k/2\rceil$. Each relative displacement is even. On an even circle every length in a single record therefore has the same residue modulo four. Equal first readings force all three discrepancies to be multiples of four. Round both magnitudes down to attain the resulting lower bound.
+
+The first construction and the question about the second came from a reader of §8. The assumption about integer phases matters even when every reading is exact.
+
 ## The last place
 
 In [One Bit, §12a](paper/one-bit-is-all-you-need-and-you-aint-got-it.md#12a-the-last-place) the exact first Gauss–Seidel replacement agrees for two starts. At four decimal places Kahan’s Prescription 4.3 gives different permanent pairs. Given the exact proposal between grid points, one bit specifying the side of the old entry is necessary in general and sufficient for that write.
@@ -279,6 +290,8 @@ In [§§16–17](paper/one-bit-is-all-you-need-and-you-aint-got-it.md#16-the-roa
 Replay with `python3 -m clients.shear.circuit`. The [exact checks](clients/shear/circuit.py) enumerate all 4,088 settings of 3 through 11 switches, 10,238 single moves and 104,442 choices of cut on those moves. They exhaust the moves that keep each door still, checking the maximum delay independently of the inversion formula. They include the reflected clerk, the five-frame film, all four joins, the cyclic eigenvector equations in exact arithmetic, both periodic continuations in the existing street experiment, and the two counts of letters.
 
 [The finite package](Underhand/Finite/Join.lean) checks the forced six frames, including the return, and proves equality of the occupation films under reversal of every setting. `two_need_comparison` rules out a function of the two repeating films. `three_need_no_comparison` checks the constant affirmative answer for the eight triples of pieces cut at B and joined simultaneously. Each piece has two occupied internal places. Some neighbouring ends on a circle of three must agree, giving a vacancy. The affirmative answer need inspect none of them. If instead we first join 101 to 010, every place is occupied and we cannot cut that pair at a vacancy.
+
+[Another reader](forays/ThirdMove.lean) let the first clerk see his own setting and both neighbours as well as all three separate films and the number of legal first moves. Fix the outer pieces at 101 and 010. With middle piece 101 the first clerk can wait at most two moves. With middle piece 010 he can wait five. In either case just one switch can move at the outset. No function of the clerk’s record answers whether the first three moves can all pass him by.
 
 [The Lean controls](clients/OneBit.lean) compare the list of possible changes with both clock readings on every setting of 3 through 9 switches. For the [office](Underhand/Finite/Office.lean) they recover the widths of all 511 streets of length 0 through 8 from counts at the office at 0, 2, …, twice the length. Section 17 gives the inductive recovery for any length. These counts include every itinerary with its multiplicity. Dido receives a residue on selected groups instead.
 

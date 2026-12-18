@@ -1,0 +1,8 @@
+name = "underhand_finite"
+version = "0.1.0"
+defaultTargets = ["Underhand.Finite"]
+leanOptions = { warningAsError = true }
+
+[[lean_lib]]
+name = "Underhand.Finite"
+srcDir = ".."

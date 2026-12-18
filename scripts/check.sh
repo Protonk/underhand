@@ -8,7 +8,16 @@ if [ -f sources/yang-mills.pdf ]; then
         shasum -a 256 -c sources/SHA256SUMS
     fi
 fi
+lake -d finite build
+lake -d finite env lean clients/OneBit.lean
+for file in forays/*.lean; do
+    lake -d finite env lean "$file"
+done
 lake build
+for name in Circuit Join LastPlace Lengths Observation Office Shear; do
+    lake env leanchecker -v "Underhand.Finite.$name"
+done
+lake env leanchecker -v Underhand.Lengths
 lake env leanchecker -v Underhand.Delay
 lake env leanchecker -v Underhand.Cutoffs
 lake env leanchecker -v Underhand.Span

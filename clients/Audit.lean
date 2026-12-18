@@ -1,3 +1,5 @@
+import Underhand.Finite
+import Underhand.Lengths
 import Underhand.Circuit
 import TwoReadings
 import Deadlines
@@ -26,6 +28,11 @@ import Lean.Util.CollectAxioms
 #check Underhand.Word.excess_reading
 #check Underhand.two_lifts
 #check Underhand.triangle_lift
+#check Underhand.Circuit.two_need_comparison
+#check Underhand.Circuit.three_need_no_comparison
+#check Underhand.LastPlace.proposal_alone
+#check Underhand.Semicircles.folded
+#check Underhand.Semicircles.identify
 #check Underhand.Circuit.Move.account
 #check Underhand.Circuit.Move.long_tick
 #check Underhand.Circuit.shift
@@ -63,6 +70,16 @@ run_cmd
     ``Underhand.Word.window_margin, ``Underhand.Word.curve_of_scale,
     ``Underhand.Word.curvature_reading, ``Underhand.Word.curve_of_reading,
     ``Underhand.Word.excess_reading, ``Underhand.two_lifts, ``Underhand.triangle_lift,
+    ``Underhand.Observation.conflict, ``Underhand.Observation.mem_compatible,
+    ``Underhand.Circuit.moving_iff, ``Underhand.Circuit.places_atB,
+    ``Underhand.Circuit.cut_atB, ``Underhand.Circuit.forced,
+    ``Underhand.Circuit.same_tape, ``Underhand.Circuit.join_atB,
+    ``Underhand.Circuit.two_places, ``Underhand.Circuit.two_move,
+    ``Underhand.Circuit.two_need_comparison, ``Underhand.Circuit.three_need_no_comparison,
+    ``Underhand.LastPlace.proposal_alone, ``Underhand.Lengths.correct,
+    ``Underhand.Lengths.separates, ``Underhand.Semicircles.folded,
+    ``Underhand.Semicircles.Fits.exact, ``Underhand.Semicircles.Fits.above,
+    ``Underhand.Semicircles.Fits.below, ``Underhand.Semicircles.identify,
     ``Underhand.Circuit.same_differences, ``Underhand.Circuit.change,
     ``Underhand.Circuit.Move.preserved, ``Underhand.Circuit.Move.account,
     ``Underhand.Circuit.Move.short_tick, ``Underhand.Circuit.Move.long_tick,

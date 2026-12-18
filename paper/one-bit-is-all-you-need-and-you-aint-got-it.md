@@ -1,6 +1,6 @@
 # One Bit Is All You Need, And You Ain't Got It
 
-**Abstract.** Colour half of each of two circles black, beginning where you please on either. In a certain motion of the circles three measurements of the extent to which the colours disagree determine the signs of a Fourier series to within a simultaneous change of sign. With two measurements even the sign of the second coefficient relative to the first may be in doubt. We find the cost of dispensing with a common zero. We use the signs to set a circular machine. Two such machines, whose separate motions we can follow indefinitely, are then joined. Will there be another move?
+**Abstract.** Colour half of each of two circles black, beginning where you please on either. In a certain motion of the circles three measurements of the extent to which the colours disagree determine the signs of a Fourier series to within a simultaneous change of sign. With two measurements even the sign of the second coefficient relative to the first may be in doubt. We find the cost of dispensing with a common zero. We use the signs to set a circular machine. Two such machines, whose separate motions we can follow indefinitely, are then joined. Will there be another move? [Lean companion](https://github.com/Protonk/underhand/blob/main/paper/README.md)
 
 ## Apologia
 
@@ -1219,7 +1219,7 @@ $$
 
 Sum and use symmetry and the same bound once more. Thus $\lVert B\rVert\le\lambda$. On the street truncate $v$ after $m$ periods. The error in the eigenvector equation has bounded norm, being confined to the ends, while the norm of the truncated vector tends to infinity. Hence on either road $\lVert B\rVert=\lambda$. By symmetry the norm of $B^2$ is the square of this number. Division by 16 proves the theorem.
 
-[^road]: The convention of [*The Road That Reports*](https://github.com/Protonk/underhand/blob/ea88601050862f68efe8dd3471f743a9293a657c/clients/street/the-road-that-reports.md#3-the-length-of-an-uninterrupted-run), §§2–4. The gap is a bound for this particular walk. No fixed vector has been removed.
+[^road]: The convention of [*The Road That Reports*](https://github.com/Protonk/underhand/blob/ea88601050862f68efe8dd3471f743a9293a657c/clients/street/the-road-that-reports.md#3-the-length-of-an-uninterrupted-run), §§1–4. We fix the roads. The same bound must serve for every square-summable assignment of numbers to the houses. No fixed vector has been removed.
 
 <!-- page break -->
 
@@ -1238,6 +1238,8 @@ w_1^4+w_1^2w_2^2.
 $$
 
 We get twenty letters on the first street and thirty-two on the second.
+
+In fact one letter at one office will give us the whole street. Number the houses from 0. Knowing the first $n-1$ widths, reckon the number home in $2n$ moves if the street ends at house $n-1$. Subtract it from the actual number. The remainder went straight to house $n$ and straight home. It is $(w_1\cdots w_n)^2$. This gives $w_n$.
 
 Let Dido keep a different account. As in §11 we are to find the parity of a number and to include the two copies of the answer in the count. Here a double road counts one and a single road zero.
 

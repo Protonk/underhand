@@ -250,11 +250,21 @@ Section 10 pairs two copies of the same relative series over the same speed inte
 
 In §11 the last one or two signs of a finite shear must report the product of *all* its signs. With two equal copies, every preceding string admits a unique completion. With the three readings fixed, an even total length fixes the product and a promise of correct writing selects an orientation. At odd length we can instead check the writing, and a correct pair still admits both orientations. These are conditions on admissible motions. No writing mechanism is inferred from the shear. The replay enumerates 8,176 strings with one through nine prior signs and one through four identical copies.
 
+### Calculating with a finite series
+
+[Underhand.Finite.Shear](Underhand/Finite/Shear.lean) takes one sign per successive power of two. It encloses both speed appointments by bisection on $[0,1/4]$ using (3) and compares positive quantities by squaring. For the integral it reverses the endpoint bounds on each negative term, then encloses $c$ separately. [The controls](clients/OneBit.lean) reproduce the first 18 decimal places of the four-term arc after 72 bisections and bracket the one-term answer at depths 0 through 15. The infinite-tail estimate, the justification of bisection and the change of graduation are paper arguments.
+
+[Underhand.Lengths](Underhand/Lengths.lean) proves (8) for real observations of the form $b\pm2|x|$ at $x,x+2d,x+2d+2e$ with nonnegative arcs. Either sign and any common offset are allowed. The paper puts the measured interval on one such fold by $2(d+e)<\pi$. The Lean comparison takes the strict common ordering of different proposals as a hypothesis. The analytic reason why the shear supplies it is in §§3 and 7.
+
+For [64 cells](forays/Lengths.lean), the journey (8, 4) shares no triple with (4, 2) over all $64^2$ pairs of starting phases. It shares two with (7, 5), including (30, 2, 18) at phase 49 on both. The lengths obey (8) in this example. The two journeys are ordered oppositely on the two legs. These are freely chosen cell counts.
+
 ## The last place
 
 In [One Bit, §12a](paper/one-bit-is-all-you-need-and-you-aint-got-it.md#12a-the-last-place) the exact first Gauss–Seidel replacement agrees for two starts. At four decimal places Kahan’s Prescription 4.3 gives different permanent pairs. Given the exact proposal between grid points, one bit specifying the side of the old entry is necessary in general and sufficient for that write.
 
 The [calculation](clients/precision/last-place.md) treats Kahan’s two equations on an unbounded decimal grid, with exact proposals and one update of both entries per sweep. In units of the last place about the solution, nearest rounding admits 25 fixed pairs under either schedule and 300 proper two-cycles under Jacobi alone. Truncating the changes admits 49 fixed pairs and no other cycles under either schedule. The [rational replay](clients/precision/last_place.py) checks the examples at four through thirteen places and the classification for all 10,201 starts in the square of radius 50. The proof for all integer pairs is on paper.
+
+[Underhand.Finite.LastPlace](Underhand/Finite/LastPlace.lean) proves by two old entries that the exact proposal alone cannot determine the write. [Finite checks](clients/OneBit.lean) compare the one-bit rule at the same proposal for all 21 old entries from 2490 to 2510 and run the ten simultaneous sweeps.
 
 ## The dissenting clerk and the two cuts
 
@@ -267,6 +277,10 @@ When two vacancies have separately returned, crosswise joining replaces them wit
 In [§§16–17](paper/one-bit-is-all-you-need-and-you-aint-got-it.md#16-the-roads-at-the-join) we take the occupations **at the join** for the road widths, adding one to each bit. The operator is fixed thereafter. On the six-cycle and on the periodic half-line the two possible gaps in the convention below are $(15-\sqrt{33})/32$ and zero. Periodic positive vectors give the upper norm bounds and their long truncations on the street give the reverse bounds. Dido’s cumulative parity answers and every receipt agree on both streets. The origin return counts at four moves separate them. These are proofs on paper for the stated constructions.
 
 Replay with `python3 -m clients.shear.circuit`. The [exact checks](clients/shear/circuit.py) enumerate all 4,088 settings of 3 through 11 switches, 10,238 single moves and 104,442 choices of cut on those moves. They exhaust the moves that keep each door still, checking the maximum delay independently of the inversion formula. They include the reflected clerk, the five-frame film, all four joins, the cyclic eigenvector equations in exact arithmetic, both periodic continuations in the existing street experiment, and the two counts of letters.
+
+[The finite package](Underhand/Finite/Join.lean) checks the forced six frames, including the return, and proves equality of the occupation films under reversal of every setting. `two_need_comparison` rules out a function of the two repeating films. `three_need_no_comparison` checks the constant affirmative answer for the eight triples of pieces cut at B and joined simultaneously. Each piece has two occupied internal places. Some neighbouring ends on a circle of three must agree, giving a vacancy. The affirmative answer need inspect none of them. If instead we first join 101 to 010, every place is occupied and we cannot cut that pair at a vacancy.
+
+[The Lean controls](clients/OneBit.lean) compare the list of possible changes with both clock readings on every setting of 3 through 9 switches. For the [office](Underhand/Finite/Office.lean) they recover the widths of all 511 streets of length 0 through 8 from counts at the office at 0, 2, …, twice the length. Section 17 gives the inductive recovery for any length. These counts include every itinerary with its multiplicity. Dido receives a residue on selected groups instead.
 
 ## The road that reports — paper proofs
 

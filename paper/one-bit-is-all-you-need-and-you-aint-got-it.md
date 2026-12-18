@@ -174,7 +174,7 @@ Hubble photographed four images of Supernova Refsdal in 2014. The intervening cl
 
 Mathilde Jauzac and her colleagues got 449 days for the delay from the first image in their list to the new one. On doing the calculation over they got 361.[^refsdal] Tracing the several roads backwards through their model they’d got slightly different places for the star. For the second calculation they took the centre of the four places and made the light leave from there on every journey.
 
-Everybody knew the star had exploded once. Where in the goddamn calculation had we said so?
+Everybody knew the star had exploded once. Where ***precisely*** in the calculation had we said so?
 
 The measured delay was 376 days. The improved calculation used no new observations. In the table of predictions it carries an asterisk. By the time it was done the reappearance had been reported.
 

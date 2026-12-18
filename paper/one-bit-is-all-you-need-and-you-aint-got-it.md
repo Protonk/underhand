@@ -2,7 +2,7 @@
 
 Adam (adam@adampunk.com)
 
-**Abstract.** Colour half of each of two circles black, beginning where you please on either. In a certain motion of the circles three measurements of the extent to which the colours disagree determine the signs of a Fourier series to within a simultaneous change of sign. With two measurements even the sign of the second coefficient relative to the first may be in doubt. We find the cost of dispensing with a common zero. We use the signs to set a circular machine. Two such machines, whose separate motions we can follow indefinitely, are then joined. Will there be another move? [Lean companion](https://github.com/Protonk/underhand/blob/main/paper/README.md)
+**Abstract.** Colour half of each of two circles black, beginning where you please on either. In a certain motion of the circles three measurements of the extent to which the colours disagree determine the signs of a Fourier series to within a simultaneous change of sign. With two measurements even the sign of the second coefficient relative to the first may be in doubt. We find the cost of dispensing with a common zero. We use the signs to set a circular machine. Two such machines, whose separate motions we can follow indefinitely, are then joined. Will there be another move?
 
 ## Apologia
 
@@ -301,7 +301,7 @@ Neither addition requires any rounding.
 
 [^samples]: Ozturk and colleagues, [p. 4](https://arxiv.org/pdf/1907.06920#page=4), the RSA 5103A record used for the plots.
 
-[^zeros]: [C working draft N3220, G.5.3](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3220.pdf#page=557) and G.6.1 ¶3, [IEEE 754-2019](https://doi.org/10.1109/IEEESTD.2019.8766229), §6.3. Use Annex G arithmetic and form the pairs directly with `CMPLX`. [The calculation](https://github.com/Protonk/underhand/blob/main/clients/shear/zero.c) uses `csqrt`.
+[^zeros]: [C working draft N3220, G.5.3](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3220.pdf#page=557) and G.6.1 ¶3, [IEEE 754-2019](https://doi.org/10.1109/IEEESTD.2019.8766229), §6.3. Use Annex G arithmetic and form the pairs directly with `CMPLX`. The [C example](https://github.com/Protonk/underhand/tree/main/clients/shear#add-zero) uses `csqrt`.
 
 <!-- page break -->
 
@@ -734,7 +734,7 @@ We have just done this reckoning in §3. On $0<z\le1/4$ the first term of $K$ is
 
 Thus the error in each reading is $O_a(|\delta|)$, by (7). A sufficiently small fraction of $M'$ of §8 will do, by Theorem 3. Conversely, take opposite next signs. The later arcs differ by at most $4M'$. For all sufficiently large $N$ we can make them equal by moving one setting through $O_a(M')$. Call the earlier arcs $d,d'$. Begin the colours at differences $d'-d$ and $d-d'$. At the second reading both arguments of $B$ are $d+d'$. All three readings agree.
 
-[^third]: Fable asked what the division cost and suggested the change of variable. [A calculation at the third sign](https://github.com/Protonk/underhand/blob/main/clients/shear/thirds.md) gives the size of the error in radians.
+[^third]: Fable asked what the division cost and suggested the change of variable. For the error in radians at the third sign see [*Three readings and a fourth*](https://github.com/Protonk/underhand/blob/main/clients/shear/thirds.md).
 
 <!-- page break -->
 
@@ -1023,7 +1023,7 @@ Call the places following the three switches A, C, B respectively. Put Alice bet
 
 **Table 8.** Six moves of the switches and the places of the two guests.
 
-Each line obliges us to make the next. Alice and Dido go once round. The vacancy goes twice round the other way. At its first return the guests have exchanged places.
+Each line obliges us to make the next.[^library] Alice and Dido go once round. The vacancy goes twice round the other way. At its first return the guests have exchanged places.
 
 I can follow the vacancy for ever without knowing which of our two inscriptions we used.
 
@@ -1036,6 +1036,8 @@ In an unfinished calculation Einstein had the density determine the expansion �
 Put a clerk at the middle switch. The place on his right is inside. In $100$ let the left neighbour be the predecessor. In $001$ let it be the right. We obtain $110$ and $011$ respectively. The clerk writes $0,1$ in either case. Reflect the whole circuit about him and he will go on making identical entries indefinitely.
 
 At each change a guest crosses from the predecessor’s side. The clerk can count every passage at his door. In the first case a guest entered. In the second a guest left. Give him one more entry at the first passage. Was the place just inside occupied immediately before it? With the wiring fixed he can now sign his whole account.
+
+[^library]: The Lean 4 library [`underhand`](https://github.com/Protonk/underhand) (Online Resource 1) includes proofs of selected results and programs for running these switches and making the two joins of §15.
 
 [^sign]: A. Einstein, [*Zum kosmologischen Problem*](https://arxiv.org/pdf/1402.0132#page=21), AEA 2-112, after (4), translated by C. O’Raifeartaigh and others, p. 21. Einstein had already chosen expansion. The corrected equations give zero density. See pp. 9–10.
 
@@ -1080,7 +1082,7 @@ Our clerk need have kept very little of the number he rubbed out. Was it above $
 
 In carrying out the operation exactly we have dispensed with a piece of information required to carry it out approximately.
 
-[^lastplace]: W. Kahan, *Gauss-Seidel Methods of Solving Large Systems of Linear Equations*, doctoral thesis, University of Toronto, 1958, pp. 2.1–2.2 and 4.1–4.4. The exchange is his example on p. 4.2, the rule his Prescription 4.3. The [two accounts and the count of turns](https://github.com/Protonk/underhand/blob/main/clients/precision/last-place.md) are ours.
+[^lastplace]: W. Kahan, *Gauss-Seidel Methods of Solving Large Systems of Linear Equations*, doctoral thesis, University of Toronto, 1958, pp. 2.1–2.2 and 4.1–4.4. The exchange is his example on p. 4.2, the rule his Prescription 4.3. The two accounts and the count of turns in [*The last place*](https://github.com/Protonk/underhand/blob/main/clients/precision/last-place.md) are ours.
 
 <!-- page break -->
 
@@ -1247,7 +1249,7 @@ $$
 
 Sum and use symmetry and the same bound once more. Thus $\lVert B\rVert\le\lambda$. On the street truncate $v$ after $m$ periods. The error in the eigenvector equation has bounded norm, being confined to the ends, while the norm of the truncated vector tends to infinity. Hence on either road $\lVert B\rVert=\lambda$. By symmetry the norm of $B^2$ is the square of this number. Division by 16 proves the theorem.
 
-[^road]: The convention of [*The Road That Reports*](https://github.com/Protonk/underhand/blob/ea88601050862f68efe8dd3471f743a9293a657c/clients/street/the-road-that-reports.md#3-the-length-of-an-uninterrupted-run), §§1–4. We fix the roads. The same bound must serve for every square-summable assignment of numbers to the houses. No fixed vector has been removed.
+[^road]: The convention of [*The Road That Reports*](https://github.com/Protonk/underhand/blob/main/clients/street/the-road-that-reports.md), §§1–4. We fix the roads. The same bound must serve for every square-summable assignment of numbers to the houses. No fixed vector has been removed.
 
 <!-- page break -->
 

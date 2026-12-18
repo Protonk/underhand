@@ -30,7 +30,7 @@ The next injection would tell them precisely where to write zero on the next rec
 
 If I’m calculating a decay curve I’ll take your word for it that you emptied the ring. If I’m proposing to give an account of the universe in which you did the experiment, how the hell do I come by the same indulgence?
 
-I want the business of getting ready to do an experiment, doing it, remembering the result and acting on it to be among the things the universe can do. I’d like to find out how much of this business arithmetic can undertake on its own account.
+I want the business of getting ready to do an experiment, doing it, remembering the result and acting on it to be among the things the universe can do. Let us find out how much arithmetic can undertake on its own account.
 
 [^empty]: F. C. Ozturk and colleagues, [*New Test of Modulated Electron Capture Decay*](https://arxiv.org/pdf/1907.06920#page=2), pp. 2–4 and [Fig. 2](https://arxiv.org/pdf/1907.06920#page=5). The clock is the laboratory’s. They were looking for a rhythm of about seven seconds in the rate of decay. They didn’t find it in 2014. The difficulty with the emptying in 2010 hasn’t been shown to account for the original report in 2008.
 

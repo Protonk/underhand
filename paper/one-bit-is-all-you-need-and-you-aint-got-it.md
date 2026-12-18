@@ -42,7 +42,7 @@ About 7,257 trillion minutes, give or take twelve trillion.
 
 We can give you a fairly detailed account of what went on in those three minutes. In the light of one quasar the people at Keck could pick out eight lines due to the deuterium in an intervening cloud. Add six other clouds and we’ll tell you how much of the stuff those minutes left us. For every hundred million atoms of ordinary hydrogen, 2,527 of the heavy kind, give or take thirty.[^cloud]
 
-It’s possible to know a great deal about an event and have a hell of a time dating it. I only wish I could arrange never to need both.
+It’s possible to know a great deal about an event and have a hell of a time dating it.
 
 Was a particular star in our neighbourhood around when the hydrogen between the galaxies was losing its electrons? We have people who can estimate the age of a star in years. We have people who can tell us how much the universe has stretched the light from a distant galaxy. I’d like the two departments to make an appointment.
 
@@ -63,7 +63,7 @@ We were within nineteen million years of one another until we tried to say when 
 
 Both calculations use the Planck observations of the microwave sky. The first uses the standard history of the expansion. In the second there’s extra energy about early on, and observations of galaxies and exploding stars and a local determination of the expansion rate enter the fit as well. The twelve trillion minutes are one standard deviation in the first calculation. The second calculation moves the date by nearly 290 trillion minutes.
 
-Writing a program to find the age of a star I might quite innocently have put in an upper limit. Boylan-Kolchin and Weisz advise against giving the age of the universe too much weight in such a calculation.
+Put an upper limit of 13,246 million years into a program for dating stars and we can rule out the first answer on the next page without looking at the star. Boylan-Kolchin and Weisz advise against giving the age of the universe too much weight in such a calculation.
 
 For pity’s sake leave the astronomers at liberty to find a star older than the universe.
 
@@ -97,7 +97,7 @@ Schlaufman’s star is the primary in the binary 2MASS J18082002−5104378. I ma
 
 All three determinations of the age of the primary have made the trip to the first entry for J1312−4728.
 
-I’m glad they printed the other two answers.
+Schlaufman and his colleagues printed the other two answers.
 
 I bet they knew someone would depend upon it.
 
@@ -112,8 +112,6 @@ I bet they knew someone would depend upon it.
 ### Ten seconds and twenty-one hours
 
 In the Particle Data Group’s account of those first few minutes you can make deuterium before it’s cool enough to keep it. Nearly all the neutrons that survive the wait wind up in helium-4.[^helium]
-
-I’d like to know how many we lost waiting.
 
 How long does a free neutron live?
 
@@ -238,13 +236,17 @@ You can dispense with the spectrograph. You can dispense with the dust.
 
 What the hell would a galaxy have to do, under that arrangement, to inform us of an exception?
 
-They make a further observation which I like very much. Suppose we’d got the convention backwards and all the arms led. We could still investigate a preference for one part of the sky over another.
+Iye and his colleagues make a further observation. Suppose we’d got the convention backwards and all the arms led. We could still investigate a preference for one part of the sky over another.
 
-For instance, make a list of all the pairs of galaxies in your sample to which you’ve assigned like signs. Reverse every sign. You needn’t change a line of the list.
+For instance, give each of the hundred and forty-six galaxies a sign. Make a list of all the pairs with like signs. Reverse every sign. You needn’t change a line of the list.
 
-Reverse *one* sign. If you’ve used the whole sample of a hundred and forty-six you have a hundred and forty-five entries to put in or take out.
+Take any three galaxies. Either all three pairs are on the list or just one. We have 508,080 such checks on our work.
 
-For this particular job I can live quite happily with a hundred and forty-six wrong answers. It’s the possibility of getting a hundred and forty-five of them right that worries me.
+Leave one pair off the list and a hundred and forty-four checks fail.
+
+Get the direction of one galaxy wrong and we have a hundred and forty-five pairs to put in or take out.
+
+The list passes every check.
 
 [^east]: R. Buta, G. Byrd and T. Freeman, [*The Ringed Spiral Galaxy NGC 4622*](https://arxiv.org/pdf/astro-ph/0211002#page=9), §6, pp. 9–10. Keep north up and east to the left.
 
@@ -283,7 +285,7 @@ Now round towards minus infinity. The same repair puts both starting points on t
 
 Here’s a prescription for either rounding direction. Add the two unlike zeros. Change the sign of the answer. Use *that* for the imaginary part of the complex zero you’re going to add.
 
-You can leave the decision about rounding to somebody else. Insist that he leave it alone between the two additions. I wonder how many of us would have thought to ask him.
+You can leave the decision about rounding to somebody else. Insist that he leave it alone between the two additions.
 
 Neither addition requires any rounding.
 

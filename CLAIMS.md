@@ -218,6 +218,10 @@ In particular the Lean theorem allows the zero space. It proves neither nontrivi
 
 [Three knocks without a date](clients/tabanrng/README.md#three-knocks-without-a-date) is a paper derivation with [finite Python checks](clients/tabanrng/test_tabanrng.py). Its clock counts multiplications in a rooted circle walk. The observer gets consecutive knocks and an exact ratio of waits. A strict increase fixes the history through the middle knock up to complementation. Equal waits can hide the length. Losing a knock can give a legal history of another walk. The experiment concerns what the observer may conclude about the record. It supplies no operator bound and adds no Lean hypotheses.
 
+## Checking the list of pairs
+
+In [The near side](paper/one-bit-is-all-you-need-and-you-aint-got-it.md#the-near-side) assign one of two signs to each of 146 galaxies and list the unordered pairs with equal signs. Each of the $\binom{146}{3}=508{,}080$ triples contains either three such pairs or one. Omitting a single listed pair changes the parity in exactly the 144 triples containing it. Reversing one sign changes all 145 pairs incident to that galaxy. Each affected triple changes in two places and still passes. This is a check on the construction of the list. The paper makes no claim that the astronomers assigned a wrong sign.
+
 ## Adding zero before taking a square root
 
 In [Now for something completely different](paper/one-bit-is-all-you-need-and-you-aint-got-it.md#now-for-something-completely-different) the input is $(-1,\pm0)$. Take the real and complex additions of C Annex G with signed zeros, then the principal complex square root. Under nearest rounding, unlike zeros sum to positive zero. Under downward rounding they sum to negative zero. Like signs persist. Negating the sum of unlike zeros therefore supplies the imaginary addend which preserves either bank, provided both additions use the same mode. A change between these two modes sends both inputs to one bank. The [replay](clients/shear/zero.c) checks all four schedules on the host. The paper makes no diagnosis of the Darmstadt data.

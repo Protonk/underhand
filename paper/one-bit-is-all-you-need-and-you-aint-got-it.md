@@ -285,7 +285,7 @@ Now round towards minus infinity. The same repair puts both starting points on t
 
 Here’s a prescription for either rounding direction. Add the two unlike zeros. Change the sign of the answer. Use *that* for the imaginary part of the complex zero you’re going to add.
 
-You can leave the decision about rounding to somebody else. Insist that he leave it alone between the two additions.
+You can leave the decision about rounding to somebody else. Insist that she leave it alone between the two additions.
 
 Neither addition requires any rounding.
 

@@ -3,6 +3,7 @@ set -eu
 cd "$(dirname "$0")/.."
 python3 -m unittest -v clients.tabanrng.test_tabanrng
 python3 -m clients.tabanrng.draw --check
+python3 -m clients.shear.thirds
 python3 -m clients.shear.circuit
 cd clients
 python3 shear/check.py

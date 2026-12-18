@@ -65,7 +65,7 @@ Both calculations use the Planck observations of the microwave sky. The first us
 
 Writing a program to find the age of a star I might quite innocently have put in an upper limit. Boylan-Kolchin and Weisz advise against giving the age of the universe too much weight in such a calculation.
 
-For Christ’s sake leave the astronomers at liberty to find a star older than the universe.
+For pity’s sake leave the astronomers at liberty to find a star older than the universe.
 
 [^cloud]: R. Cooke, M. Pettini and C. Steidel, [abstract and §2](https://arxiv.org/pdf/1710.11129), on the eight lines and the combined estimate. The longer tour is in [*Just The Way It Is*](https://github.com/Protonk/swirl/blob/a5cc061bc49aebe942b2e85aeb806a79004d7ddf/papers/just-the-way-it-is/just-the-way-it-is.md).
 
@@ -337,7 +337,7 @@ $$
 \end{array}
 $$
 
-Here and below $n$ runs through the powers of 2, beginning with 1. The pressure is constant and there is no impressed force. The divergence and the term $u\thinspace \partial u/\partial y$ vanish, and the Navier–Stokes equations reduce to $u_t=u_{xx}$.[^ns] Until §12 we confine ourselves to shears of this kind.
+Here and below $n$ runs through the powers of 2, beginning with 1. The pressure is constant and there is no impressed force. The divergence and the term $u\thinspace \partial u/\partial y$ vanish, and the Navier–Stokes equations reduce to $u_t=u_{xx}$.[^ns] Until §12 the only fluid motions considered will be shears of this kind.
 
 At $t=-T$ the series and all its derivatives converge absolutely, since any fixed power of $n$ may be inserted in $\sum 2^{-n}$. At $t=-T-h$, where $h>0$, the moduli of the Fourier coefficients would have to be $2^{-n}e^{hn^2}$, by the differential equation for each coefficient. They do not even tend to zero. Thus the greatest possible age of the motion at $t=0$ is $T$. There is nothing singular about the velocity at its earliest date.
 
@@ -679,6 +679,173 @@ The two subtractions of §7 dispose of both superfluous journeys. We have precis
 
 <!-- page break -->
 
+## 8b. How much simpler?
+
+I’ve heard that when given fast, good, and cheap, you’re customarily allowed to pick two, but no one has ever proven that to me.
+
+In §2 I found it much simpler to divide the circle into three parts, and to do it once.[^third]
+
+Let us do it to a million binary places. Take the nearest multiple of $2^{-d}$ of a turn to a third, with $d$ a million. We are out by precisely $2^{-d}/3$ of a turn. Both circles are now among the places of §1. We may leave out the term of frequency $2^{d-1}$ and all that follow it without altering a single reading. We have lost the date again.
+
+What should we allow for the division if we wanted only the next sign?
+
+Return to the ordinary torus. Set the circles once at $\pm(b+\delta)$, where $b=2\pi/3$. We are told only that $|\delta|\le 2^{-w}$ radians, $w$ an integer. Give us the three lengths of §7 exactly, the colours beginning where they please. Fix $a$. Given the terms up to $N/2$, $N\ge4$, the least $w$ which suffices in every case is
+
+$$
+N^2\log_2(1/r)+N+O_a(1).
+$$
+
+This is the bill we paid in §8 for reading the lengths.
+
+Put $z=q\sin(b+\delta)/c$. We have $dz/z=dq/q$, and the first term of the speed, as a function of $z$, is unaltered. Differentiate the speed with respect to $\delta$ at zero, holding $z$ fixed. For $n=2^j$ we obtain
+
+$$
+K(z)=\frac12\sum_{n=2^j}(n^2-(-1)^j n)\epsilon_n 2^{-n}z^{n^2},
+\qquad
+\left|K(z)-\tfrac34\epsilon_2z^4\right|\le 4z^{16}.
+$$
+
+For the estimate we need only sum $(n^2+n)2^{-n}$ over all positive integers. Write $J(z)=F(z)/(zF'(z))$. On differentiating the arc at both ends we have
+
+$$
+-\left.\frac{dD_a}{d\delta}\right|_0
+=J(S)K(S)-J(R)K(R)-\int_R^S K(z)\thinspace\frac{dz}{z}.
+$$
+
+We have just done this reckoning in §3. On $0<z\le1/4$ the first term of $K$ is right to within a sixteenth of itself. The bounds there give (4) for the negative derivative with $\epsilon_2$ for the sign and $3S^4/4$ for $M$. The same holds at $a/2$. For fixed $a$ both rates are bounded in modulus above and away from zero, uniformly near the setting. Indeed (3) keeps the roots simple and the series and their first two derivatives converge uniformly near the roots. No earlier occasion arises, for the speed divided by $q$ alters by at most $|\delta|\sum n2^{-n}$, and originally exceeded $c/6$.
+
+Thus the error in each reading is $O_a(|\delta|)$, by (7). A sufficiently small fraction of $M'$ of §8 will do, by Theorem 3. Conversely, take opposite next signs. The later arcs differ by at most $4M'$. For all sufficiently large $N$ we can make them equal by moving one setting through $O_a(M')$. Call the earlier arcs $d,d'$. Begin the colours at differences $d'-d$ and $d-d'$. At the second reading both arguments of $B$ are $d+d'$. All three readings agree.
+
+[^third]: Fable asked what the division cost and suggested the change of variable. [A calculation at the third sign](https://github.com/Protonk/underhand/blob/main/clients/shear/thirds.md) gives the size of the error in radians.
+
+<!-- page break -->
+
+### A fourth reading
+
+Let us leave the circles where they are, and take one more reading, at speed $a/8$.[^fourth]
+
+**Theorem 4.** *Let* $N=2^k$. *For all sufficiently large* $k$ *the least number of binary places required in the setting to decide the next sign or a stop is precisely* $k$.
+
+We are still to read the lengths exactly. There is a rather sharp division here. The nearest multiple of $\pi/N$ to $b$ is distant $\pi/(3N)$. At that setting the term in question and every one after it disappear, however many readings we take.
+
+I shall show that *any smaller allowance* will do. This will prove the theorem, since $2^{-k}<\pi/(3N)<2^{1-k}$.
+
+Take two accounts which differ at $N$. There are now three journeys. On each write the difference of the arcs as $X_i+Y_i$, $i=1,2,3$. First change the series, leaving the setting alone. This gives $X_i$. Then change the setting, leaving the second series alone. This gives $Y_i$.
+
+The three $X$’s have one sign and
+
+$$
+|X_{i+1}|\le 8(3/5)^{N^2}|X_i|.
+$$
+
+For we can use §3 in the original variable $q$. The coefficient $c\epsilon_n$ becomes $\sigma_1\sigma_n\sin n(b+\delta)$. At $N$ it has the old sign. Its modulus may be as small as we please. But $|\sin 2x|\le 2|\sin x|$, so that each subsequent term is at most $2^{1-n}q^{3n^2}$ times its predecessor in modulus, $n$ being the preceding frequency. The bounds (3) have room to spare and hold uniformly for sufficiently small $|\delta|$. Thus (4) applies with $|\sin N(b+\delta)|$ in place of $c$ in $M$. This factor cancels in the ratio. The successive starting values of $q$ for the common polynomial are in a ratio less than $3/5$.
+
+Unless the settings agree, the three $Y$’s likewise have one sign. But $|Y_{i+1}/Y_i|$ is bounded *below* by a positive number independent of $N$, by the preceding calculation at our three speeds. For large $N$, therefore, $|X_i/Y_i|$ decreases strictly. The change of series spends itself more rapidly than the change of setting.
+
+Suppose the four readings agree. The whole gain in three journeys is less than $\pi/2$, by (3). Thus, as in (8), each account gives us the true arc on at least two journeys. There is a journey on which the arcs agree. This disposes of equal settings. Since $|X_i/Y_i|$ decreases, the arcs agree only once. On the other two journeys the longer arc must belong once to each account, since a longer arc requires a strict inequality in (8). Thus $X_i+Y_i$ takes both signs and is once zero. The zero must come in the middle.
+
+One account must therefore have turned a corner of $B$ on the first journey and the other on the last. All four readings are nearer the value at that corner than the value at the next. The two corners are therefore of the same kind. Between the second and third readings we should be going away from it in one account and towards it in the other.
+
+The same length cannot be increasing and decreasing between the same two readings.
+
+[^fourth]: Fable proposed a fourth reading for the example at the third sign.
+
+<!-- page break -->
+
+### An examination of the division
+
+Can we employ the motion itself to find out whether we have divided correctly?
+
+Put a mark on each of three circles. Add the three distances travelled in the direction of $y$, reckoning a retreat negatively. If the abscissae divide the period into thirds the sum is zero. No power of two is divisible by three.[^three]
+
+Try it at the very places at which we want to make the test. We have
+
+$$
+u(0,t)+u(x,t)+u(-x,t)=0
+$$
+
+for every $x$.
+
+As $\dot x=0$ we must lend the motion one operation. Add the same angle $\phi$ to all three abscissae and try again. Aim at a quarter turn. We may miss by sixty degrees.
+
+**If both sums vanish the division is right.** We may make the trials over any two intervals of positive length on which $q\le1/4$. We need not know a single sign.
+
+For let the three abscissae be $x_j$, and write
+
+$$
+z_j=e^{ix_j},\quad S_n=\sum_{j=1}^3 z_j^n,\quad P=z_1z_2z_3,\quad R=|S_1|.
+$$
+
+Three unit vectors add to zero just when they divide the circle into thirds. We want to know whether $R=0$. On squaring the sum we get
+
+$$
+S_{2n}=S_n^2-2P^n\overline{S_n},\qquad |S_{2n}|\le5|S_n|.
+$$
+
+The second trial replaces $S_n$ by $e^{in\phi}S_n$. Of $|\Im S_1|$ and $|\Im(e^{i\phi}S_1)|$ one is at least $R/4$, since their sum is at least $R|\sin\phi|$. In that trial the first term in the sum of the velocities is at least $qR/8$ in absolute value. In either trial all the others together amount to at most
+
+$$
+R\sum_{j\ge1}5^j2^{-2^j}q^{4^j}\le\tfrac52 q^4 R\le\tfrac5{128}qR.
+$$
+
+Indeed the ratio of successive terms is less than a half. If $R>0$ one sum of velocities keeps a strict sign throughout its trial. Its integral cannot vanish.
+
+I have been rather liberal in allowing an error of sixty degrees. Let us allow a little error in moving *one* mark.
+
+Keep only the first term of (1). Start at $0,x,-x$. Give all three a turn of $\phi=\pi/3$ and the first an additional $\eta$. Take
+
+$$
+\cos x=-\frac{\sin(\phi+\eta)}{2\sin\phi}.
+$$
+
+Both sums vanish. For every sufficiently small nonzero $\eta$ we have a wrong division.
+
+[^three]: The trial by addition and the objection to it are Fable’s.
+
+<!-- page break -->
+
+### The first impression
+
+Suppose I can tell you where every mark on a sheet of paper has gone. Can I tell you when you began moving them?
+
+Draw a black cat on a white square of side one. Join opposite edges. Give the cat some interior and reserve a white disc of stated radius about the origin. Arnold’s operation sends the ink at $(x,y)$ to
+
+$$
+A(x,y)=(2x+y,x+y)\pmod 1.
+$$
+
+The determinant is one. We can print backwards as readily as forwards.[^cat]
+
+Let me examine the original. You may now make as many successive impressions as you please. Give me the last and I will tell you how many you made.
+
+Draw from the origin the ray of slope $(\sqrt5-1)/2$. On the unfolded sheet $A$ stretches it in the ratio $(3+\sqrt5)/2$. The ray meets the interior of the cat, since its successive crossings of a vertical side advance by an irrational fraction of the side and are dense there.
+
+Try the points of the ray with rational abscissae in any enumeration until we find a black one. Go backwards by $A^{-1}$ until we are within the white disc on the unfolded sheet. All further steps stay there. Keep the last black address $p$ encountered on the way in. If $C$ is the original impression, with black entered as 1, we have
+
+$$
+C(p)=1,\qquad C(A^{-j}p)=0\quad(j=1,2,\ldots).
+$$
+
+Examine your impression at $p,Ap,A^2p,\ldots$ and stop at the first black. After $r$ operations the entry at $A^jp$ is $C(A^{j-r}p)$. We shall have counted exactly $r$ whites.
+
+We have saved the expense of keeping the cat. We have kept a rather expensive address. If both coordinates were rational, $A$ would permute the finite grid of their common denominator. We should have met black again on the way in.
+
+I had meant you to hold the paper still while I looked. Advance it once between looks and I shall read the same entry for ever. Let me advance my address twice between looks and the old count is right again.
+
+Now let me keep the cat too. Lay out two impressions, $C$ and the one obtained from it by applying $A$ twice. Let me examine both as long as I please. Mark the three places $0,h,-h$ on each, where $h=(1/3,0)$. We have $A^2h=-h$ on the square. The division is still right. The two outer marks have exchanged places.
+
+Choose either impression to begin with. Make $r+2$ operations on the earlier or $r$ on the later. You hand me the same cat with the same three marks. I can put every impression in its proper order. I cannot tell you how many operations you made.
+
+I ought to have lettered the marks. Very well. Take the two impressions four operations apart. Even the letters agree.
+
+One look at $p$ when you began would have settled which account to render.
+
+You began before I looked.
+
+[^cat]: See M. Hampton, [*Introduction to Dynamical Systems*, The Cat Map](https://www.d.umn.edu/~mhampton/DynSys/TwoDMaps/), for the operation on the torus. We use it here on the paper on which we keep our account.
+
+<!-- page break -->
+
 ## 9. The remaining sign
 
 > *Reflection*
@@ -893,6 +1060,13 @@ In carrying out the operation exactly we have dispensed with a piece of informat
 
 ## 13. Which end of the film?
 
+> *Inversion*
+>
+> “You’re right from your side\
+> I’m right from mine”
+>
+> — Bob Dylan, [*One Too Many Mornings*](https://www.bobdylan.com/songs/one-too-many-mornings/) (1964).
+
 Take any number $n\ge 3$ of switches. Write 1 for an occupied place and 0 for a vacancy. We have now two sorts of 1. A line of switches $0110$, for example, gives the line of places $1010$, including the place from the last switch back to the first.
 
 A switch changes just when its predecessor differs from it and its successor agrees with it. Thus the whole business of a move, in the second notation, is to replace $10$ by $01$. Any such pair will do.
@@ -936,7 +1110,7 @@ By a majority of $n-1$ to one we are sorting at every move. The total number of 
 
 The clerk who has just gained $n-1$ inversions is stationed at the one switch which has changed. In $m$ moves, if $j$ passages have been made at his door, his account has altered by $nj-m$. If he counts the passages, two photographs of the row suffice to tell him how many moves were made all round the circle. His switch alone keeps the parity of $j$ if he knows how it was set.
 
-**Theorem 4.** *On a ring with both occupations and vacancies a clock which goes one place on every move, in whatever order the moves are made, can have* $n$ *places if we read the occupations, and* $2n$ *if we read the switches. These are the greatest possible numbers in either case.*
+**Theorem 5.** *On a ring with both occupations and vacancies a clock which goes one place on every move, in whatever order the moves are made, can have* $n$ *places if we read the occupations, and* $2n$ *if we read the switches. These are the greatest possible numbers in either case.*
 
 We require a reading determined by the present arrangement, a fixed beginning and a fixed sense of reading. Fix the number $k$ of occupied places, $0 < k < n$. It must be even. Every such row will do, since we can set the first switch either way and reverse the setting whenever we pass a 1. We count downwards.
 
@@ -984,7 +1158,7 @@ Take two motions, each independently chosen from the last example of §11. We ha
 
 Let both rings go as long as we please. Stop each at a return of its own vacancy to B. The number of returns of each may be prescribed and entered in the account. Cut both rings at B and join the end of each to the beginning of the other, keeping the sense of reading. Then release the switches.
 
-**Theorem 5.** *The separate accounts, even if continued indefinitely on the separate rings, do not determine whether a single move is possible on the joined ring. One comparison suffices. In the case in which one move is possible there is always another.*
+**Theorem 6.** *The separate accounts, even if continued indefinitely on the separate rings, do not determine whether a single move is possible on the joined ring. One comparison suffices. In the case in which one move is possible there is always another.*
 
 Suppose the vacancy has returned $j$ times. The first switch is as we set it for $j$ even, reversed for $j$ odd. At a cut we have either $101$ or $010$. The exposed ends of the same piece are alike. Compare one end of one piece with one of the other. Write $b=0$ for agreement and $b=1$ for disagreement. Both new places will read $b$.
 
@@ -1015,7 +1189,7 @@ We may go round the six houses. Or we may put the office at one of them and writ
 
 Write $B$ for the symmetric matrix with the number of roads between two houses as the corresponding entry. A half-step is $B/4$ and a step is $T=(B/4)^2$. At most four roads leave a house. Use counting measure on the houses and call $1-\lVert T\rVert$ the gap. We take the whole space.[^road]
 
-**Theorem 6.** *On the circle and on the street the gap in the first line of §15 is*
+**Theorem 7.** *On the circle and on the street the gap in the first line of §15 is*
 
 $$
 \frac{15-\sqrt{33}}{32}.

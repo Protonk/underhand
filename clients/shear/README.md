@@ -21,10 +21,11 @@ The finite checks use Python 3.8 or later and the standard library.
 
 ```sh
 python3 clients/shear/check.py
+python3 -m clients.shear.thirds
 python3 -m clients.shear.circuit
 ```
 
-[The first](check.py) brackets arcs and checks colour comparisons and the writings of §11. [The second](circuit.py) follows the switches, cuts and roads of §§12–17. Each prints the ranges it checks. For the clock proofs see [Circuit.lean](../../Underhand/Circuit.lean) and the [library guide](../../LIBRARY.md#replay).
+[The first](check.py) brackets arcs and checks colour comparisons and the writings of §11. [The third sign](thirds.md) gives the two settings, the fourth reading and the other checks for §8b. [The circuit](circuit.py) follows the switches, cuts and roads of §§12–17. Each prints the ranges it checks. For the clock proofs see [Circuit.lean](../../Underhand/Circuit.lean) and the [library guide](../../LIBRARY.md#replay).
 
 ## The last place
 

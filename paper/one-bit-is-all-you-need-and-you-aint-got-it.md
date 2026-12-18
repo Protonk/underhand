@@ -188,21 +188,19 @@ The measured delay was 376 days. The improved calculation used no new observatio
 
 ### Who paid for the computer?
 
-I seem to have got from the age of the universe to an asterisk. I’d like to stay with the exploding stars a little longer.
-
 In 2002 the University of Chicago announced a twenty-two million dollar contract with the Department of Energy. The people at the Flash Center were working on the numerical simulation of stellar explosions. The Department had an interest in finding out how far you could trust a calculation about an explosion. Our nuclear weapons were getting old.[^chicago]
 
 I say *our*. I didn’t order the things. My parents weren’t alive when we decided to build them. I have very little difficulty with the pronoun when I consider who’s to be blown up.
 
-So I have a professional interest, as a prospective participant in the experiment, in what these people meant by *validation*.
+What did these people mean by *validation*?
 
 Alan Calder and his colleagues had some radiographs of a target made in three layers through which a laser had driven a shock. They could calculate what the radiographs ought to look like. They could also afford to do the calculation over, dividing the mesh into smaller and smaller cells.
 
-I’d have liked to pick the calculation which looked most like the photograph.
+Which calculation looked most like the photograph?
 
 Calder and his colleagues thought six levels of refinement gave the best likeness in the fine detail. As they went on refining the mesh they got more of it. Their arithmetic was dissipating less of it. They point out that we’re likely to have lost some of the fine detail in the photograph too. There was a limit to the resolution of the instrument. There was also the little matter of getting three dimensions onto a plate.[^flash]
 
-I’d hate to certify a calculation for having lost just as much detail as the camera.
+On likeness alone a calculation might earn its certificate by losing just as much detail as the camera.
 
 The people at the Event Horizon Telescope used the observed brightness of Sagittarius A* at the centre of the Milky Way to set the scale of the densities in their models. They adjusted it until the mean flux density at 230 gigahertz came within a few per cent of the observed 2.4 janskys.
 

@@ -1,5 +1,7 @@
 # One Bit Is All You Need, And You Ain't Got It
 
+Adam (adam@adampunk.com)
+
 **Abstract.** Colour half of each of two circles black, beginning where you please on either. In a certain motion of the circles three measurements of the extent to which the colours disagree determine the signs of a Fourier series to within a simultaneous change of sign. With two measurements even the sign of the second coefficient relative to the first may be in doubt. We find the cost of dispensing with a common zero. We use the signs to set a circular machine. Two such machines, whose separate motions we can follow indefinitely, are then joined. Will there be another move? [Lean companion](https://github.com/Protonk/underhand/blob/main/paper/README.md)
 
 ## Apologia
@@ -1259,3 +1261,7 @@ Every width she supplies is the width we took out. Give us every receipt she wil
 We can reverse the verdict about the gap without altering any of them. Before joining, let the vacancy on just one ring go once more round. The extra turn would show in an account of the moves. To keep that too, start one ring with the other correct inscription of §11 instead. In either case we have altered a pair of places on the circle. In writing out the street we repeat the alteration indefinitely.
 
 We had supposed ourselves a bit short of knowing which way the machine went. We were a bit short of knowing whether, on putting the two machines together, there would be another move.
+
+## Acknowledgements
+
+Thank you to Steve Rayan for detailed comments on an earlier draft. This paper was composed *with* ChatGPT by talking to it. Fable was asked to help, but the universe had other plans. All errors are my own.

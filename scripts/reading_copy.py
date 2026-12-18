@@ -77,10 +77,12 @@ def typeset(doc, figures, *, title, first_page=1, title_page=False, epoch=PRINT_
         layout += ["-V", rf"header-includes=\AtBeginDocument{{\setcounter{{page}}{{{first_page}}}}}"]
     if title_page:
         layout += ["-V", "classoption=titlepage"]
-    elif "title" in doc["meta"] and not any(key in doc["meta"] for key in ("author", "date")):
-        # The article class otherwise reserves a byline and date under an unsigned title.
+    elif "title" in doc["meta"] and "date" not in doc["meta"]:
+        # Keep the compact article heading, including the byline if supplied.
+        byline = r"{\normalsize\@author\par}" if "author" in doc["meta"] else ""
         layout += ["-V", r"header-includes=\makeatletter\renewcommand{\@maketitle}{"
-                         r"\begin{center}{\LARGE\@title\par}\end{center}\vspace{.5em}}\makeatother"]
+                         r"\begin{center}{\LARGE\@title\par}" + byline +
+                         r"\end{center}\vspace{.5em}}\makeatother"]
     identity = sha256(data + " ".join(layout).encode()).hexdigest()[:32]
     latex = run(
         "pandoc", "--from=json", "--to=latex", "--standalone", "--pdf-engine=xelatex", "--fail-if-warnings",
@@ -139,6 +141,24 @@ def render_paper(source, first_page=1):
             raise ValueError(f"Unexpected material before the title in {source.name}")
         set_title(doc, inlines, prefix=prefix)
         del blocks[:heading + 1]
+
+        # The signature immediately under the title also supplies the PDF author.
+        if blocks and blocks[0]["t"] == "Para" and any(
+                w["t"] == "Str" and "@" in w["c"] for w in blocks[0]["c"]):
+            doc["meta"]["author"] = {"t": "MetaInlines", "c": blocks.pop(0)["c"]}
+
+    # Let the closing paragraph finish. Set the final note like a footnote,
+    # retaining its Markdown heading and inline emphasis in the source.
+    if (len(blocks) >= 2 and blocks[-2]["t"] == "Header"
+            and blocks[-2]["c"][1][0] == "acknowledgements" and blocks[-1]["t"] == "Para"):
+        label, note = blocks[-2:]
+        blocks[-2:] = [{"t": "Para", "c": [
+            {"t": "RawInline", "c": ["latex", r"\begingroup\footnotesize "]},
+            {"t": "Emph", "c": label["c"][2] + [{"t": "Str", "c": "."}]},
+            {"t": "RawInline", "c": ["latex", r"\enspace "]},
+            *note["c"],
+            {"t": "RawInline", "c": ["latex", r"\par\endgroup"]},
+        ]}]
 
     figures = {}
     for node in pandoc_nodes(blocks):

@@ -1,8 +1,6 @@
 # Underhand
 
-Underhand is a paper and a Lean library about what a measurement entitles us to do next. The paper asks whether we can follow two machines indefinitely, know every move they will make and still be unable to say whether they will move when we join them. The library lets another project change the machines, the measurement or the join.
-
-[Read the paper (PDF)](paper/one-bit-is-all-you-need-and-you-aint-got-it.pdf) · [Use the library](LIBRARY.md) · [Forays](forays/README.md)
+Underhand is a paper and a Lean library about what a measurement entitles us to do next. The paper asks whether we can follow two machines indefinitely, know every move they will make and still be unable to say whether they will move when we join them. 
 
 ## The paper
 

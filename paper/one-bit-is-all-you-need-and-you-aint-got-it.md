@@ -326,7 +326,7 @@ If I told you how I translated this or gave you an English translation, would it
 
 ## 1. The age of a motion
 
-In the particular case which we shall discuss we can answer this question exactly if we know the velocity everywhere at one instant. We may be quite unable to give any upper bound if we know it at a million places at every subsequent instant. A good deal depends upon the selection of the million.
+In the particular case which we shall discuss we can answer this question exactly if we know the velocity everywhere at one instant. We may be quite unable to give any upper bound if we know it at a million places at every subsequent instant. A good deal depends upon the selection of the million, we suspect.
 
 Take periods $2\pi$ in $x,y,z$, viscosity unity, and velocity $(0,u,0)$, where
 

@@ -236,7 +236,7 @@ There’s a considerable economy to be made here. If the arms generally trail, t
 
 You can dispense with the spectrograph. You can dispense with the dust.
 
-What the hell would a galaxy have to do, under that arrangement, to inform us of an exception?
+What would a galaxy have to do, under that arrangement, to inform us of an exception?
 
 Iye and his colleagues make a further observation. Suppose we’d got the convention backwards and all the arms led. We could still investigate a preference for one part of the sky over another.
 

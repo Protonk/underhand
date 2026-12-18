@@ -345,13 +345,19 @@ Stop the series at any term. The resulting motion can have been going on for eve
 
 If the coefficient of $\sin x$ at the present instant is $A$, then $T=-\log(2|A|)$. The first coefficient tells us exactly where the limit is, if there is one. We may require the whole series to discover whether there is one.
 
-Take the velocities at the abscissae $2\pi j/2^d$, $0\leq j<2^d$, where $d\geq1$.[^landfall] For $n=2^{d-1}$ we have $nx=\pi j$. Each succeeding frequency doubles this multiple of $\pi$. All these terms vanish. Moreover $\dot x=0$. No amount of following the motion will improve our selection.
+Take the velocities at the abscissae $2\pi j/2^d$, $0\leq j<2^d$, where $d\geq1$.[^places] For $n=2^{d-1}$ we have $nx=\pi j$. Each succeeding frequency doubles this multiple of $\pi$. All these terms vanish. Moreover $\dot x=0$. No amount of following the motion will improve our selection.
 
 With $d=20$ we have rather more than our million. The first nineteen terms give the entire subsequent record at all of them, without an error in a single figure.
 
 [^ns]: C. L. Fefferman, [*Existence and Smoothness of the Navier–Stokes Equation*](https://www.claymath.org/library/monographs/MPPc.pdf#page=64), p. 57, equations (1) and (2).
 
-[^landfall]: Adam, [*Landfall*](https://adampunk.com/documents/landfall.pdf#page=4), §§1, 3, in particular the choice of the left end of an interval as its mantissa, p. 5. We owe (1) and the observation about the dyadic points to a communication from Adam Hyland and a collaborating agent.
+[^places]: Write a positive number as $2^E(1+m)$, with $E$ integral and $0\leq m < 1$. Reckon from 1 and allow one turn for each doubling. If equal differences between 1 and 2 are to give equal arcs we read $E+m$ turns. If equal ratios are to give equal arcs we read $E+\log_2(1+m)$.
+
+    We use the first graduation. Bisect the interval $[0,1)$ of values of $m$ repeatedly, writing 0 for the left half and 1 for the right. The first $d$ figures, read as a binary integer $j$, name the interval $[j/2^d,(j+1)/2^d)$. Take the velocity at its left end, $x=2\pi j/2^d$. Append a 0 and we stay where we are. Append a 1 and we go to the old midpoint.
+
+    Keep the numbers and lay off the places afresh by the second rule. For $0 < j < 2^d$ the fraction of a turn $\log_2(1+j/2^d)$ is irrational. For if it were $r/s$ we should have $(2^d+j)^s=2^{ds+r}$, whereas $2^d+j$ has an odd factor greater than one. The zeros of $\sin nx$ occur at multiples of $1/(2n)$ of a turn.
+
+    The first graduation puts $3/2$ at $x=\pi$, where every sine in (1) vanishes. The second puts it at $x=2\pi\log_2(3/2)$, where not one of them does.
 
 <!-- page break -->
 

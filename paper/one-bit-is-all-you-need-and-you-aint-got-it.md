@@ -67,7 +67,7 @@ Put an upper limit of 13,246 million years into a program for dating stars and w
 
 For pity’s sake leave the astronomers at liberty to find a star older than the universe.
 
-[^cloud]: R. Cooke, M. Pettini and C. Steidel, [abstract and §2](https://arxiv.org/pdf/1710.11129), on the eight lines and the combined estimate. The longer tour is in [*Just The Way It Is*](https://github.com/Protonk/swirl/blob/a5cc061bc49aebe942b2e85aeb806a79004d7ddf/papers/just-the-way-it-is/just-the-way-it-is.md).
+[^cloud]: R. Cooke, M. Pettini and C. Steidel, [abstract and §2](https://arxiv.org/pdf/1710.11129), on the eight lines and the combined estimate.
 
 [^calendars]: M. Boylan-Kolchin and D. R. Weisz, [*Uncertain Times*](https://arxiv.org/pdf/2103.15825#page=3), pp. 3–4, Table 1 and [§4.1](https://arxiv.org/pdf/2103.15825#page=9). These are their 2021 examples. I use the dates in the text. The caption of Fig. 7 has 12,790 for 12,870. Either way the intervals are disjoint. I used 525,960 minutes to the year. See [p. 16](https://arxiv.org/pdf/2103.15825#page=16) on the use of the cosmological age as a prior when dating stars.
 
